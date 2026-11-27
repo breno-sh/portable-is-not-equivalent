@@ -1,0 +1,43 @@
+{
+ "exact_journal_names": [
+  {
+   "name": "International Journal For Multidisciplinary Research",
+   "source": "Beall standalone: IJFMR"
+  },
+  {
+   "name": "Iconic Research and Engineering Journals",
+   "source": "Beall standalone: IRE Journals"
+  },
+  {
+   "name": "International Journal of Innovative Science and Research Technology",
+   "source": "Beall standalone: IJISRT"
+  },
+  {
+   "name": "International Journal of Innovative Research in Engineering & Multidisciplinary Physical Sciences",
+   "source": "Beall standalone: IJIREM"
+  },
+  {
+   "name": "Journal of Information Systems Engineering & Management",
+   "source": "Beall publisher: Lectito"
+  },
+  {
+   "name": "International Journal of Computer Trends and Technology",
+   "source": "Beall publisher: Seventh Sense"
+  }
+ ],
+ "doi_prefixes": [
+  {
+   "prefix": "10.34218/",
+   "source": "Beall publisher: IAEME"
+  },
+  {
+   "prefix": "10.14445/",
+   "source": "Beall publisher: Seventh Sense (SSRG)"
+  }
+ ],
+ "lists": {
+  "beall": "https://beallslist.net (publishers and standalone journals)",
+  "retraction_watch": "https://retractionwatch.com/the-retraction-watch-hijacked-journal-checker/"
+ },
+ "consulted": "2026-11-27"
+}

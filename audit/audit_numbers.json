@@ -1,0 +1,79 @@
+{
+ "works": 1921,
+ "per_source": {
+  "research_line": 546,
+  "keyword_sweep": 557,
+  "research_line_collaborators": 640,
+  "second_author_cluster": 183
+ },
+ "screened": 1311,
+ "set_aside_by_prefilter": 610,
+ "screening": {
+  "include": 337,
+  "exclude": 929,
+  "unclear": 45
+ },
+ "not_peer_reviewed": 96,
+ "predatory_or_hijacked": 11,
+ "eligible": 230,
+ "read_in_full": 154,
+ "confirmed_claims": 144,
+ "excluded_in_full_text": 10,
+ "recoded": 88,
+ "raised": 71,
+ "lowered": 7,
+ "excluded": 10,
+ "validation": {
+  "none_stated": 52,
+  "prototype_demo": 25,
+  "single_case": 27,
+  "simulation": 13,
+  "measured_one_provider": 15,
+  "measured_multi_provider": 11,
+  "formal": 1
+ },
+ "multi_provider": 11,
+ "multi_provider_pct": 7.6,
+ "multi_by_provider_count": {
+  "2": 6,
+  "3": 5
+ },
+ "multi_at_abstract_level": 6,
+ "margin": {
+  "no": 140,
+  "near": 3,
+  "threshold_no_value": 1
+ },
+ "from_research_line": 59,
+ "multi_in_research_line": 0,
+ "multi_elsewhere": "11 of 85",
+ "unread": 76,
+ "unread_by_publisher": {
+  "Springer": 18,
+  "other": 33,
+  "Inderscience": 16,
+  "SciTePress": 9
+ },
+ "double_coded": {
+  "decision": {
+   "agree": 28,
+   "of": 29,
+   "kappa": 0.65
+  },
+  "validation": {
+   "agree": 25,
+   "of": 29,
+   "kappa": 0.83
+  },
+  "n_providers": {
+   "agree": 28,
+   "of": 29,
+   "kappa": 0.91
+  },
+  "margin": {
+   "agree": 28,
+   "of": 29,
+   "kappa": 0.0
+  }
+ }
+}

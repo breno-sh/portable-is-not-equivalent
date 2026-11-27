@@ -1,0 +1,2042 @@
+{
+ "per_set": [
+  {
+   "cloud": "aws",
+   "vcpus": 2,
+   "ram_gb": 4,
+   "L0_members": [
+    "c6i.large",
+    "c6a.large",
+    "c7g.large"
+   ],
+   "L3_members": [
+    "c6i.large",
+    "c6a.large"
+   ],
+   "ratios": {
+    "cpu_hpc": {
+     "L0": 1.9110802552501858,
+     "L3": 1.4741500101289755
+    },
+    "memory_bandwidth": {
+     "L0": 1.5854169128133273,
+     "L3": 1.1763486412186217
+    },
+    "video_compression_h265": {
+     "L0": 4.674081237911025,
+     "L3": 1.154562828475872
+    },
+    "apache_benchmark": {
+     "L0": 2.4925763603369764,
+     "L3": 1.7985739736390915
+    },
+    "onnx_inference": {
+     "L0": 2.1435415515017504,
+     "L3": 1.4628708310300351
+    },
+    "llm_inference": {
+     "L0": 1.3637951990276513,
+     "L3": 1.3637951990276513
+    }
+   }
+  },
+  {
+   "cloud": "aws",
+   "vcpus": 2,
+   "ram_gb": 8,
+   "L0_members": [
+    "m6i.large",
+    "m6a.large",
+    "m7g.large",
+    "t3.large"
+   ],
+   "L3_members": [
+    "m6i.large",
+    "m6a.large"
+   ],
+   "ratios": {
+    "cpu_hpc": {
+     "L0": 3.570335969470223,
+     "L3": 1.4739443098660499
+    },
+    "memory_bandwidth": {
+     "L0": 1.5933839680180928,
+     "L3": 1.1903321964210627
+    },
+    "video_compression_h265": {
+     "L0": 4.654440154440155,
+     "L3": 1.1535885167464115
+    },
+    "apache_benchmark": {
+     "L0": 2.4947339224248815,
+     "L3": 1.8030924149860093
+    },
+    "onnx_inference": {
+     "L0": 3.0940895838855025,
+     "L3": 1.466913123844732
+    },
+    "llm_inference": {
+     "L0": 2.0420493652710987,
+     "L3": 1.3675687226216098
+    }
+   }
+  },
+  {
+   "cloud": "azure",
+   "vcpus": 2,
+   "ram_gb": 8,
+   "L0_members": [
+    "Standard_D2s_v5",
+    "Standard_D2as_v5",
+    "Standard_D2ps_v5"
+   ],
+   "L3_members": [
+    "Standard_D2s_v5",
+    "Standard_D2as_v5"
+   ],
+   "ratios": {
+    "cpu_hpc": {
+     "L0": 2.154800214534728,
+     "L3": 1.3221456824886029
+    },
+    "memory_bandwidth": {
+     "L0": 1.523563779117924,
+     "L3": 1.0099995998041393
+    },
+    "video_compression_h265": {
+     "L0": 5.204918032786886,
+     "L3": 1.0434272300469485
+    },
+    "apache_benchmark": {
+     "L0": 2.100111607978224,
+     "L3": 1.9757922128901393
+    },
+    "onnx_inference": {
+     "L0": 1.5906773488710853,
+     "L3": 1.3142753095411508
+    },
+    "llm_inference": {
+     "L0": 1.7376642697743616,
+     "L3": 1.2551079802396907
+    }
+   }
+  },
+  {
+   "cloud": "gcp",
+   "vcpus": 2,
+   "ram_gb": 8,
+   "L0_members": [
+    "n2-standard-2",
+    "n2d-standard-2",
+    "t2a-standard-2",
+    "e2-standard-2"
+   ],
+   "L3_members": [
+    "n2-standard-2",
+    "n2d-standard-2"
+   ],
+   "ratios": {
+    "cpu_hpc": {
+     "L0": 4.704623255813954,
+     "L3": 2.2732134245964057
+    },
+    "memory_bandwidth": {
+     "L0": 2.361516567124852,
+     "L3": 1.1534492790150204
+    },
+    "video_compression_h265": {
+     "L0": 5.205528846153846,
+     "L3": 1.4364842454394695
+    },
+    "apache_benchmark": {
+     "L0": 2.3765690628544895,
+     "L3": 1.3405651355274897
+    },
+    "onnx_inference": {
+     "L0": 2.5746452806909312,
+     "L3": 1.7135654261704683
+    },
+    "llm_inference": {
+     "L0": 1.8375683863091739,
+     "L3": 1.6303554236200257
+    }
+   }
+  }
+ ],
+ "stratified": {
+  "L0 label only (vCPU+RAM)": {
+   "distinct_sets": 4,
+   "source_resolutions": 23,
+   "set_sizes": [
+    3,
+    3,
+    4,
+    4
+   ],
+   "per_benchmark": {
+    "cpu_hpc": {
+     "n": 4,
+     "median": 2.8625680920024754,
+     "min": 1.9110802552501858,
+     "max": 4.704623255813954
+    },
+    "memory_bandwidth": {
+     "n": 4,
+     "median": 1.58940044041571,
+     "min": 1.523563779117924,
+     "max": 2.361516567124852
+    },
+    "video_compression_h265": {
+     "n": 4,
+     "median": 4.939499635348955,
+     "min": 4.654440154440155,
+     "max": 5.205528846153846
+    },
+    "apache_benchmark": {
+     "n": 4,
+     "median": 2.4345727115957327,
+     "min": 2.100111607978224,
+     "max": 2.4947339224248815
+    },
+    "onnx_inference": {
+     "n": 4,
+     "median": 2.359093416096341,
+     "min": 1.5906773488710853,
+     "max": 3.0940895838855025
+    },
+    "llm_inference": {
+     "n": 4,
+     "median": 1.7876163280417678,
+     "min": 1.3637951990276513,
+     "max": 2.0420493652710987
+    }
+   }
+  },
+  "L1 + same ISA": {
+   "distinct_sets": 4,
+   "source_resolutions": 17,
+   "set_sizes": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "per_benchmark": {
+    "cpu_hpc": {
+     "n": 4,
+     "median": 2.1139781881406465,
+     "min": 1.3221456824886029,
+     "max": 2.9380279069767443
+    },
+    "memory_bandwidth": {
+     "n": 4,
+     "median": 1.285368396423996,
+     "min": 1.0099995998041393,
+     "max": 1.5177265117985643
+    },
+    "video_compression_h265": {
+     "n": 4,
+     "median": 1.4433015291804647,
+     "min": 1.0434272300469485,
+     "max": 1.7534412955465588
+    },
+    "apache_benchmark": {
+     "n": 4,
+     "median": 1.8008331943125504,
+     "min": 1.6000937276904008,
+     "max": 1.9757922128901393
+    },
+    "onnx_inference": {
+     "n": 4,
+     "median": 1.783118426381702,
+     "min": 1.3142753095411508,
+     "max": 2.201418877236274
+    },
+    "llm_inference": {
+     "n": 4,
+     "median": 1.6006817926684125,
+     "min": 1.2551079802396907,
+     "max": 2.0420493652710987
+    }
+   }
+  },
+  "L2 + dedicated tier only": {
+   "distinct_sets": 4,
+   "source_resolutions": 23,
+   "set_sizes": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "per_benchmark": {
+    "cpu_hpc": {
+     "n": 4,
+     "median": 2.032940234892457,
+     "min": 1.9109827223849354,
+     "max": 3.64006506452472
+    },
+    "memory_bandwidth": {
+     "n": 4,
+     "median": 1.58940044041571,
+     "min": 1.523563779117924,
+     "max": 2.361516567124852
+    },
+    "video_compression_h265": {
+     "n": 4,
+     "median": 4.939499635348955,
+     "min": 4.654440154440155,
+     "max": 5.205528846153846
+    },
+    "apache_benchmark": {
+     "n": 4,
+     "median": 2.2963439841576,
+     "min": 1.9910993791811245,
+     "max": 2.4947339224248815
+    },
+    "onnx_inference": {
+     "n": 4,
+     "median": 2.073811592077406,
+     "min": 1.5906773488710853,
+     "max": 2.1578558225508315
+    },
+    "llm_inference": {
+     "n": 4,
+     "median": 1.5499714883355278,
+     "min": 1.3637951990276513,
+     "max": 1.7376642697743616
+    }
+   }
+  },
+  "L3 + same ISA and dedicated": {
+   "distinct_sets": 4,
+   "source_resolutions": 17,
+   "set_sizes": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "per_benchmark": {
+    "cpu_hpc": {
+     "n": 4,
+     "median": 1.4740471599975127,
+     "min": 1.3221456824886029,
+     "max": 2.2732134245964057
+    },
+    "memory_bandwidth": {
+     "n": 4,
+     "median": 1.1648989601168211,
+     "min": 1.0099995998041393,
+     "max": 1.1903321964210627
+    },
+    "video_compression_h265": {
+     "n": 4,
+     "median": 1.1540756726111416,
+     "min": 1.0434272300469485,
+     "max": 1.4364842454394695
+    },
+    "apache_benchmark": {
+     "n": 4,
+     "median": 1.8008331943125504,
+     "min": 1.3405651355274897,
+     "max": 1.9757922128901393
+    },
+    "onnx_inference": {
+     "n": 4,
+     "median": 1.4648919774373836,
+     "min": 1.3142753095411508,
+     "max": 1.7135654261704683
+    },
+    "llm_inference": {
+     "n": 4,
+     "median": 1.3656819608246304,
+     "min": 1.2551079802396907,
+     "max": 1.6303554236200257
+    }
+   }
+  }
+ },
+ "delivered_vs_source_L3": {
+  "pairs": 34,
+  "same_vendor": false,
+  "vendors": {
+   "aws:c6a.large": "AMD",
+   "aws:c6i.large": "Intel",
+   "aws:c7g.large": "AWS Graviton3",
+   "aws:m6a.large": "AMD",
+   "aws:m6i.large": "Intel",
+   "aws:m7g.large": "AWS Graviton3",
+   "aws:t3.large": "Intel",
+   "azure:Standard_D2as_v5": "AMD",
+   "azure:Standard_D2ps_v5": "Ampere Altra",
+   "azure:Standard_D2s_v5": "Intel",
+   "gcp:c2d-highcpu-2": "AMD",
+   "gcp:e2-standard-2": "Intel",
+   "gcp:n2-highcpu-2": "Intel",
+   "gcp:n2-standard-2": "Intel",
+   "gcp:n2d-highcpu-2": "AMD",
+   "gcp:n2d-standard-2": "AMD",
+   "gcp:t2a-standard-2": "Ampere Altra"
+  },
+  "per_benchmark": {
+   "cpu_hpc": {
+    "moves": [
+     {
+      "phi": 1.0071828287346911,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.3316424284882298,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.5863543134954463,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.3329084970078582,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.6833248868311874,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.9034550488608676,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.3978130717494567,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9043140151807982,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.1356867594933915,
+      "source": "aws:m7g.large",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 1.1168954208672417,
+      "source": "aws:m7g.large",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.4479539469241678,
+      "source": "aws:c6i.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9822297167691124,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9928683963529097,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.4634327232502011,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.582172666934835,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.3234027219093591,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.7509523417147855,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1068619310510937,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.44032414479397086,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.0009507571195861,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.8805244858591829,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 0.9834537662176036,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.7054534723871628,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 2.513743441366355,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.717703452594304,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 2.2710542036433257,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.7502390465998391,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1058105737751631,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.7556278851816437,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.999050145960904,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.8953389738347434,
+      "source": "gcp:t2a-standard-2",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 1.0168246178425182,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.6906297000151567,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6i.large"
+     },
+     {
+      "phi": 1.0180917792727144,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 34,
+    "n_outside": 26,
+    "median": 1.0000004515402452,
+    "min": 0.3978130717494567,
+    "max": 2.513743441366355,
+    "frac_outside_10pct": 0.7647058823529411,
+    "worst_pair": "m6a.large -> n2-standard-2"
+   },
+   "memory_bandwidth": {
+    "moves": [
+     {
+      "phi": 1.0585232599791308,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.069108068962295,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.9293700260088149,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.0719811864380382,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.8892670996901217,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.8981594148060107,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.7807652593142695,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9005731254360195,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9393192670312499,
+      "source": "aws:m7g.large",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.607642902054574,
+      "source": "aws:m7g.large",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.1557028442452975,
+      "source": "aws:c6i.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9824492533506592,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9447123533399876,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1245215305372984,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.877987344394433,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.012713869376071,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.935359136303804,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1133880951590152,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.869294744834249,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.0026873966806105,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.0646007540764426,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 0.6468970917364976,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.0759976887725828,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.2807946922206555,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.1389685812495645,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.1503578112515485,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.9328521924183986,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.110403999137596,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.9874457437974025,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.9973198060636773,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.6457034166264108,
+      "source": "gcp:t2a-standard-2",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 1.5458409270563438,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.8652743263369096,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6i.large"
+     },
+     {
+      "phi": 1.0178642780677818,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 34,
+    "n_outside": 18,
+    "median": 1.0000036013721438,
+    "min": 0.607642902054574,
+    "max": 1.6457034166264108,
+    "frac_outside_10pct": 0.5294117647058824,
+    "worst_pair": "m7g.large -> t2a-standard-2"
+   },
+   "video_compression_h265": {
+    "moves": [
+     {
+      "phi": 1.0191387559808613,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.0633971291866031,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.7212918660287081,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.0361244019138758,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.8834508502695977,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.9218166735794278,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.6252592285358772,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.8981750311074244,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.8243243243243243,
+      "source": "aws:m7g.large",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.8030888030888031,
+      "source": "aws:m7g.large",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.1433349259436216,
+      "source": "aws:c6i.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9902751913925099,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9812206572769953,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.131924882629108,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.7077464788732394,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.0166666666666666,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9403824521934757,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.084814398200225,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.6782902137232845,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9743532058492689,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.2131147540983607,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 0.9742388758782202,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.386401326699834,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.5993366500829187,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.4129353233830846,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.4742951907131012,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.9651350727314707,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1133687370122374,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.9836065573770492,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.0263218656199493,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.2451923076923075,
+      "source": "gcp:t2a-standard-2",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 1.0264423076923075,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.8746343501880485,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6i.large"
+     },
+     {
+      "phi": 1.0098203092352696,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 34,
+    "n_outside": 18,
+    "median": 1.0000477503138896,
+    "min": 0.6252592285358772,
+    "max": 1.5993366500829187,
+    "frac_outside_10pct": 0.5294117647058824,
+    "worst_pair": "m6a.large -> n2-standard-2"
+   },
+   "apache_benchmark": {
+    "moves": [
+     {
+      "phi": 1.0397146071285635,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.526226695472038,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.639538763946721,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.47706653484992606,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.8747015218636713,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.9488353631687844,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.1531474943618605,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.8601950504315603,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.7987465686577637,
+      "source": "aws:m7g.large",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.6865396808426681,
+      "source": "aws:m7g.large",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 0.556509166981026,
+      "source": "aws:c6i.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 1.0009229038236447,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9618023957187198,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.5334182472983132,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.6151099153189451,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.4588437361358871,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.900321683800127,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.0539236192255137,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.2153293807586847,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9065798807907034,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.2519615598229463,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 0.8595212897081346,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.5636268767022048,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.8671917555120642,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.6257257038060957,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.8228222042782651,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 2.0961436758807164,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.162527033256352,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 2.179391198453342,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.1030467597933202,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.4565800461418141,
+      "source": "gcp:t2a-standard-2",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 1.1634383138311413,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 1.7969155933672063,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6i.large"
+     },
+     {
+      "phi": 0.9990779471424631,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 34,
+    "n_outside": 28,
+    "median": 1.000000425483054,
+    "min": 0.4588437361358871,
+    "max": 2.179391198453342,
+    "frac_outside_10pct": 0.8235294117647058,
+    "worst_pair": "Standard_D2s_v5 -> n2d-standard-2"
+   },
+   "onnx_inference": {
+    "moves": [
+     {
+      "phi": 1.0151571164510167,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.3341959334565618,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.7698706099815157,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.3192236598890943,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.6920362903225806,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.9095262096774194,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.5248235887096774,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.899319556451613,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.7483296213808465,
+      "source": "aws:m7g.large",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.7150077094397806,
+      "source": "aws:m7g.large",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.4383637368711997,
+      "source": "aws:c6i.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9832472603602469,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9850691915513474,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.4450109249817917,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.7583758193736344,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.2995265841223598,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.7495151011360488,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.0994735383762815,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.5770296481019673,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.988778054862843,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.3363095238095237,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 0.9554716117216115,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.2989195678271308,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.9054021608643457,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.3186074429771908,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.7330132052821128,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.7580215776937088,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1119518004763906,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.7695109990191957,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.0113493064312735,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.398586318437762,
+      "source": "gcp:t2a-standard-2",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 1.0466035701449623,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.6952344350499615,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6i.large"
+     },
+     {
+      "phi": 1.0170381757622342,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 34,
+    "n_outside": 24,
+    "median": 1.0000636806470582,
+    "min": 0.5248235887096774,
+    "max": 1.9054021608643457,
+    "frac_outside_10pct": 0.7058823529411765,
+    "worst_pair": "m6a.large -> n2-standard-2"
+   },
+   "llm_inference": {
+    "moves": [
+     {
+      "phi": 1.0226811361936596,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.2835752552772564,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.760962803547171,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.2406398339362303,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.7478096853759528,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.9385819038158908,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.5564347816381879,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9071864641346443,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.677805632974328,
+      "source": "aws:m7g.large",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.6571336535902857,
+      "source": "aws:m7g.large",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.350227894257065,
+      "source": "aws:c6i.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9900518019272545,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9778218885721535,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.33723863110607,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.7440860856976553,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.2131247854573677,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.7790739155251141,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.065437119482496,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.5928462709284626,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9665501331811263,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.4753492024134227,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 0.9695016117034466,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.314124679075738,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.79715580872914,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.3439305198973042,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.6867779204107831,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.8060357024224006,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1023092159492145,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.8243175079659953,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.0346074824994156,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.521760443307758,
+      "source": "gcp:t2a-standard-2",
+      "target": "aws:m7g.large"
+     },
+     {
+      "phi": 1.031457800511509,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.7406157169862273,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6i.large"
+     },
+     {
+      "phi": 1.0100481591502386,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 34,
+    "n_outside": 24,
+    "median": 1.0000499805387466,
+    "min": 0.5564347816381879,
+    "max": 1.79715580872914,
+    "frac_outside_10pct": 0.7058823529411765,
+    "worst_pair": "m6a.large -> n2-standard-2"
+   }
+  }
+ },
+ "delivered_vs_source_L4": {
+  "pairs": 16,
+  "same_vendor": true,
+  "vendors": {
+   "aws:c6a.large": "AMD",
+   "aws:c6i.large": "Intel",
+   "aws:c7g.large": "AWS Graviton3",
+   "aws:m6a.large": "AMD",
+   "aws:m6i.large": "Intel",
+   "aws:m7g.large": "AWS Graviton3",
+   "aws:t3.large": "Intel",
+   "azure:Standard_D2as_v5": "AMD",
+   "azure:Standard_D2ps_v5": "Ampere Altra",
+   "azure:Standard_D2s_v5": "Intel",
+   "gcp:c2d-highcpu-2": "AMD",
+   "gcp:e2-standard-2": "Intel",
+   "gcp:n2-highcpu-2": "Intel",
+   "gcp:n2-standard-2": "Intel",
+   "gcp:n2d-highcpu-2": "AMD",
+   "gcp:n2d-standard-2": "AMD",
+   "gcp:t2a-standard-2": "Ampere Altra"
+  },
+  "per_benchmark": {
+   "cpu_hpc": {
+    "moves": [
+     {
+      "phi": 1.0071828287346911,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.5863543134954463,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9034550488608676,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.9043140151807982,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9822297167691124,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9928683963529097,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.582172666934835,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.1068619310510937,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.0009507571195861,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9834537662176036,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.7054534723871628,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.717703452594304,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.1058105737751631,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.999050145960904,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.0168246178425182,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 1.0180917792727144,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 16,
+    "n_outside": 8,
+    "median": 1.0000004515402452,
+    "min": 0.582172666934835,
+    "max": 1.717703452594304,
+    "frac_outside_10pct": 0.5,
+    "worst_pair": "Standard_D2s_v5 -> n2-standard-2"
+   },
+   "memory_bandwidth": {
+    "moves": [
+     {
+      "phi": 1.0585232599791308,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.9293700260088149,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.8981594148060107,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.9005731254360195,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9824492533506592,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9447123533399876,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.877987344394433,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.1133880951590152,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.0026873966806105,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.6468970917364976,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.0759976887725828,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.1389685812495645,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.110403999137596,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.9973198060636773,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.5458409270563438,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 1.0178642780677818,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 16,
+    "n_outside": 8,
+    "median": 1.0000036013721438,
+    "min": 0.6468970917364976,
+    "max": 1.5458409270563438,
+    "frac_outside_10pct": 0.5,
+    "worst_pair": "Standard_D2ps_v5 -> t2a-standard-2"
+   },
+   "video_compression_h265": {
+    "moves": [
+     {
+      "phi": 1.0191387559808613,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.7212918660287081,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9218166735794278,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.8981750311074244,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9902751913925099,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9812206572769953,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.7077464788732394,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.084814398200225,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.9743532058492689,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9742388758782202,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.386401326699834,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.4129353233830846,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.1133687370122374,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.0263218656199493,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.0264423076923075,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 1.0098203092352696,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 16,
+    "n_outside": 6,
+    "median": 1.0000477503138896,
+    "min": 0.7077464788732394,
+    "max": 1.4129353233830846,
+    "frac_outside_10pct": 0.375,
+    "worst_pair": "Standard_D2s_v5 -> n2-standard-2"
+   },
+   "apache_benchmark": {
+    "moves": [
+     {
+      "phi": 1.0397146071285635,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.639538763946721,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9488353631687844,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.8601950504315603,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 1.0009229038236447,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9618023957187198,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.6151099153189451,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.0539236192255137,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.9065798807907034,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.8595212897081346,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.5636268767022048,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.6257257038060957,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.162527033256352,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.1030467597933202,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.1634383138311413,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 0.9990779471424631,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 16,
+    "n_outside": 10,
+    "median": 1.000000425483054,
+    "min": 0.6151099153189451,
+    "max": 1.6257257038060957,
+    "frac_outside_10pct": 0.625,
+    "worst_pair": "Standard_D2s_v5 -> n2-standard-2"
+   },
+   "onnx_inference": {
+    "moves": [
+     {
+      "phi": 1.0151571164510167,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.7698706099815157,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9095262096774194,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.899319556451613,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9832472603602469,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9850691915513474,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.7583758193736344,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.0994735383762815,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.988778054862843,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9554716117216115,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.2989195678271308,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.3186074429771908,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.1119518004763906,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.0113493064312735,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.0466035701449623,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 1.0170381757622342,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 16,
+    "n_outside": 6,
+    "median": 1.0000636806470582,
+    "min": 0.7583758193736344,
+    "max": 1.3186074429771908,
+    "frac_outside_10pct": 0.375,
+    "worst_pair": "Standard_D2s_v5 -> n2-standard-2"
+   },
+   "llm_inference": {
+    "moves": [
+     {
+      "phi": 1.0226811361936596,
+      "source": "aws:m6i.large",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 0.760962803547171,
+      "source": "aws:m6i.large",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 0.9385819038158908,
+      "source": "aws:m6a.large",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 0.9071864641346443,
+      "source": "aws:m6a.large",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9900518019272545,
+      "source": "aws:c6a.large",
+      "target": "gcp:c2d-highcpu-2"
+     },
+     {
+      "phi": 0.9778218885721535,
+      "source": "azure:Standard_D2s_v5",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 0.7440860856976553,
+      "source": "azure:Standard_D2s_v5",
+      "target": "gcp:n2-standard-2"
+     },
+     {
+      "phi": 1.065437119482496,
+      "source": "azure:Standard_D2as_v5",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 0.9665501331811263,
+      "source": "azure:Standard_D2as_v5",
+      "target": "gcp:n2d-standard-2"
+     },
+     {
+      "phi": 0.9695016117034466,
+      "source": "azure:Standard_D2ps_v5",
+      "target": "gcp:t2a-standard-2"
+     },
+     {
+      "phi": 1.314124679075738,
+      "source": "gcp:n2-standard-2",
+      "target": "aws:m6i.large"
+     },
+     {
+      "phi": 1.3439305198973042,
+      "source": "gcp:n2-standard-2",
+      "target": "azure:Standard_D2s_v5"
+     },
+     {
+      "phi": 1.1023092159492145,
+      "source": "gcp:n2d-standard-2",
+      "target": "aws:m6a.large"
+     },
+     {
+      "phi": 1.0346074824994156,
+      "source": "gcp:n2d-standard-2",
+      "target": "azure:Standard_D2as_v5"
+     },
+     {
+      "phi": 1.031457800511509,
+      "source": "gcp:t2a-standard-2",
+      "target": "azure:Standard_D2ps_v5"
+     },
+     {
+      "phi": 1.0100481591502386,
+      "source": "gcp:c2d-highcpu-2",
+      "target": "aws:c6a.large"
+     }
+    ],
+    "n": 16,
+    "n_outside": 6,
+    "median": 1.0000499805387466,
+    "min": 0.7440860856976553,
+    "max": 1.3439305198973042,
+    "frac_outside_10pct": 0.375,
+    "worst_pair": "Standard_D2s_v5 -> n2-standard-2"
+   }
+  }
+ }
+}

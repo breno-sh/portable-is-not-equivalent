@@ -1,0 +1,67 @@
+RUBRICA DE TRIAGEM — auditoria de alegacoes de portabilidade (AINA 2027, RQ1)
+=============================================================================
+Versao 1, 26/11/2026.  Decide-se SO por titulo + resumo + palavras-chave.
+Nunca inferir nada do nome do venue, do prestigio da editora ou dos autores.
+
+O QUE A AUDITORIA PERGUNTA
+--------------------------
+Trabalhos publicados afirmam que um sistema e "portavel", "neutro em relacao ao
+provedor" ou "agnostico de nuvem", ou que recursos de provedores diferentes sao
+equivalentes/intercambiaveis.  A auditoria mede COMO essa afirmacao e validada.
+Logo, interessa todo registro que FAZ ou AVALIA uma afirmacao desse tipo.
+
+INCLUIR  (decision = "include")
+-------------------------------
+O registro afirma ou avalia qualquer uma destas coisas:
+  * mover/implantar um sistema entre provedores diferentes (ou "sem alteracao");
+  * independencia, neutralidade ou agnosticismo em relacao ao provedor;
+  * que recursos de provedores diferentes sao equivalentes, comparaveis ou
+    intercambiaveis a partir de uma declaracao (vCPU/RAM, tipo de instancia, SLA);
+  * interoperabilidade ou federacao entre nuvens de provedores distintos;
+  * migracao entre provedores, incluindo ferramenta, padrao ou modelo que a sustente;
+  * medicao de desempenho/custo ATRAVES de provedores ou de tipos de instancia.
+
+EXCLUIR  (decision = "exclude")
+-------------------------------
+A nuvem aparece apenas como onde a coisa roda, sem nenhuma afirmacao entre
+provedores.  Exemplos: escalonamento dentro de um provedor; deteccao de intrusao
+numa nuvem; aplicacao de IA implantada na nuvem; ontologia de dominio sem relacao
+com provedor.  Excluir tambem trabalho que nao e de computacao.
+
+UNCLEAR  (decision = "unclear")
+-------------------------------
+Use quando o titulo sugere a afirmacao mas falta resumo para decidir, ou quando o
+resumo e ambiguo de verdade.  NAO use "unclear" para fugir de decisao: se o titulo
+e explicito ("A Framework for Cloud-Agnostic Deployment"), decida include.
+
+CAMPOS DE SAIDA (uma linha JSON por registro, na ordem do lote)
+---------------------------------------------------------------
+  id              string, exatamente como veio
+  decision        "include" | "exclude" | "unclear"
+  claim_type      lista, vazia se exclude.  Codigos:
+                    "P" portabilidade   "N" neutralidade/agnosticismo
+                    "E" equivalencia    "M" migracao
+                    "I" interoperabilidade/federacao
+                    "B" benchmark entre provedores ou tipos
+  validation      como a afirmacao e sustentada, pelo registro APENAS:
+                    "none_stated"             nada dito
+                    "single_case"             um caso/estudo de caso unico
+                    "prototype_demo"          prototipo, demonstracao, "we implemented"
+                    "simulation"              simulador (CloudSim e afins)
+                    "measured_one_provider"   mediu, mas num provedor so
+                    "measured_multi_provider" mediu em 2+ provedores
+                    "formal"                  prova, modelo formal, verificacao
+                    "unclear_from_abstract"   sem resumo, ou resumo nao diz
+  n_providers     inteiro, ou null se nao der para saber
+  priority        1 nucleo da auditoria | 2 trabalho relacionado | 3 periferia
+  reason          UMA frase.  Cite as palavras do proprio registro quando houver.
+
+REGRAS DURAS
+------------
+1. Sem resumo => validation = "unclear_from_abstract", SEMPRE.  Nunca adivinhar
+   que "deve ter sido um prototipo".
+2. "measured_multi_provider" exige que o registro diga que mediu em mais de um
+   provedor.  Dizer que SUPORTA varias nuvens nao e medir.
+3. Nao inventar id.  Nao reordenar.  Nao omitir registro.  O numero de linhas de
+   saida tem de ser igual ao numero de linhas do lote.
+4. Se um registro aparecer duas vezes, trate as duas ocorrencias igual.

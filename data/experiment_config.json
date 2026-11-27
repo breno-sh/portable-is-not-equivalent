@@ -1,0 +1,298 @@
+{
+  "experiment_name": "MetricBox 2026 Multi-Cloud Benchmark",
+  "version": "1.0",
+  "runs_per_cpu_model": 30,
+  "docker_images": {
+    "x86_64": "metricbox2026/metricbox2026-x86:latest",
+    "arm64": "metricbox2026/metricbox2026-arm64:latest"
+  },
+  "aws": {
+    "regions": {
+      "us-east-1": {
+        "name": "N. Virginia",
+        "base_ami_x86": "ami-04eaa218f1349d88b",
+        "base_ami_arm": "ami-0bc0f64eea5d47edf",
+        "custom_ami_x86": null,
+        "custom_ami_arm": null
+      },
+      "eu-west-1": {
+        "name": "Ireland",
+        "base_ami_x86": "ami-03957e4cfe042cca1",
+        "base_ami_arm": "ami-0476c6b26004a1760",
+        "custom_ami_x86": null,
+        "custom_ami_arm": null
+      }
+    },
+    "instances": {
+      "m6i.large": {
+        "family": "General Purpose",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "Intel Xeon (Ice Lake)",
+        "price_hr": 0.096
+      },
+      "m6a.large": {
+        "family": "General Purpose",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "AMD EPYC (Milan)",
+        "price_hr": 0.0864
+      },
+      "m7g.large": {
+        "family": "General Purpose",
+        "arch": "arm64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "AWS Graviton3 (Neoverse V1)",
+        "price_hr": 0.0816
+      },
+      "c6i.large": {
+        "family": "Compute Optimized",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 4,
+        "processor": "Intel Xeon (Ice Lake)",
+        "price_hr": 0.085
+      },
+      "c6a.large": {
+        "family": "Compute Optimized",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 4,
+        "processor": "AMD EPYC (Milan)",
+        "price_hr": 0.0765
+      },
+      "c7g.large": {
+        "family": "Compute Optimized",
+        "arch": "arm64",
+        "vcpus": 2,
+        "ram_gb": 4,
+        "processor": "AWS Graviton3 (Neoverse V1)",
+        "price_hr": 0.0725
+      },
+      "t3.large": {
+        "family": "Burstable",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "Intel Xeon (Nitro)",
+        "price_hr": 0.0832
+      }
+    }
+  },
+  "gcp": {
+    "regions": {
+      "us-east1": {
+        "name": "S. Carolina",
+        "zone": "us-east1-b",
+        "image_family_x86": "ubuntu-2404-lts-amd64",
+        "image_family_arm": "ubuntu-2404-lts-arm64",
+        "image_project": "ubuntu-os-cloud",
+        "custom_image_x86": null,
+        "custom_image_arm": null
+      },
+      "europe-west1": {
+        "name": "Belgium",
+        "zone": "europe-west1-b",
+        "image_family_x86": "ubuntu-2404-lts-amd64",
+        "image_family_arm": "ubuntu-2404-lts-arm64",
+        "image_project": "ubuntu-os-cloud",
+        "custom_image_x86": null,
+        "custom_image_arm": null
+      }
+    },
+    "instances": {
+      "n2-standard-2": {
+        "family": "General Purpose",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "Intel Xeon (Cascade/Ice Lake)",
+        "price_hr": 0.0971
+      },
+      "n2d-standard-2": {
+        "family": "General Purpose",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "AMD EPYC (Milan)",
+        "price_hr": 0.0845
+      },
+      "t2a-standard-2": {
+        "family": "General Purpose",
+        "arch": "arm64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "Ampere Altra",
+        "price_hr": 0.077,
+        "alt_zones": {
+          "us-east1": "us-central1-a",
+          "europe-west1": "europe-west4-c"
+        }
+      },
+      "n2-highcpu-2": {
+        "family": "Compute Optimized",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 2,
+        "processor": "Intel Xeon (Cascade/Ice Lake)",
+        "price_hr": 0.0717
+      },
+      "n2d-highcpu-2": {
+        "family": "Compute Optimized",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 2,
+        "processor": "AMD EPYC (Milan)",
+        "price_hr": 0.0624
+      },
+      "c2d-highcpu-2": {
+        "family": "Compute Optimized",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 4,
+        "processor": "AMD EPYC (Genoa)",
+        "price_hr": 0.075,
+        "price_note": "Verificado via Cloud Billing Catalog API (Compute Engine, us-east1), 2026-07-23: C2D core $0.029563/vCPU-hr + C2D ram $0.003959/GiB-hr => 2*0.029563+4*0.003959=0.074962 ~= 0.0750/hr. Corrige valor anterior (0.073), que estava ~2.7% abaixo do preco real. Ver rerun/prices_verified.json."
+      },
+      "e2-standard-2": {
+        "family": "Burstable",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "Intel/AMD (shared)",
+        "price_hr": 0.067,
+        "alt_zones": {
+          "us-east1": "us-east1-d"
+        }
+      }
+    }
+  },
+  "azure": {
+    "_note": "Azure identifica imagens por URN (publisher:offer:sku:version), nao por image-family. Confirmar URNs com: az vm image list --offer ubuntu-24_04-lts --publisher Canonical --all. price_hr verificados via Azure Retail Prices API em 2026-07-23 (ver rerun/prices_verified.json) - os 3 valores conferem com os placeholders anteriores.",
+    "regions": {
+      "westus2": {
+        "name": "West US 2",
+        "image_urn_x86": "/subscriptions/<subscription-id>/resourceGroups/mbxbake/providers/Microsoft.Compute/images/metricbox-x86-img",
+        "image_urn_arm": "/subscriptions/<subscription-id>/resourceGroups/mbxbake/providers/Microsoft.Compute/galleries/mbxgallery/images/metricbox-arm/versions/1.0.0",
+        "_image_note": "x86 = imagem BAKEADA classica (Microsoft.Compute/images metricbox-x86-img, docker+container pre-carregados, docker run instantaneo). arm = imagem BAKEADA via Azure Compute Gallery (mbxgallery/metricbox-arm/1.0.0): imagens managed classicas NAO suportam Arm64, so gallery com --architecture Arm64. Docker+container arm64 (3.49GB) pre-carregados. Startup e idempotente: pula install/pull se ja presentes.",
+        "_note": "westus2 escolhida no smoke test 2026-07-20: sub pay-as-you-go nova nao tinha capacidade em eastus (SkuNotAvailable) nem elegibilidade em westeurope (RequestDisallowedByAzure). Probe de 9 regioes: SO westus2 aceitou os 3 SKUs (D2s_v5 Intel, D2as_v5 AMD, D2ps_v6 Cobalt-arm64). Azure fica single-region -> nota metodologica no paper (AWS/GCP sao dual-region)."
+      }
+    },
+    "instances": {
+      "Standard_D2s_v5": {
+        "family": "General Purpose",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "Intel Xeon (Ice Lake, 3rd Gen)",
+        "price_hr": 0.096,
+        "price_note": "Verificado via Azure Retail Prices API (armRegionName=westus2, priceType=Consumption, meter Linux 'D2s v5'), 2026-07-23: $0.096/hr. Confirma o placeholder anterior. Ver rerun/prices_verified.json."
+      },
+      "Standard_D2as_v5": {
+        "family": "General Purpose",
+        "arch": "x86_64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "AMD EPYC (Milan, 3rd Gen)",
+        "price_hr": 0.086,
+        "price_note": "Verificado via Azure Retail Prices API (armRegionName=westus2, priceType=Consumption, meter Linux 'D2as v5'), 2026-07-23: $0.086/hr. Confirma o placeholder anterior. Ver rerun/prices_verified.json."
+      },
+      "Standard_D2ps_v5": {
+        "family": "General Purpose",
+        "arch": "arm64",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "processor": "Ampere Altra (Neoverse-N1)",
+        "price_hr": 0.077,
+        "price_note": "Verificado via Azure Retail Prices API (armRegionName=westus2, priceType=Consumption, meter Linux 'D2ps v5'), 2026-07-23: $0.077/hr. Confirma o placeholder anterior. Ver rerun/prices_verified.json. SKU arm64 validado no smoke 2026-07-21 (imagem gallery mbxgallery/metricbox-arm). Cobalt D2ps_v6 fica pro fim (quota DPSv6=0 no free-trial, exige upgrade PAYG)."
+      }
+    }
+  },
+  "estimated_cost": {
+    "aws_per_region": "$20-25",
+    "gcp_per_region": "$18-22",
+    "azure_per_region": "$18-22 (PLACEHOLDER)",
+    "total_2_regions_2_providers": "$75-95",
+    "ami_creation": "$1-2"
+  },
+  "disk_tiers": {
+    "_note": "Experimento de disco controlado (artigo/PLANO_EXPERIMENTO_DISCO.md). Só io_rand_read_iops + oltp_postgresql sao disk-bound (ANALISE_SENSIBILIDADE.md); 1 instancia Intel por provedor por tier. ssd3000/ssd6000 sao CASADOS entre provedores (IOPS/throughput identicos - o sysbench fileio usa blocos de 16KiB, entao 3000 IOPS ~= 47 MB/s << qualquer throughput provisionado aqui -> o teste e limitado por IOPS, nao por throughput). hdd NAO e casado: caracteriza o tier economico default de cada provedor (st1/Standard_LRS/pd-standard tem semanticas de IOPS bem diferentes) - sem claim de matching, ver §3.1 do plano. instance_type de cada tier fica FORA do catalogo 'instances' de cada provedor (acima) de proposito: o sweep principal (14 tipos, 2 vCPU, sem disco dedicado) nao deve ganhar tipos novos por acidente (m6i.xlarge/Standard_D4s_v5/n4-standard-2/4 nao sao 2vCPU e quebrariam esse invariante se entrassem no default full-sweep). Precos de disco (gp3/st1, PremiumV2_LRS/Standard_LRS, hyperdisk-balanced/pd-standard) verificados nas pricing APIs em 2026-07-23 - ver rerun/prices_verified.json (secao disk_pricing) para $/GB-mes, $/IOPS-mes e $/throughput-mes de cada tier, incluindo baselines gratuitos (gp3 e PremiumV2_LRS incluem 3000 IOPS + 125 MB/s de graca; hyperdisk-balanced e pd-standard nao tem baseline confirmado do mesmo jeito - ver notas no arquivo).",
+    "hdd": {
+      "aws": {
+        "instance_type": "m6i.large",
+        "volume_type": "st1",
+        "size_gb": 125,
+        "device_name": "/dev/sdf"
+      },
+      "azure": {
+        "instance_type": "Standard_D2s_v5",
+        "sku": "Standard_LRS",
+        "size_gb": 64,
+        "caching": "None",
+        "zonal": false
+      },
+      "gcp": {
+        "instance_type": "n2-standard-2",
+        "disk_type": "pd-standard",
+        "size_gb": 125,
+        "device_name": "diskbench"
+      }
+    },
+    "ssd3000": {
+      "aws": {
+        "instance_type": "m6i.large",
+        "volume_type": "gp3",
+        "size_gb": 64,
+        "iops": 3000,
+        "throughput_mbps": 125,
+        "device_name": "/dev/sdf"
+      },
+      "azure": {
+        "instance_type": "Standard_D2s_v5",
+        "sku": "Premium_LRS",
+        "size_gb": 512,
+        "caching": "None",
+        "zonal": false,
+        "_note": "Premium SSD v1 P20 (512GiB=2300 IOPS baseline). Fallback do PremiumV2_LRS zonal, que falha no az-CLI (bug 'content already consumed' no vm-create zonal de D2s_v5). Como o sysbench fileio e QD1 (satura ~1615 reads/s acima do joelho, ver ANALISE_DISCO_AWS.md), 2300 IOPS > joelho -> io plateia igual ao gp3@3000 da AWS. Nao-zonal = mesmo code path do tier hdd que rodou 10/10."
+      },
+      "gcp": {
+        "instance_type": "n4-standard-2",
+        "disk_type": "hyperdisk-balanced",
+        "size_gb": 64,
+        "iops": 3000,
+        "throughput_mbps": 140,
+        "device_name": "diskbench"
+      }
+    },
+    "ssd6000": {
+      "aws": {
+        "instance_type": "m6i.xlarge",
+        "volume_type": "gp3",
+        "size_gb": 64,
+        "iops": 6000,
+        "throughput_mbps": 250,
+        "device_name": "/dev/sdf"
+      },
+      "azure": {
+        "instance_type": "Standard_D4s_v5",
+        "sku": "PremiumV2_LRS",
+        "size_gb": 64,
+        "iops": 6000,
+        "mbps": 250,
+        "caching": "None",
+        "zonal": true
+      },
+      "gcp": {
+        "instance_type": "n4-standard-4",
+        "disk_type": "hyperdisk-balanced",
+        "size_gb": 64,
+        "iops": 6000,
+        "throughput_mbps": 250,
+        "device_name": "diskbench"
+      }
+    }
+  }
+}

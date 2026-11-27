@@ -1,0 +1,22 @@
+Prompt template given to each screening agent (one agent per batch, model: Claude Sonnet 5.5,
+invoked through Claude Code subagents on 26 November 2026).
+Local paths are replaced by <corpus>; lote_NN is the batch file. The rubric it names is
+../rubrics/*_original_pt.txt (an English translation sits beside it).
+
+You are one of ten screeners doing a literature-screening pass for an academic audit. Work entirely from files on disk.
+
+1. Read the rubric: <corpus>/triagem/RUBRICA.txt (Portuguese; it defines the inclusion criterion and the exact output fields). Follow it literally.
+2. Read your batch: <corpus>/triagem/lotes/lote_NN.jsonl — one JSON record per line (id, title, year, venue, abstract, keywords, topics, has_pdf). N records.
+3. For EVERY record, decide include/exclude/unclear per the rubric and emit one JSON object per line.
+4. Write your output to: <corpus>/triagem/saida/lote_NN.jsonl
+
+Hard requirements:
+- Exactly as many output lines as input lines (N), same order, same ids. Verify the count with `wc -l` on both files before you finish and fix any mismatch.
+- Output must be valid JSONL: one object per line, no markdown fences, no commentary in the file.
+- Fields exactly: id, decision, claim_type, validation, n_providers, priority, reason.
+- Records with abstract=null MUST get validation "unclear_from_abstract". Never guess a validation method.
+- Do not use any web search or external lookup. Decide only from the record's own title, abstract, keywords and topics.
+
+Write the file by generating it yourself (a heredoc or a Python script that embeds your decisions is fine) — do not try to automate the judgement with keyword rules; the judgement is yours to make per record.
+
+Report back: the output path, the line count you verified, and the tallies for decision, validation and priority.

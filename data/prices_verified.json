@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "purpose": "Verified current on-demand instance and disk prices for the MetricBox cost/recommender analysis. Replaces PLACEHOLDER values previously in experiment_config.json.",
+    "verified_date": "2026-07-23",
+    "currency": "USD",
+    "methodology": "AWS: aws pricing get-products (Pricing API, endpoint region us-east-1, OS=Linux, tenancy=Shared, preInstalledSw=NA, capacitystatus=Used). Azure: Azure Retail Prices API (prices.azure.com/api/retail/prices), armRegionName=westus2, priceType=Consumption, non-Windows (Linux) SKU rows. GCP: Cloud Billing Catalog API (cloudbilling.googleapis.com/v1/services/6F81-5844-456A/skus, service 6F81-5844-456A = Compute Engine), SKUs whose serviceRegions include us-east1 (displayed as 'South Carolina'/'Americas' in descriptions); GCP predefined machine types are priced as (vCPU core rate x vcpus) + (RAM rate x ram_gb) — both components fetched and combined below.",
+    "not_fabricated": "Every price below was read directly from the cited API response. No number was estimated, extrapolated, or copied from memory of public pricing pages."
+  },
+
+  "instances": {
+    "aws": {
+      "region": "us-east-1",
+      "source": "AWS Pricing API (AmazonEC2), get-products, region=us-east-1, location='US East (N. Virginia)', OS=Linux, tenancy=Shared",
+      "date": "2026-07-23",
+      "prices_usd_per_hr": {
+        "m6i.large":  {"price_hr": 0.0960, "match_vs_config_placeholder": "matches (0.096)"},
+        "m6a.large":  {"price_hr": 0.0864, "match_vs_config_placeholder": "matches (0.0864)"},
+        "m7g.large":  {"price_hr": 0.0816, "match_vs_config_placeholder": "matches (0.0816)"},
+        "c6i.large":  {"price_hr": 0.0850, "match_vs_config_placeholder": "matches (0.085)"},
+        "c6a.large":  {"price_hr": 0.0765, "match_vs_config_placeholder": "matches (0.0765)"},
+        "c7g.large":  {"price_hr": 0.0725, "match_vs_config_placeholder": "matches (0.0725)"},
+        "t3.large":   {"price_hr": 0.0832, "match_vs_config_placeholder": "matches (0.0832)"}
+      }
+    },
+
+    "gcp": {
+      "region": "us-east1",
+      "source": "Cloud Billing Catalog API, Compute Engine service 6F81-5844-456A, SKUs with serviceRegions containing us-east1. Predefined machine type price = vCPU-core-rate * vcpus + RAM-rate(per GiB) * ram_gb.",
+      "date": "2026-07-23",
+      "component_rates_usd_per_unit_hr": {
+        "N2_core": 0.031611, "N2_ram_gib": 0.004237,
+        "N2D_core": 0.027502, "N2D_ram_gib": 0.003686,
+        "T2A_core": 0.024900, "T2A_ram_gib": 0.003400,
+        "C2D_core": 0.029563, "C2D_ram_gib": 0.003959,
+        "E2_core": 0.02181159, "E2_ram_gib": 0.00292353
+      },
+      "prices_usd_per_hr": {
+        "n2-standard-2":   {"vcpus": 2, "ram_gb": 8, "price_hr": 0.097118, "rounded": 0.0971, "match_vs_config_placeholder": "matches (0.0971)"},
+        "n2d-standard-2":  {"vcpus": 2, "ram_gb": 8, "price_hr": 0.084492, "rounded": 0.0845, "match_vs_config_placeholder": "matches (0.0845)"},
+        "t2a-standard-2":  {"vcpus": 2, "ram_gb": 8, "price_hr": 0.077000, "rounded": 0.0770, "match_vs_config_placeholder": "matches (0.077)"},
+        "n2-highcpu-2":    {"vcpus": 2, "ram_gb": 2, "price_hr": 0.071696, "rounded": 0.0717, "match_vs_config_placeholder": "matches (0.0717)"},
+        "n2d-highcpu-2":   {"vcpus": 2, "ram_gb": 2, "price_hr": 0.062376, "rounded": 0.0624, "match_vs_config_placeholder": "matches (0.0624)"},
+        "c2d-highcpu-2":   {"vcpus": 2, "ram_gb": 4, "price_hr": 0.074962, "rounded": 0.0750, "match_vs_config_placeholder": "MISMATCH - config had 0.073, verified value is 0.0750 (+2.7%). Updated."},
+        "e2-standard-2":   {"vcpus": 2, "ram_gb": 8, "price_hr": 0.067114, "rounded": 0.0671, "match_vs_config_placeholder": "matches (0.067, rounds the same)"}
+      }
+    },
+
+    "azure": {
+      "region": "westus2",
+      "source": "Azure Retail Prices API (prices.azure.com/api/retail/prices), armRegionName=westus2, priceType=Consumption, non-Windows (Linux) rows only.",
+      "date": "2026-07-23",
+      "prices_usd_per_hr": {
+        "Standard_D2s_v5":  {"price_hr": 0.096, "match_vs_config_placeholder": "matches (0.096) - PLACEHOLDER flag can be removed, verified correct"},
+        "Standard_D2as_v5": {"price_hr": 0.086, "match_vs_config_placeholder": "matches (0.086) - PLACEHOLDER flag can be removed, verified correct"},
+        "Standard_D2ps_v5": {"price_hr": 0.077, "match_vs_config_placeholder": "matches (0.077) - PLACEHOLDER flag can be removed, verified correct"}
+      }
+    }
+  },
+
+  "disk_pricing": {
+    "aws": {
+      "region": "us-east-1",
+      "source": "AWS Pricing API (AmazonEC2), get-products, location='US East (N. Virginia)', volumeApiName=gp3/st1",
+      "date": "2026-07-23",
+      "gp3": {
+        "capacity_usd_per_gb_month": 0.08,
+        "provisioned_iops_usd_per_iops_month": 0.005,
+        "provisioned_throughput_usd_per_mibps_month": 0.04,
+        "baseline_included_free": {"iops": 3000, "throughput_mibps": 125},
+        "note": "Baseline 3000 IOPS and 125 MiB/s throughput are included free with every gp3 volume regardless of size; only IOPS/throughput provisioned ABOVE baseline are billed. ssd3000 tier (iops=3000, throughput=125) therefore incurs $0 extra beyond capacity; ssd6000 (iops=6000, throughput=250) bills for 3000 extra IOPS and 125 extra MiB/s."
+      },
+      "st1": {
+        "capacity_usd_per_gb_month": 0.045,
+        "note": "Throughput Optimized HDD - IOPS/throughput scale with volume size, not separately billed."
+      }
+    },
+
+    "azure": {
+      "region": "westus2",
+      "source": "Azure Retail Prices API, armRegionName=westus2, priceType=Consumption",
+      "date": "2026-07-23",
+      "PremiumV2_LRS": {
+        "capacity_usd_per_gib_hr": 0.00011,
+        "capacity_usd_per_gib_month_730h": 0.0803,
+        "provisioned_iops_usd_per_iops_hr_above_baseline": 0.000007,
+        "provisioned_iops_usd_per_iops_month_730h_above_baseline": 0.00511,
+        "provisioned_throughput_usd_per_mbps_hr_above_baseline": 0.000055,
+        "provisioned_throughput_usd_per_mbps_month_730h_above_baseline": 0.04015,
+        "baseline_included_free": {"iops": 3000, "throughput_mbps": 125},
+        "note": "Premium SSD v2 (used for ssd3000/ssd6000 tiers). Same baseline structure as AWS gp3: first 3000 IOPS and 125 MBps included free; the API returned two tiered rate rows per meter (0 below tierMinimumUnits, then non-zero rate above it), confirming the free baseline. ssd3000 config (iops=3000, mbps=125) => $0 extra beyond capacity; ssd6000 (iops=6000, mbps=250) => extra 3000 IOPS + 125 MBps billed."
+      },
+      "Standard_LRS_HDD": {
+        "billing_model": "fixed-size buckets (managed disk 'S' performance tiers), not linear per-GB",
+        "matching_tier_for_config_size_64gb": "S6",
+        "S6_disk_usd_per_month": 3.008,
+        "S6_disk_operations_usd_per_10k_ops": 0.0005,
+        "note": "Standard HDD Managed Disks bill by nearest disk-size tier: S4=32GiB $1.536/mo, S6=64GiB $3.008/mo, S10=128GiB $5.888/mo, etc. The disk_tiers.hdd.azure config (size_gb=64) maps exactly to the S6 tier."
+      }
+    },
+
+    "gcp": {
+      "region": "us-east1",
+      "source": "Cloud Billing Catalog API, Compute Engine service 6F81-5844-456A, SKUs with serviceRegions containing us-east1 (displayed as 'South Carolina')",
+      "date": "2026-07-23",
+      "hyperdisk-balanced": {
+        "capacity_usd_per_gib_month": 0.09,
+        "provisioned_iops_usd_per_iops_month": 0.006,
+        "provisioned_throughput_usd_per_mbps_month": 0.045,
+        "note": "No explicit free-baseline tier was found in the three Hyperdisk Balanced SKUs (Capacity/IOPS/Throughput) the way AWS gp3 and Azure PremiumV2 have one - GCP documentation states a small amount of IOPS/throughput scales with capacity for Hyperdisk Balanced, but the Catalog API SKUs here returned flat per-unit rates with no zero-priced tier row, so treat provisioned IOPS/throughput as billed from the first unit unless cross-checked against the GCP console calculator for the exact tier used (n4-standard-2/4, out of scope for this pass - not in the price_hr instance catalog)."
+      },
+      "pd-standard": {
+        "capacity_usd_per_gib_month": 0.04,
+        "note": "Storage PD Capacity SKU. Catalog API shows a tiered_rate with 0-usd for startUsageAmount=0 then $0.04/GiB-month from startUsageAmount=30 GiB - this is GCP's per-project 30 GB-month Always Free tier for standard persistent disk, not a per-disk discount; for the 125 GB disk in disk_tiers.hdd.gcp, effectively ~$0.04/GiB-month applies to the bulk of the capacity."
+      }
+    }
+  },
+
+  "could_not_confirm": [],
+
+  "n4_instances_note": "disk_tiers.ssd3000/ssd6000.gcp reference n4-standard-2 and n4-standard-4, which are NOT in the gcp.instances price_hr catalog (intentionally excluded per experiment_config.json's disk_tiers._note, so the 2-vCPU sweep invariant isn't broken). Their $/hr was not fetched in this pass since the task scoped price_hr verification to the instances{} blocks; fetch separately if the disk-tier VM-hour cost is needed for the paper's cost analysis."
+}

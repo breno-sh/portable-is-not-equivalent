@@ -1,0 +1,68 @@
+SCREENING RUBRIC -- audit of portability claims
+(English translation of screening_rubric_original_pt.txt; the agents received the Portuguese original)
+=============================================================================
+Version 1, 26/11/2026. Decide ONLY from title + abstract + keywords.
+Never infer anything from the venue's name, the publisher's prestige or the authors.
+
+WHAT THE AUDIT ASKS
+-------------------
+Published work states that a system is "portable", "provider-neutral" or
+"cloud-agnostic", or that resources of different providers are
+equivalent/interchangeable. The audit measures HOW that statement is validated.
+So every record that MAKES or EVALUATES such a statement is of interest.
+
+INCLUDE  (decision = "include")
+-------------------------------
+The record states or evaluates any of these:
+  * moving/deploying a system between different providers (or "without change");
+  * independence, neutrality or agnosticism with respect to the provider;
+  * that resources of different providers are equivalent, comparable or
+    interchangeable from a declaration (vCPU/RAM, instance type, SLA);
+  * interoperability or federation between clouds of distinct providers;
+  * migration between providers, including a tool, standard or model supporting it;
+  * measurement of performance/cost ACROSS providers or instance types.
+
+EXCLUDE  (decision = "exclude")
+-------------------------------
+The cloud appears only as where the thing runs, with no cross-provider statement.
+Examples: scheduling inside one provider; intrusion detection in a cloud; an AI
+application deployed in the cloud; a domain ontology unrelated to providers.
+Also exclude work that is not about computing.
+
+UNCLEAR  (decision = "unclear")
+-------------------------------
+Use when the title suggests the statement but there is no abstract to decide, or
+when the abstract is genuinely ambiguous. Do NOT use "unclear" to avoid a decision:
+if the title is explicit ("A Framework for Cloud-Agnostic Deployment"), decide include.
+
+OUTPUT FIELDS (one JSON line per record, in batch order)
+--------------------------------------------------------
+  id              string, exactly as received
+  decision        "include" | "exclude" | "unclear"
+  claim_type      list, empty if exclude. Codes:
+                    "P" portability   "N" neutrality/agnosticism
+                    "E" equivalence   "M" migration
+                    "I" interoperability/federation
+                    "B" benchmark across providers or types
+  validation      how the statement is supported, by the record ONLY:
+                    "none_stated"             nothing said
+                    "single_case"             one case / single case study
+                    "prototype_demo"          prototype, demonstration, "we implemented"
+                    "simulation"              simulator (CloudSim and the like)
+                    "measured_one_provider"   measured, but on one provider
+                    "measured_multi_provider" measured on 2+ providers
+                    "formal"                  proof, formal model, verification
+                    "unclear_from_abstract"   no abstract, or the abstract does not say
+  n_providers     integer, or null if it cannot be known
+  priority        1 audit core | 2 related work | 3 periphery
+  reason          ONE sentence. Quote the record's own words when possible.
+
+HARD RULES
+----------
+1. No abstract => validation = "unclear_from_abstract", ALWAYS. Never guess
+   that "it must have been a prototype".
+2. "measured_multi_provider" requires the record to say it measured on more than
+   one provider. Saying it SUPPORTS several clouds is not measuring.
+3. Do not invent ids. Do not reorder. Do not omit records. The number of output
+   lines must equal the number of lines in the batch.
+4. If a record appears twice, treat both occurrences alike.

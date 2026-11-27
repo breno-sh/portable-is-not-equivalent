@@ -1,0 +1,63 @@
+RUBRICA — CODIFICACAO CONTRA O TEXTO INTEGRAL
+=============================================
+Versao 1, 27/11/2026.  Substitui a triagem por resumo: aqui vale o PDF inteiro.
+
+POR QUE ESTA PASSADA EXISTE
+---------------------------
+A triagem anterior decidiu por titulo, resumo e palavras-chave.  Isso basta para
+excluir, mas nao para AFIRMAR que um artigo nao validou nada: a validacao mora
+na secao de avaliacao, nao no resumo.  Um artigo que o resumo nao descreve pode
+ter medido em tres provedores na secao 5.  Esta passada corrige isso.
+
+Portanto: a sua codificacao SUBSTITUI a anterior.  Se o texto integral mostrar
+medicao que o resumo nao mencionava, registre a medicao.  O proposito desta
+passada e' justamente encontrar o que o resumo escondia.
+
+O QUE CODIFICAR, POR ARTIGO
+---------------------------
+  id                 string, exatamente como veio na fila
+  decision           "include" | "exclude"
+                     Mantenha include se o artigo AFIRMA ou AVALIA portabilidade,
+                     neutralidade/agnosticismo, equivalencia de recursos entre
+                     provedores, migracao entre provedores, interoperabilidade
+                     entre nuvens, ou mede atraves de provedores.
+                     Mude para exclude se o texto integral mostrar que a nuvem e'
+                     so' onde a coisa roda.  Explique no campo reason.
+  claim_type         lista: "P" portabilidade, "N" neutralidade/agnosticismo,
+                     "E" equivalencia, "M" migracao, "I" interoperabilidade,
+                     "B" benchmark entre provedores ou tipos.  Vazio se exclude.
+  validation         a evidencia MAIS FORTE que o artigo de fato apresenta:
+                       "none_stated"             nada; so' afirma
+                       "prototype_demo"          implementou/demonstrou, sem medir
+                       "single_case"             um caso ou estudo de caso
+                       "simulation"              simulador (CloudSim e afins)
+                       "measured_one_provider"   mediu, num provedor so'
+                       "measured_multi_provider" mediu em 2 ou mais provedores
+                       "formal"                  prova ou verificacao formal
+  n_providers        inteiro: em quantos provedores DISTINTOS o artigo mediu.
+                     0 se nao mediu.  Provedor = AWS, Azure, GCP, IBM, Oracle,
+                     Alibaba, OpenStack privado etc.  Duas REGIOES do mesmo
+                     provedor contam como 1.  Dois tipos de instancia do mesmo
+                     provedor contam como 1.
+  providers          lista com os nomes, como o artigo os chama.  [] se nenhum.
+  tolerance          o artigo declara uma FAIXA dentro da qual dois alvos sao
+                     considerados equivalentes?  "sim: <qual>" ou "nao".
+                     Isto e' um achado central -- nao deixe em branco.
+  evidence_where     secao e pagina onde a validacao e' descrita, ex. "Sec. 5, p. 8".
+                     "n/a" se nao ha validacao.
+  quote              UMA citacao curta (ate 15 palavras) entre aspas, com pagina,
+                     que sustente a sua codificacao.  "" se nao houver.
+  reason             uma frase sua, explicando a codificacao.
+  changed_from_abstract  true se a sua codificacao difere do que o resumo sugeria
+                     (por exemplo, o resumo nao mencionava medicao e o artigo mede).
+
+REGRAS DURAS
+------------
+1. Leia a secao de avaliacao/experimentos INTEIRA antes de codificar validation.
+   Nao codifique pelo resumo e pela conclusao.
+2. "measured_multi_provider" exige medicao propria em 2+ provedores.  Citar
+   numeros de outro artigo nao conta.  Suportar varias nuvens nao e' medir.
+3. Se o PDF nao abrir, vier truncado ou for ilegivel, registre
+   validation="unreadable" e diga o motivo em reason.  NAO adivinhe.
+4. Nao reproduza trechos longos.  Uma citacao curta por artigo, com pagina.
+5. Uma linha JSON por artigo, na ordem da fila, mesmos ids, sem omitir nenhum.

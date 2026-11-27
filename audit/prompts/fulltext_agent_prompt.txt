@@ -1,0 +1,21 @@
+Prompt template given to each fulltext agent (one agent per batch, model: Claude Sonnet 5.5,
+invoked through Claude Code subagents on 27 November 2026).
+Local paths are replaced by <corpus>; lote_NN is the batch file. The rubric it names is
+../rubrics/*_original_pt.txt (an English translation sits beside it).
+
+Code a batch of academic papers against their FULL TEXT for a literature audit.
+
+1. Read the rubric: <corpus>/leitura_completa/RUBRICA_TEXTO_INTEGRAL.txt (Portuguese; it defines every field and the hard rules). Follow it literally.
+2. Read your batch list: <corpus>/leitura_completa/lotes/lote_NN.jsonl — one JSON record per line with id, arquivo, titulo, ano, venue, doi.
+3. For EACH record, open the PDF at <corpus>/leitura/<arquivo> and read it in full — in particular the evaluation/experiments section. Use pdftotext. Do not code from the abstract and conclusion.
+4. Write one JSON object per line to <corpus>/leitura_completa/saida/lote_NN.jsonl
+
+The single most important judgement is `validation` and `n_providers`: how many DISTINCT cloud providers the authors measured on themselves. Two regions of one provider count as one. Two instance types of one provider count as one. Citing another paper's numbers counts as zero. The second most important is `tolerance`: whether the paper states a band within which two targets are called equivalent — this is a headline finding, never leave it blank.
+
+Hard requirements:
+- Exactly as many output lines as input lines, same order, same ids. Verify with `wc -l` on both files before finishing.
+- Valid JSONL, no markdown fences, no commentary in the file.
+- A PDF that will not open or is truncated gets validation "unreadable" and the reason — never a guess.
+- One short quote per paper (15 words max) with its page. No long passages.
+
+Report back in 10 lines or fewer: line count verified, the tallies for validation and n_providers, how many you coded differently from what the abstract alone would have suggested (the `changed_from_abstract` count), and the output path.
