@@ -93,21 +93,21 @@ def main():
         agree[field] = {"agree": a, "of": len(dpairs), "kappa": round(k, 2)}
 
     R = {
-        "works": len(works), "per_source": dict(src),
+        "works": len(works), "per_source": dict(sorted(src.items())),
         "screened": len(screened), "set_aside_by_prefilter": len(works) - len(screened),
-        "screening": dict(dec), "not_peer_reviewed": len(inc - peer), "predatory_or_hijacked": len(pred),
+        "screening": dict(sorted(dec.items())), "not_peer_reviewed": len(inc - peer), "predatory_or_hijacked": len(pred),
         "eligible": len(eligible), "read_in_full": len(read), "confirmed_claims": len(conf),
         "excluded_in_full_text": len(read) - len(conf),
         "recoded": up + down + out, "raised": up, "lowered": down, "excluded": out,
         "validation": {k: val.get(k, 0) for k in ORDER if k != "unreadable"},
         "multi_provider": len(multi), "multi_provider_pct": round(100 * len(multi) / len(conf), 1),
-        "multi_by_provider_count": dict(collections.Counter(final[i]["n_providers"] for i in multi)),
+        "multi_by_provider_count": dict(sorted(collections.Counter(final[i]["n_providers"] for i in multi).items())),
         "multi_at_abstract_level": sum(1 for i in conf if screen[i]["validation"] == "measured_multi_provider"),
-        "margin": dict(collections.Counter(final[i]["margin"] for i in conf)),
+        "margin": dict(sorted(collections.Counter(final[i]["margin"] for i in conf).items())),
         "from_research_line": len(line),
         "multi_in_research_line": sum(1 for i in multi if i in line),
         "multi_elsewhere": f"{sum(1 for i in multi if i not in line)} of {len(conf) - len(line)}",
-        "unread": len(unread), "unread_by_publisher": dict(collections.Counter(publisher(i) for i in unread)),
+        "unread": len(unread), "unread_by_publisher": dict(sorted(collections.Counter(publisher(i) for i in unread).items())),
         "double_coded": agree,
     }
     json.dump(R, open(os.path.join(HERE, "audit_numbers.json"), "w"), indent=1)

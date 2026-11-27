@@ -1,0 +1,65 @@
+{
+ "instance_type": "Standard_D2s_v5",
+ "models": [
+  "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "INTEL(R) XEON(R) PLATINUM 8573C"
+ ],
+ "per_benchmark": {
+  "apache_benchmark": {
+   "n": [
+    25,
+    5
+   ],
+   "p": 2.8068993586234965e-05
+  },
+  "cpu_hpc": {
+   "n": [
+    25,
+    5
+   ],
+   "p": 1.4034496793117482e-05
+  },
+  "io_rand_read_iops": {
+   "n": [
+    24,
+    4
+   ],
+   "p": 0.0006837606837606838
+  },
+  "llm_inference": {
+   "n": [
+    25,
+    5
+   ],
+   "p": 0.01578880889225717
+  },
+  "memory_bandwidth": {
+   "n": [
+    25,
+    5
+   ],
+   "p": 0.013094185507978612
+  },
+  "oltp_postgresql": {
+   "n": [
+    25,
+    5
+   ],
+   "p": 0.626808695774213
+  },
+  "onnx_inference": {
+   "n": [
+    25,
+    5
+   ],
+   "p": 1.4034496793117482e-05
+  },
+  "video_compression_h265": {
+   "n": [
+    25,
+    5
+   ],
+   "p": 0.03561955286093217
+  }
+ }
+}
