@@ -1,7 +1,7 @@
 {
  "meta": {
-  "runs": 940,
-  "types": 17,
+  "runs": 811,
+  "types": 15,
   "cross_provider_benchmarks": [
    "cpu_hpc",
    "memory_bandwidth",
@@ -16,18 +16,18 @@
   ]
  },
  "admissible": {
-  "source_cloud_pairs": 26,
+  "source_cloud_pairs": 22,
   "set_size_min": 1,
-  "set_size_median": 4.0,
-  "set_size_max": 4,
-  "sets_with_choice": 23
+  "set_size_median": 3.0,
+  "set_size_max": 3,
+  "sets_with_choice": 19
  },
  "performance_exposure": {
   "cpu_hpc": {
-   "n": 23,
-   "median": 3.570335969470223,
-   "min": 1.9110802552501858,
-   "max": 4.704623255813954,
+   "n": 19,
+   "median": 2.154800214534728,
+   "min": 1.9109827223849354,
+   "max": 3.64006506452472,
    "frac_over_1_25": 1.0,
    "detail": [
     {
@@ -41,8 +41,8 @@
      "source": "aws:m6a.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 4.705
+     "worst": "n2-standard-2",
+     "ratio": 3.64
     },
     {
      "source": "aws:m6i.large",
@@ -55,8 +55,8 @@
      "source": "aws:m6i.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 4.705
+     "worst": "n2-standard-2",
+     "ratio": 3.64
     },
     {
      "source": "aws:m7g.large",
@@ -69,64 +69,50 @@
      "source": "aws:m7g.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 4.705
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "best": "Standard_D2ps_v5",
-     "worst": "Standard_D2s_v5",
-     "ratio": 2.155
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "gcp",
-     "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 4.705
+     "worst": "n2-standard-2",
+     "ratio": 3.64
     },
     {
      "source": "azure:Standard_D2as_v5",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.57
+     "worst": "m6i.large",
+     "ratio": 1.911
     },
     {
      "source": "azure:Standard_D2as_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 4.705
+     "worst": "n2-standard-2",
+     "ratio": 3.64
     },
     {
      "source": "azure:Standard_D2ps_v5",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.57
+     "worst": "m6i.large",
+     "ratio": 1.911
     },
     {
      "source": "azure:Standard_D2ps_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 4.705
+     "worst": "n2-standard-2",
+     "ratio": 3.64
     },
     {
      "source": "azure:Standard_D2s_v5",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.57
+     "worst": "m6i.large",
+     "ratio": 1.911
     },
     {
      "source": "azure:Standard_D2s_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 4.705
+     "worst": "n2-standard-2",
+     "ratio": 3.64
     },
     {
      "source": "gcp:c2d-highcpu-2",
@@ -136,25 +122,11 @@
      "ratio": 1.911
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.57
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "best": "Standard_D2ps_v5",
-     "worst": "Standard_D2s_v5",
-     "ratio": 2.155
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.57
+     "worst": "m6i.large",
+     "ratio": 1.911
     },
     {
      "source": "gcp:n2-standard-2",
@@ -167,8 +139,8 @@
      "source": "gcp:n2d-standard-2",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.57
+     "worst": "m6i.large",
+     "ratio": 1.911
     },
     {
      "source": "gcp:n2d-standard-2",
@@ -181,8 +153,8 @@
      "source": "gcp:t2a-standard-2",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.57
+     "worst": "m6i.large",
+     "ratio": 1.911
     },
     {
      "source": "gcp:t2a-standard-2",
@@ -194,7 +166,7 @@
    ]
   },
   "memory_bandwidth": {
-   "n": 23,
+   "n": 19,
    "median": 1.5933839680180928,
    "min": 1.523563779117924,
    "max": 2.361516567124852,
@@ -237,20 +209,6 @@
     },
     {
      "source": "aws:m7g.large",
-     "cloud": "gcp",
-     "best": "n2d-standard-2",
-     "worst": "t2a-standard-2",
-     "ratio": 2.362
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "best": "Standard_D2as_v5",
-     "worst": "Standard_D2ps_v5",
-     "ratio": 1.524
-    },
-    {
-     "source": "aws:t3.large",
      "cloud": "gcp",
      "best": "n2d-standard-2",
      "worst": "t2a-standard-2",
@@ -306,20 +264,6 @@
      "ratio": 1.585
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "best": "m6a.large",
-     "worst": "m7g.large",
-     "ratio": 1.593
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "best": "Standard_D2as_v5",
-     "worst": "Standard_D2ps_v5",
-     "ratio": 1.524
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "best": "m6a.large",
@@ -364,7 +308,7 @@
    ]
   },
   "video_compression_h265": {
-   "n": 23,
+   "n": 19,
    "median": 5.204918032786886,
    "min": 4.654440154440155,
    "max": 5.205528846153846,
@@ -407,20 +351,6 @@
     },
     {
      "source": "aws:m7g.large",
-     "cloud": "gcp",
-     "best": "n2d-standard-2",
-     "worst": "t2a-standard-2",
-     "ratio": 5.206
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "best": "Standard_D2as_v5",
-     "worst": "Standard_D2ps_v5",
-     "ratio": 5.205
-    },
-    {
-     "source": "aws:t3.large",
      "cloud": "gcp",
      "best": "n2d-standard-2",
      "worst": "t2a-standard-2",
@@ -476,20 +406,6 @@
      "ratio": 4.674
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "best": "m6a.large",
-     "worst": "m7g.large",
-     "ratio": 4.654
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "best": "Standard_D2as_v5",
-     "worst": "Standard_D2ps_v5",
-     "ratio": 5.205
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "best": "m6a.large",
@@ -534,9 +450,9 @@
    ]
   },
   "apache_benchmark": {
-   "n": 23,
-   "median": 2.3765690628544895,
-   "min": 2.100111607978224,
+   "n": 19,
+   "median": 2.100111607978224,
+   "min": 1.9910993791811245,
    "max": 2.4947339224248815,
    "frac_over_1_25": 1.0,
    "detail": [
@@ -551,8 +467,8 @@
      "source": "aws:m6a.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.377
+     "worst": "n2d-standard-2",
+     "ratio": 1.991
     },
     {
      "source": "aws:m6i.large",
@@ -565,8 +481,8 @@
      "source": "aws:m6i.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.377
+     "worst": "n2d-standard-2",
+     "ratio": 1.991
     },
     {
      "source": "aws:m7g.large",
@@ -579,22 +495,8 @@
      "source": "aws:m7g.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.377
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "best": "Standard_D2ps_v5",
-     "worst": "Standard_D2as_v5",
-     "ratio": 2.1
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "gcp",
-     "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.377
+     "worst": "n2d-standard-2",
+     "ratio": 1.991
     },
     {
      "source": "azure:Standard_D2as_v5",
@@ -607,8 +509,8 @@
      "source": "azure:Standard_D2as_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.377
+     "worst": "n2d-standard-2",
+     "ratio": 1.991
     },
     {
      "source": "azure:Standard_D2ps_v5",
@@ -621,8 +523,8 @@
      "source": "azure:Standard_D2ps_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.377
+     "worst": "n2d-standard-2",
+     "ratio": 1.991
     },
     {
      "source": "azure:Standard_D2s_v5",
@@ -635,8 +537,8 @@
      "source": "azure:Standard_D2s_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.377
+     "worst": "n2d-standard-2",
+     "ratio": 1.991
     },
     {
      "source": "gcp:c2d-highcpu-2",
@@ -644,20 +546,6 @@
      "best": "c7g.large",
      "worst": "c6a.large",
      "ratio": 2.493
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "best": "m7g.large",
-     "worst": "m6a.large",
-     "ratio": 2.495
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "best": "Standard_D2ps_v5",
-     "worst": "Standard_D2as_v5",
-     "ratio": 2.1
     },
     {
      "source": "gcp:n2-standard-2",
@@ -704,10 +592,10 @@
    ]
   },
   "onnx_inference": {
-   "n": 23,
-   "median": 2.5746452806909312,
+   "n": 19,
+   "median": 2.0040816326530613,
    "min": 1.5906773488710853,
-   "max": 3.0940895838855025,
+   "max": 2.1578558225508315,
    "frac_over_1_25": 1.0,
    "detail": [
     {
@@ -721,8 +609,8 @@
      "source": "aws:m6a.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.575
+     "worst": "n2-standard-2",
+     "ratio": 2.004
     },
     {
      "source": "aws:m6i.large",
@@ -735,8 +623,8 @@
      "source": "aws:m6i.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.575
+     "worst": "n2-standard-2",
+     "ratio": 2.004
     },
     {
      "source": "aws:m7g.large",
@@ -749,64 +637,50 @@
      "source": "aws:m7g.large",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.575
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "best": "Standard_D2ps_v5",
-     "worst": "Standard_D2s_v5",
-     "ratio": 1.591
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "gcp",
-     "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.575
+     "worst": "n2-standard-2",
+     "ratio": 2.004
     },
     {
      "source": "azure:Standard_D2as_v5",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.094
+     "worst": "m6i.large",
+     "ratio": 2.158
     },
     {
      "source": "azure:Standard_D2as_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.575
+     "worst": "n2-standard-2",
+     "ratio": 2.004
     },
     {
      "source": "azure:Standard_D2ps_v5",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.094
+     "worst": "m6i.large",
+     "ratio": 2.158
     },
     {
      "source": "azure:Standard_D2ps_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.575
+     "worst": "n2-standard-2",
+     "ratio": 2.004
     },
     {
      "source": "azure:Standard_D2s_v5",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.094
+     "worst": "m6i.large",
+     "ratio": 2.158
     },
     {
      "source": "azure:Standard_D2s_v5",
      "cloud": "gcp",
      "best": "t2a-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 2.575
+     "worst": "n2-standard-2",
+     "ratio": 2.004
     },
     {
      "source": "gcp:c2d-highcpu-2",
@@ -816,25 +690,11 @@
      "ratio": 2.144
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.094
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "best": "Standard_D2ps_v5",
-     "worst": "Standard_D2s_v5",
-     "ratio": 1.591
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.094
+     "worst": "m6i.large",
+     "ratio": 2.158
     },
     {
      "source": "gcp:n2-standard-2",
@@ -847,8 +707,8 @@
      "source": "gcp:n2d-standard-2",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.094
+     "worst": "m6i.large",
+     "ratio": 2.158
     },
     {
      "source": "gcp:n2d-standard-2",
@@ -861,8 +721,8 @@
      "source": "gcp:t2a-standard-2",
      "cloud": "aws",
      "best": "m7g.large",
-     "worst": "t3.large",
-     "ratio": 3.094
+     "worst": "m6i.large",
+     "ratio": 2.158
     },
     {
      "source": "gcp:t2a-standard-2",
@@ -874,10 +734,10 @@
    ]
   },
   "llm_inference": {
-   "n": 23,
-   "median": 1.8375683863091739,
+   "n": 19,
+   "median": 1.7323742540494458,
    "min": 1.3637951990276513,
-   "max": 2.0420493652710987,
+   "max": 1.7376642697743616,
    "frac_over_1_25": 1.0,
    "detail": [
     {
@@ -891,8 +751,8 @@
      "source": "aws:m6a.large",
      "cloud": "gcp",
      "best": "n2d-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 1.838
+     "worst": "t2a-standard-2",
+     "ratio": 1.732
     },
     {
      "source": "aws:m6i.large",
@@ -905,8 +765,8 @@
      "source": "aws:m6i.large",
      "cloud": "gcp",
      "best": "n2d-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 1.838
+     "worst": "t2a-standard-2",
+     "ratio": 1.732
     },
     {
      "source": "aws:m7g.large",
@@ -919,64 +779,50 @@
      "source": "aws:m7g.large",
      "cloud": "gcp",
      "best": "n2d-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 1.838
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "best": "Standard_D2as_v5",
-     "worst": "Standard_D2ps_v5",
-     "ratio": 1.738
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "gcp",
-     "best": "n2d-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 1.838
+     "worst": "t2a-standard-2",
+     "ratio": 1.732
     },
     {
      "source": "azure:Standard_D2as_v5",
      "cloud": "aws",
      "best": "m6a.large",
-     "worst": "t3.large",
-     "ratio": 2.042
+     "worst": "m6i.large",
+     "ratio": 1.368
     },
     {
      "source": "azure:Standard_D2as_v5",
      "cloud": "gcp",
      "best": "n2d-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 1.838
+     "worst": "t2a-standard-2",
+     "ratio": 1.732
     },
     {
      "source": "azure:Standard_D2ps_v5",
      "cloud": "aws",
      "best": "m6a.large",
-     "worst": "t3.large",
-     "ratio": 2.042
+     "worst": "m6i.large",
+     "ratio": 1.368
     },
     {
      "source": "azure:Standard_D2ps_v5",
      "cloud": "gcp",
      "best": "n2d-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 1.838
+     "worst": "t2a-standard-2",
+     "ratio": 1.732
     },
     {
      "source": "azure:Standard_D2s_v5",
      "cloud": "aws",
      "best": "m6a.large",
-     "worst": "t3.large",
-     "ratio": 2.042
+     "worst": "m6i.large",
+     "ratio": 1.368
     },
     {
      "source": "azure:Standard_D2s_v5",
      "cloud": "gcp",
      "best": "n2d-standard-2",
-     "worst": "e2-standard-2",
-     "ratio": 1.838
+     "worst": "t2a-standard-2",
+     "ratio": 1.732
     },
     {
      "source": "gcp:c2d-highcpu-2",
@@ -986,25 +832,11 @@
      "ratio": 1.364
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "best": "m6a.large",
-     "worst": "t3.large",
-     "ratio": 2.042
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "best": "Standard_D2as_v5",
-     "worst": "Standard_D2ps_v5",
-     "ratio": 1.738
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "best": "m6a.large",
-     "worst": "t3.large",
-     "ratio": 2.042
+     "worst": "m6i.large",
+     "ratio": 1.368
     },
     {
      "source": "gcp:n2-standard-2",
@@ -1017,8 +849,8 @@
      "source": "gcp:n2d-standard-2",
      "cloud": "aws",
      "best": "m6a.large",
-     "worst": "t3.large",
-     "ratio": 2.042
+     "worst": "m6i.large",
+     "ratio": 1.368
     },
     {
      "source": "gcp:n2d-standard-2",
@@ -1031,8 +863,8 @@
      "source": "gcp:t2a-standard-2",
      "cloud": "aws",
      "best": "m6a.large",
-     "worst": "t3.large",
-     "ratio": 2.042
+     "worst": "m6i.large",
+     "ratio": 1.368
     },
     {
      "source": "gcp:t2a-standard-2",
@@ -1046,8 +878,8 @@
  },
  "cost_exposure": {
   "cpu_hpc": {
-   "n": 23,
-   "median": 3.6403425571068935,
+   "n": 19,
+   "median": 2.6865041635757647,
    "min": 2.240576850982977,
    "max": 4.590263867082472,
    "frac_over_1_25": 1.0,
@@ -1095,25 +927,11 @@
      "ratio": 4.59
     },
     {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "cheapest": "Standard_D2ps_v5",
-     "dearest": "Standard_D2s_v5",
-     "ratio": 2.687
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "gcp",
-     "cheapest": "t2a-standard-2",
-     "dearest": "n2-standard-2",
-     "ratio": 4.59
-    },
-    {
      "source": "azure:Standard_D2as_v5",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.64
+     "dearest": "m6i.large",
+     "ratio": 2.248
     },
     {
      "source": "azure:Standard_D2as_v5",
@@ -1126,8 +944,8 @@
      "source": "azure:Standard_D2ps_v5",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.64
+     "dearest": "m6i.large",
+     "ratio": 2.248
     },
     {
      "source": "azure:Standard_D2ps_v5",
@@ -1140,8 +958,8 @@
      "source": "azure:Standard_D2s_v5",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.64
+     "dearest": "m6i.large",
+     "ratio": 2.248
     },
     {
      "source": "azure:Standard_D2s_v5",
@@ -1158,25 +976,11 @@
      "ratio": 2.241
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.64
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "cheapest": "Standard_D2ps_v5",
-     "dearest": "Standard_D2s_v5",
-     "ratio": 2.687
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.64
+     "dearest": "m6i.large",
+     "ratio": 2.248
     },
     {
      "source": "gcp:n2-standard-2",
@@ -1189,8 +993,8 @@
      "source": "gcp:n2d-standard-2",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.64
+     "dearest": "m6i.large",
+     "ratio": 2.248
     },
     {
      "source": "gcp:n2d-standard-2",
@@ -1203,8 +1007,8 @@
      "source": "gcp:t2a-standard-2",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.64
+     "dearest": "m6i.large",
+     "ratio": 2.248
     },
     {
      "source": "gcp:t2a-standard-2",
@@ -1216,7 +1020,7 @@
    ]
   },
   "memory_bandwidth": {
-   "n": 23,
+   "n": 19,
    "median": 1.5048626364615318,
    "min": 1.3641210580474437,
    "max": 2.1519145049540067,
@@ -1259,20 +1063,6 @@
     },
     {
      "source": "aws:m7g.large",
-     "cloud": "gcp",
-     "cheapest": "n2d-standard-2",
-     "dearest": "t2a-standard-2",
-     "ratio": 2.152
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "cheapest": "Standard_D2as_v5",
-     "dearest": "Standard_D2ps_v5",
-     "ratio": 1.364
-    },
-    {
-     "source": "aws:t3.large",
      "cloud": "gcp",
      "cheapest": "n2d-standard-2",
      "dearest": "t2a-standard-2",
@@ -1328,20 +1118,6 @@
      "ratio": 1.503
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "cheapest": "m6a.large",
-     "dearest": "m7g.large",
-     "ratio": 1.505
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "cheapest": "Standard_D2as_v5",
-     "dearest": "Standard_D2ps_v5",
-     "ratio": 1.364
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "cheapest": "m6a.large",
@@ -1386,7 +1162,7 @@
    ]
   },
   "video_compression_h265": {
-   "n": 23,
+   "n": 19,
    "median": 4.660217308425468,
    "min": 4.395860145860146,
    "max": 4.743499658625399,
@@ -1429,20 +1205,6 @@
     },
     {
      "source": "aws:m7g.large",
-     "cloud": "gcp",
-     "cheapest": "n2d-standard-2",
-     "dearest": "t2a-standard-2",
-     "ratio": 4.743
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "cheapest": "Standard_D2as_v5",
-     "dearest": "Standard_D2ps_v5",
-     "ratio": 4.66
-    },
-    {
-     "source": "aws:t3.large",
      "cloud": "gcp",
      "cheapest": "n2d-standard-2",
      "dearest": "t2a-standard-2",
@@ -1498,20 +1260,6 @@
      "ratio": 4.43
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "cheapest": "m6a.large",
-     "dearest": "m7g.large",
-     "ratio": 4.396
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "cheapest": "Standard_D2as_v5",
-     "dearest": "Standard_D2ps_v5",
-     "ratio": 4.66
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "cheapest": "m6a.large",
@@ -1556,7 +1304,7 @@
    ]
   },
   "apache_benchmark": {
-   "n": 23,
+   "n": 19,
    "median": 2.345579198521133,
    "min": 2.1850376304000654,
    "max": 2.6414829766851686,
@@ -1599,20 +1347,6 @@
     },
     {
      "source": "aws:m7g.large",
-     "cloud": "gcp",
-     "cheapest": "t2a-standard-2",
-     "dearest": "n2d-standard-2",
-     "ratio": 2.185
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "cheapest": "Standard_D2ps_v5",
-     "dearest": "Standard_D2as_v5",
-     "ratio": 2.346
-    },
-    {
-     "source": "aws:t3.large",
      "cloud": "gcp",
      "cheapest": "t2a-standard-2",
      "dearest": "n2d-standard-2",
@@ -1668,20 +1402,6 @@
      "ratio": 2.63
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "cheapest": "m7g.large",
-     "dearest": "m6a.large",
-     "ratio": 2.641
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "cheapest": "Standard_D2ps_v5",
-     "dearest": "Standard_D2as_v5",
-     "ratio": 2.346
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "cheapest": "m7g.large",
@@ -1726,10 +1446,10 @@
    ]
   },
   "onnx_inference": {
-   "n": 23,
+   "n": 19,
    "median": 2.527225019878081,
    "min": 1.9831821492418724,
-   "max": 3.1547580070989434,
+   "max": 2.538653908883331,
    "frac_over_1_25": 1.0,
    "detail": [
     {
@@ -1775,25 +1495,11 @@
      "ratio": 2.527
     },
     {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "cheapest": "Standard_D2ps_v5",
-     "dearest": "Standard_D2s_v5",
-     "ratio": 1.983
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "gcp",
-     "cheapest": "t2a-standard-2",
-     "dearest": "n2-standard-2",
-     "ratio": 2.527
-    },
-    {
      "source": "azure:Standard_D2as_v5",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.155
+     "dearest": "m6i.large",
+     "ratio": 2.539
     },
     {
      "source": "azure:Standard_D2as_v5",
@@ -1806,8 +1512,8 @@
      "source": "azure:Standard_D2ps_v5",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.155
+     "dearest": "m6i.large",
+     "ratio": 2.539
     },
     {
      "source": "azure:Standard_D2ps_v5",
@@ -1820,8 +1526,8 @@
      "source": "azure:Standard_D2s_v5",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.155
+     "dearest": "m6i.large",
+     "ratio": 2.539
     },
     {
      "source": "azure:Standard_D2s_v5",
@@ -1838,25 +1544,11 @@
      "ratio": 2.513
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.155
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "cheapest": "Standard_D2ps_v5",
-     "dearest": "Standard_D2s_v5",
-     "ratio": 1.983
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.155
+     "dearest": "m6i.large",
+     "ratio": 2.539
     },
     {
      "source": "gcp:n2-standard-2",
@@ -1869,8 +1561,8 @@
      "source": "gcp:n2d-standard-2",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.155
+     "dearest": "m6i.large",
+     "ratio": 2.539
     },
     {
      "source": "gcp:n2d-standard-2",
@@ -1883,8 +1575,8 @@
      "source": "gcp:t2a-standard-2",
      "cloud": "aws",
      "cheapest": "m7g.large",
-     "dearest": "t3.large",
-     "ratio": 3.155
+     "dearest": "m6i.large",
+     "ratio": 2.539
     },
     {
      "source": "gcp:t2a-standard-2",
@@ -1896,10 +1588,10 @@
    ]
   },
   "llm_inference": {
-   "n": 23,
-   "median": 1.8734616761361476,
+   "n": 19,
+   "median": 1.5558156834026262,
    "min": 1.515327998919613,
-   "max": 1.9664179072980947,
+   "max": 1.8734616761361476,
    "frac_over_1_25": 1.0,
    "detail": [
     {
@@ -1945,25 +1637,11 @@
      "ratio": 1.873
     },
     {
-     "source": "aws:t3.large",
-     "cloud": "azure",
-     "cheapest": "Standard_D2as_v5",
-     "dearest": "Standard_D2ps_v5",
-     "ratio": 1.556
-    },
-    {
-     "source": "aws:t3.large",
-     "cloud": "gcp",
-     "cheapest": "n2d-standard-2",
-     "dearest": "n2-standard-2",
-     "ratio": 1.873
-    },
-    {
      "source": "azure:Standard_D2as_v5",
      "cloud": "aws",
      "cheapest": "m6a.large",
-     "dearest": "t3.large",
-     "ratio": 1.966
+     "dearest": "m6i.large",
+     "ratio": 1.52
     },
     {
      "source": "azure:Standard_D2as_v5",
@@ -1976,8 +1654,8 @@
      "source": "azure:Standard_D2ps_v5",
      "cloud": "aws",
      "cheapest": "m6a.large",
-     "dearest": "t3.large",
-     "ratio": 1.966
+     "dearest": "m6i.large",
+     "ratio": 1.52
     },
     {
      "source": "azure:Standard_D2ps_v5",
@@ -1990,8 +1668,8 @@
      "source": "azure:Standard_D2s_v5",
      "cloud": "aws",
      "cheapest": "m6a.large",
-     "dearest": "t3.large",
-     "ratio": 1.966
+     "dearest": "m6i.large",
+     "ratio": 1.52
     },
     {
      "source": "azure:Standard_D2s_v5",
@@ -2008,25 +1686,11 @@
      "ratio": 1.515
     },
     {
-     "source": "gcp:e2-standard-2",
-     "cloud": "aws",
-     "cheapest": "m6a.large",
-     "dearest": "t3.large",
-     "ratio": 1.966
-    },
-    {
-     "source": "gcp:e2-standard-2",
-     "cloud": "azure",
-     "cheapest": "Standard_D2as_v5",
-     "dearest": "Standard_D2ps_v5",
-     "ratio": 1.556
-    },
-    {
      "source": "gcp:n2-standard-2",
      "cloud": "aws",
      "cheapest": "m6a.large",
-     "dearest": "t3.large",
-     "ratio": 1.966
+     "dearest": "m6i.large",
+     "ratio": 1.52
     },
     {
      "source": "gcp:n2-standard-2",
@@ -2039,8 +1703,8 @@
      "source": "gcp:n2d-standard-2",
      "cloud": "aws",
      "cheapest": "m6a.large",
-     "dearest": "t3.large",
-     "ratio": 1.966
+     "dearest": "m6i.large",
+     "ratio": 1.52
     },
     {
      "source": "gcp:n2d-standard-2",
@@ -2053,8 +1717,8 @@
      "source": "gcp:t2a-standard-2",
      "cloud": "aws",
      "cheapest": "m6a.large",
-     "dearest": "t3.large",
-     "ratio": 1.966
+     "dearest": "m6i.large",
+     "ratio": 1.52
     },
     {
      "source": "gcp:t2a-standard-2",
@@ -2067,29 +1731,6 @@
   }
  },
  "floor": {
-  "aws:t3.large": {
-   "price_hr": 0.0832,
-   "cpu_models": [
-    {
-     "cpu": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
-     "n": 60
-    },
-    {
-     "cpu": "Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz",
-     "n": 16
-    }
-   ],
-   "ratios": {
-    "cpu_hpc": 1.0041,
-    "memory_bandwidth": 1.0079,
-    "video_compression_h265": 1.0805,
-    "apache_benchmark": 1.1986,
-    "onnx_inference": 1.0107,
-    "llm_inference": 1.0301,
-    "oltp_postgresql": 1.3639,
-    "io_rand_read_iops": 1.2021
-   }
-  },
   "azure:Standard_D2s_v5": {
    "price_hr": 0.096,
    "cpu_models": [

@@ -2,14 +2,12 @@
 """
 Performance variation among nominally equivalent instance types (Sections 3-5).
 
-Offline, Python standard library only. Reads the 940 runs and the frozen
-price/spec config. For every declared size it builds the set of types each
-cloud admits (identical nominal vCPU and RAM), reports the max/min variation
-per set at matching levels L0-L3 (Table 1), and the directed cross-provider
-migration ratios under L4 (Fig. 2). Writes results/envelope.json and
-results/envelope_strat.json.
-
-Nothing here provisions, prices live, or touches the network.
+Offline, Python standard library only. Reads the runs and the frozen price/spec
+config, leaves out the two burstable types (t3, e2), and for every declared size
+builds the set of types each cloud admits (identical nominal vCPU and RAM). It
+reports the max/min variation per set at matching levels L0 and L1 (Table 1) and
+the directed cross-provider migration ratios under L1 and L2 (Fig. 2). Writes
+results/envelope.json and results/envelope_strat.json.
 
 Usage: python3 analysis/envelope.py data/runs.jsonl data/experiment_config.json
 """
@@ -43,12 +41,18 @@ BENCH_LABEL = {
 PROVIDER_LABEL = {"aws": "AWS", "azure": "Azure", "gcp": "GCP"}
 
 
+EXCLUDED_FAMILY = "Burstable"   # CPU-credit tiers (t3, e2) are left out of every analysis
+
+
 def load(runs_path, cfg_path):
-    runs = [json.loads(l) for l in open(runs_path) if l.strip()]
+    """Runs and catalogue of the dedicated types only: burstable types deliver
+    whatever their CPU credits allow, so their runs are dropped here."""
     cfg = json.load(open(cfg_path))
     spec = {}
     for prov in ("aws", "azure", "gcp"):
         for name, meta in cfg[prov]["instances"].items():
+            if meta["family"] == EXCLUDED_FAMILY:
+                continue
             spec[(prov, name)] = {
                 "vcpus": meta["vcpus"],
                 "ram_gb": meta["ram_gb"],
@@ -56,6 +60,9 @@ def load(runs_path, cfg_path):
                 "arch": meta["arch"],
                 "price_hr": meta["price_hr"],
             }
+    keep = {n for _, n in spec}
+    runs = [r for r in (json.loads(l) for l in open(runs_path) if l.strip())
+            if r["instance_type"] in keep]
     return runs, spec
 
 
@@ -300,11 +307,6 @@ def stratified(runs_path, cfg_path):
             lambda s, t: True,
         "L1 + same ISA":
             lambda s, t: spec[t]["arch"] == spec[s]["arch"],
-        "L2 + dedicated tier only":
-            lambda s, t: spec[t]["family"] not in BURST,
-        "L3 + same ISA and dedicated":
-            lambda s, t: (spec[t]["arch"] == spec[s]["arch"]
-                          and spec[t]["family"] not in BURST),
     }
 
     print()
@@ -368,8 +370,8 @@ def delivered_vs_source(runs_path, cfg_path, same_vendor=False):
     print()
     print("=" * 78)
     print("6. DELIVERED / SOURCE under the strictest equivalence"
-          + ("  [L4: + same silicon vendor]" if same_vendor else "  [L3]"))
-    print("   (same vCPU, same RAM, same ISA, both dedicated tiers)")
+          + ("  [L2: + same silicon vendor]" if same_vendor else "  [L1]"))
+    print("   (same vCPU, same RAM, same ISA; dedicated types only)")
     print("=" * 78)
     pairs = []
     for s in spec:
@@ -412,8 +414,8 @@ def delivered_vs_source(runs_path, cfg_path, same_vendor=False):
 
 def per_set(runs_path, cfg_path):
     """Table 2: every DISTINCT admissible set reachable from another cloud,
-    with its L0 members and its L3 members (same ISA as the source, dedicated
-    tiers). At L3 each set reduces to the x86 dedicated types of that shape."""
+    with its L0 members and its L1 members (same ISA as the source). At L1
+    each set reduces to the x86 types of that shape."""
     runs, spec = load(runs_path, cfg_path)
     med, _ = medians(runs)
     cross = [b for b in BENCH_LABEL if b not in DISK_CONFOUNDED]
@@ -423,24 +425,24 @@ def per_set(runs_path, cfg_path):
     rows = []
     print()
     print("=" * 78)
-    print("7. PER-SET ENVELOPE (Table 2): L0 -> L3")
+    print("7. PER-SET VARIATION (Table 1): L0 -> L1")
     print("=" * 78)
     for cloud, v, m in sorted(reach):
         l0 = [t for t in spec if t in med and (t[0], spec[t]["vcpus"], spec[t]["ram_gb"]) == (cloud, v, m)]
         if len(l0) < 2:
             continue
-        l3 = [t for t in l0 if spec[t]["arch"] == "x86_64" and spec[t]["family"] != "Burstable"]
+        l3 = [t for t in l0 if spec[t]["arch"] == "x86_64"]
         cell = {}
         for b in cross:
             r0 = [med[t][b] for t in l0 if med[t].get(b)]
             r3 = [med[t][b] for t in l3 if med[t].get(b)]
             cell[b] = {"L0": max(r0) / min(r0),
-                       "L3": (max(r3) / min(r3)) if len(r3) >= 2 else None}
+                       "L1": (max(r3) / min(r3)) if len(r3) >= 2 else None}
         rows.append({"cloud": cloud, "vcpus": v, "ram_gb": m,
-                     "L0_members": [t[1] for t in l0], "L3_members": [t[1] for t in l3],
+                     "L0_members": [t[1] for t in l0], "L1_members": [t[1] for t in l3],
                      "ratios": cell})
-        print(f"  {cloud} {v}v/{m}G  L0 {[t[1] for t in l0]}  L3 {[t[1] for t in l3]}")
-        print("    " + "  ".join(f"{BENCH_LABEL[b][:6]} {c['L0']:.2f}->{c['L3']:.2f}"
+        print(f"  {cloud} {v}v/{m}G  L0 {[t[1] for t in l0]}  L1 {[t[1] for t in l3]}")
+        print("    " + "  ".join(f"{BENCH_LABEL[b][:6]} {c['L0']:.2f}->{c['L1']:.2f}"
                                 for b, c in cell.items()))
     return rows
 
@@ -448,8 +450,8 @@ def per_set(runs_path, cfg_path):
 def strat_main(runs_path, cfg_path):
     out = {"per_set": per_set(runs_path, cfg_path),
            "stratified": stratified(runs_path, cfg_path),
-           "delivered_vs_source_L3": delivered_vs_source(runs_path, cfg_path, False),
-           "delivered_vs_source_L4": delivered_vs_source(runs_path, cfg_path, True)}
+           "delivered_vs_source_L1": delivered_vs_source(runs_path, cfg_path, False),
+           "delivered_vs_source_L2": delivered_vs_source(runs_path, cfg_path, True)}
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "envelope_strat.json")
     json.dump(out, open(p, "w"), indent=1)
     print(f"\nwrote {p}")

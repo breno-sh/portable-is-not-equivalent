@@ -2,7 +2,7 @@
 """Figure 2 of the AINA paper: what a declaration-preserving move delivers.
 
 Reads envelope_strat.json (written by envelope.py). One horizontal stacked bar
-per workload: of the 16 directed L4 moves, how many deliver more than 10% less
+per workload: of the 16 directed L2 moves, how many deliver more than 10% less
 than the source, within +/-10%, or more than 10% more. The number at the right
 is the throughput the worst move delivers, as a percentage of the source.
 Okabe-Ito colours (safe for colour-blind readers). Usage:
@@ -36,7 +36,7 @@ L = ({"worst": "pior", "x": "número das 16 migrações (dirigidas)",
       "leg": [">10% slower", "within ±10% (equivalent)", ">10% faster"]})
 
 per = json.load(open(os.path.join(HERE, "..", "results", "envelope_strat.json")))[
-    "delivered_vs_source_L4"]["per_benchmark"]
+    "delivered_vs_source_L2"]["per_benchmark"]
 
 plt.rcParams.update({"font.family": ["Helvetica Neue", "Arial Unicode MS"],
                      "font.size": 7.5, "pdf.fonttype": 42})

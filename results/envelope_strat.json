@@ -9,34 +9,34 @@
     "c6a.large",
     "c7g.large"
    ],
-   "L3_members": [
+   "L1_members": [
     "c6i.large",
     "c6a.large"
    ],
    "ratios": {
     "cpu_hpc": {
      "L0": 1.9110802552501858,
-     "L3": 1.4741500101289755
+     "L1": 1.4741500101289755
     },
     "memory_bandwidth": {
      "L0": 1.5854169128133273,
-     "L3": 1.1763486412186217
+     "L1": 1.1763486412186217
     },
     "video_compression_h265": {
      "L0": 4.674081237911025,
-     "L3": 1.154562828475872
+     "L1": 1.154562828475872
     },
     "apache_benchmark": {
      "L0": 2.4925763603369764,
-     "L3": 1.7985739736390915
+     "L1": 1.7985739736390915
     },
     "onnx_inference": {
      "L0": 2.1435415515017504,
-     "L3": 1.4628708310300351
+     "L1": 1.4628708310300351
     },
     "llm_inference": {
      "L0": 1.3637951990276513,
-     "L3": 1.3637951990276513
+     "L1": 1.3637951990276513
     }
    }
   },
@@ -47,37 +47,36 @@
    "L0_members": [
     "m6i.large",
     "m6a.large",
-    "m7g.large",
-    "t3.large"
+    "m7g.large"
    ],
-   "L3_members": [
+   "L1_members": [
     "m6i.large",
     "m6a.large"
    ],
    "ratios": {
     "cpu_hpc": {
-     "L0": 3.570335969470223,
-     "L3": 1.4739443098660499
+     "L0": 1.9109827223849354,
+     "L1": 1.4739443098660499
     },
     "memory_bandwidth": {
      "L0": 1.5933839680180928,
-     "L3": 1.1903321964210627
+     "L1": 1.1903321964210627
     },
     "video_compression_h265": {
      "L0": 4.654440154440155,
-     "L3": 1.1535885167464115
+     "L1": 1.1535885167464115
     },
     "apache_benchmark": {
      "L0": 2.4947339224248815,
-     "L3": 1.8030924149860093
+     "L1": 1.8030924149860093
     },
     "onnx_inference": {
-     "L0": 3.0940895838855025,
-     "L3": 1.466913123844732
+     "L0": 2.1578558225508315,
+     "L1": 1.466913123844732
     },
     "llm_inference": {
-     "L0": 2.0420493652710987,
-     "L3": 1.3675687226216098
+     "L0": 1.3675687226216098,
+     "L1": 1.3675687226216098
     }
    }
   },
@@ -90,34 +89,34 @@
     "Standard_D2as_v5",
     "Standard_D2ps_v5"
    ],
-   "L3_members": [
+   "L1_members": [
     "Standard_D2s_v5",
     "Standard_D2as_v5"
    ],
    "ratios": {
     "cpu_hpc": {
      "L0": 2.154800214534728,
-     "L3": 1.3221456824886029
+     "L1": 1.3221456824886029
     },
     "memory_bandwidth": {
      "L0": 1.523563779117924,
-     "L3": 1.0099995998041393
+     "L1": 1.0099995998041393
     },
     "video_compression_h265": {
      "L0": 5.204918032786886,
-     "L3": 1.0434272300469485
+     "L1": 1.0434272300469485
     },
     "apache_benchmark": {
      "L0": 2.100111607978224,
-     "L3": 1.9757922128901393
+     "L1": 1.9757922128901393
     },
     "onnx_inference": {
      "L0": 1.5906773488710853,
-     "L3": 1.3142753095411508
+     "L1": 1.3142753095411508
     },
     "llm_inference": {
      "L0": 1.7376642697743616,
-     "L3": 1.2551079802396907
+     "L1": 1.2551079802396907
     }
    }
   },
@@ -128,37 +127,36 @@
    "L0_members": [
     "n2-standard-2",
     "n2d-standard-2",
-    "t2a-standard-2",
-    "e2-standard-2"
+    "t2a-standard-2"
    ],
-   "L3_members": [
+   "L1_members": [
     "n2-standard-2",
     "n2d-standard-2"
    ],
    "ratios": {
     "cpu_hpc": {
-     "L0": 4.704623255813954,
-     "L3": 2.2732134245964057
+     "L0": 3.64006506452472,
+     "L1": 2.2732134245964057
     },
     "memory_bandwidth": {
      "L0": 2.361516567124852,
-     "L3": 1.1534492790150204
+     "L1": 1.1534492790150204
     },
     "video_compression_h265": {
      "L0": 5.205528846153846,
-     "L3": 1.4364842454394695
+     "L1": 1.4364842454394695
     },
     "apache_benchmark": {
-     "L0": 2.3765690628544895,
-     "L3": 1.3405651355274897
+     "L0": 1.9910993791811245,
+     "L1": 1.3405651355274897
     },
     "onnx_inference": {
-     "L0": 2.5746452806909312,
-     "L3": 1.7135654261704683
+     "L0": 2.0040816326530613,
+     "L1": 1.7135654261704683
     },
     "llm_inference": {
-     "L0": 1.8375683863091739,
-     "L3": 1.6303554236200257
+     "L0": 1.7323742540494458,
+     "L1": 1.6303554236200257
     }
    }
   }
@@ -166,103 +164,7 @@
  "stratified": {
   "L0 label only (vCPU+RAM)": {
    "distinct_sets": 4,
-   "source_resolutions": 23,
-   "set_sizes": [
-    3,
-    3,
-    4,
-    4
-   ],
-   "per_benchmark": {
-    "cpu_hpc": {
-     "n": 4,
-     "median": 2.8625680920024754,
-     "min": 1.9110802552501858,
-     "max": 4.704623255813954
-    },
-    "memory_bandwidth": {
-     "n": 4,
-     "median": 1.58940044041571,
-     "min": 1.523563779117924,
-     "max": 2.361516567124852
-    },
-    "video_compression_h265": {
-     "n": 4,
-     "median": 4.939499635348955,
-     "min": 4.654440154440155,
-     "max": 5.205528846153846
-    },
-    "apache_benchmark": {
-     "n": 4,
-     "median": 2.4345727115957327,
-     "min": 2.100111607978224,
-     "max": 2.4947339224248815
-    },
-    "onnx_inference": {
-     "n": 4,
-     "median": 2.359093416096341,
-     "min": 1.5906773488710853,
-     "max": 3.0940895838855025
-    },
-    "llm_inference": {
-     "n": 4,
-     "median": 1.7876163280417678,
-     "min": 1.3637951990276513,
-     "max": 2.0420493652710987
-    }
-   }
-  },
-  "L1 + same ISA": {
-   "distinct_sets": 4,
-   "source_resolutions": 17,
-   "set_sizes": [
-    2,
-    2,
-    3,
-    3
-   ],
-   "per_benchmark": {
-    "cpu_hpc": {
-     "n": 4,
-     "median": 2.1139781881406465,
-     "min": 1.3221456824886029,
-     "max": 2.9380279069767443
-    },
-    "memory_bandwidth": {
-     "n": 4,
-     "median": 1.285368396423996,
-     "min": 1.0099995998041393,
-     "max": 1.5177265117985643
-    },
-    "video_compression_h265": {
-     "n": 4,
-     "median": 1.4433015291804647,
-     "min": 1.0434272300469485,
-     "max": 1.7534412955465588
-    },
-    "apache_benchmark": {
-     "n": 4,
-     "median": 1.8008331943125504,
-     "min": 1.6000937276904008,
-     "max": 1.9757922128901393
-    },
-    "onnx_inference": {
-     "n": 4,
-     "median": 1.783118426381702,
-     "min": 1.3142753095411508,
-     "max": 2.201418877236274
-    },
-    "llm_inference": {
-     "n": 4,
-     "median": 1.6006817926684125,
-     "min": 1.2551079802396907,
-     "max": 2.0420493652710987
-    }
-   }
-  },
-  "L2 + dedicated tier only": {
-   "distinct_sets": 4,
-   "source_resolutions": 23,
+   "source_resolutions": 19,
    "set_sizes": [
     3,
     3,
@@ -308,9 +210,9 @@
     }
    }
   },
-  "L3 + same ISA and dedicated": {
+  "L1 + same ISA": {
    "distinct_sets": 4,
-   "source_resolutions": 17,
+   "source_resolutions": 13,
    "set_sizes": [
     2,
     2,
@@ -357,7 +259,7 @@
    }
   }
  },
- "delivered_vs_source_L3": {
+ "delivered_vs_source_L1": {
   "pairs": 34,
   "same_vendor": false,
   "vendors": {
@@ -367,12 +269,10 @@
    "aws:m6a.large": "AMD",
    "aws:m6i.large": "Intel",
    "aws:m7g.large": "AWS Graviton3",
-   "aws:t3.large": "Intel",
    "azure:Standard_D2as_v5": "AMD",
    "azure:Standard_D2ps_v5": "Ampere Altra",
    "azure:Standard_D2s_v5": "Intel",
    "gcp:c2d-highcpu-2": "AMD",
-   "gcp:e2-standard-2": "Intel",
    "gcp:n2-highcpu-2": "Intel",
    "gcp:n2-standard-2": "Intel",
    "gcp:n2d-highcpu-2": "AMD",
@@ -1468,7 +1368,7 @@
    }
   }
  },
- "delivered_vs_source_L4": {
+ "delivered_vs_source_L2": {
   "pairs": 16,
   "same_vendor": true,
   "vendors": {
@@ -1478,12 +1378,10 @@
    "aws:m6a.large": "AMD",
    "aws:m6i.large": "Intel",
    "aws:m7g.large": "AWS Graviton3",
-   "aws:t3.large": "Intel",
    "azure:Standard_D2as_v5": "AMD",
    "azure:Standard_D2ps_v5": "Ampere Altra",
    "azure:Standard_D2s_v5": "Intel",
    "gcp:c2d-highcpu-2": "AMD",
-   "gcp:e2-standard-2": "Intel",
    "gcp:n2-highcpu-2": "Intel",
    "gcp:n2-standard-2": "Intel",
    "gcp:n2d-highcpu-2": "AMD",

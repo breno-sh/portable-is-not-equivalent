@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
 Bootstrap intervals, reproducibility baseline and acceptance check (Sections 4-6).
+Burstable types (t3, e2) are left out.
 
- (a) cross-region spread of the same dedicated type on the same processor
-     model: the baseline the 10% equivalence margin is set against;
- (b) 95% bootstrap intervals on the worst L4 migrations (Section 5.2);
+ (a) cross-region spread of the same type on the same processor model: the
+     baseline the 10% equivalence margin is set against;
+ (b) 95% bootstrap intervals on the worst L2 migrations (Section 5.2);
  (c) intra-type heterogeneity H on mixed processor pools (Table 2);
  (d) acceptance check: 90% interval inside / outside / across the
      log-symmetric margin [1/1.1, 1.1] (Section 6).
@@ -86,7 +87,10 @@ def main():
     spec = {}
     for p in ("aws", "azure", "gcp"):
         for n, m in cfg[p]["instances"].items():
-            spec[(p, n)] = m
+            if m["family"] != "Burstable":      # burstable tiers (t3, e2) are left out
+                spec[(p, n)] = m
+    keep = {n for _, n in spec}
+    runs = [r for r in runs if r["instance_type"] in keep]
 
     # raw score lists
     by_type = defaultdict(lambda: defaultdict(list))
@@ -159,11 +163,11 @@ def main():
                     and spec[s]["arch"] == spec[t]["arch"]
                     and spec[s]["family"] != "Burstable"
                     and spec[t]["family"] != "Burstable"
-                    and vend[s] == vend[t]):          # L4: same silicon vendor
+                    and vend[s] == vend[t]):          # L2: same silicon vendor
                 pairs.append((s, t))
-    print(f"  L4 pairs: {len(pairs)} ordered, "
+    print(f"  L2 pairs: {len(pairs)} ordered, "
           f"{len({frozenset(p) for p in pairs})} unordered")
-    out["L4_pairs"] = [f"{s[0]}:{s[1]} -> {t[0]}:{t[1]} ({vend[s]})" for s, t in pairs]
+    out["L2_pairs"] = [f"{s[0]}:{s[1]} -> {t[0]}:{t[1]} ({vend[s]})" for s, t in pairs]
     head = {}
     for b in LABEL:
         if b in DISK:
@@ -239,7 +243,7 @@ def main():
     LO, HI = M_LO, M_HI
     print()
     print("=" * 74)
-    print("(d) ACCEPTANCE CHECK (TOST, 90% CI vs +/-10% margin), L4 migrations")
+    print("(d) ACCEPTANCE CHECK (TOST, 90% CI vs +/-10% margin), L2 migrations")
     print("=" * 74)
     tost = {}
     tot = {"equivalent": 0, "not_equivalent": 0, "inconclusive": 0}

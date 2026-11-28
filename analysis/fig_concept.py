@@ -21,6 +21,7 @@ STYLE = sys.argv[1] if len(sys.argv) > 1 else "flat"
 OUT = sys.argv[2] if len(sys.argv) > 2 else f"fig_concept_{STYLE}.pdf"
 SK = STYLE == "sketch"
 PT = len(sys.argv) > 3 and sys.argv[3] == "pt"
+ANNOT = len(sys.argv) > 4 and sys.argv[4] == "annot"
 TX = ({"decl": "declaração:  2 vCPU,  8 GB", "burst": "burstable",
        "move": "migração D2s_v5 → n2: o destino entrega 58% da origem (CPU)",
        "floor1": "heterogeneidade: um tipo (D2s_v5), um preço, dois Xeons",
@@ -32,6 +33,19 @@ TX = ({"decl": "declaração:  2 vCPU,  8 GB", "burst": "burstable",
        "floor1": "heterogeneity: one type (D2s_v5), one price, two Xeons in its pool",
        "floor2": "drawn 25 and 5 times: 10\u201322% apart",
        "env1": "variation:", "env2": "among\nequivalent\ntypes"})
+
+if ANNOT:
+    TX.update({"decl": r"declaração $d$:   $\sigma(d)$ = 2 vCPU, 8 GB",
+               "move": r"migração $i \to j$ (D2s_v5 $\to$ n2):" + "\n" + r"$\phi_{i\to j,b}$ = 0,58 na CPU",
+               "floor1": r"heterogeneidade $H_{t,b}$: um tipo $t$ (D2s_v5), dois Xeons",
+               "floor2": "um preço, sorteados 25 e 5 vezes: 10\u201322%",
+               "env1": "variação", "env2": r"$V_{\mathrm{GCP},b}(d)$" + "\nentre tipos\nequivalentes"}
+              if PT else
+              {"decl": r"declaration $d$:   $\sigma(d)$ = 2 vCPU, 8 GB",
+               "move": r"move $i \to j$ (D2s_v5 $\to$ n2):" + "\n" + r"$\phi_{i\to j,b}$ = 0.58 on CPU",
+               "floor1": r"heterogeneity $H_{t,b}$: one type $t$ (D2s_v5), two Xeons",
+               "floor2": "one price, drawn 25 and 5 times: 10\u201322% apart",
+               "env1": "variation", "env2": r"$V_{\mathrm{GCP},b}(d)$" + "\namong\nequivalent types"})
 FONT = ["Chalkboard SE"] if SK else ["Helvetica Neue", "Arial Unicode MS"]
 VENDOR = {"Intel": "#0072B2", "AMD": "#D55E00", "Graviton3": "#CC79A7",
           "Ampere": "#009E73"}
@@ -135,15 +149,13 @@ def chip(x, y, vendor, faded):
 # ---------------------------------------------------------------- content
 CARD_FILL, CARD_EDGE = ("#F4F6F8", "#B8C1CC") if not SK else ("#E8EEF5", "#4A5560")
 clouds = [
-    ("AWS", 0.5, [("m6i", "Intel", 0), ("m6a", "AMD", 0), ("m7g", "Graviton3", 1),
-                  ("t3, burstable", "Intel", 1)]),
+    ("AWS", 0.5, [("m6i", "Intel", 0), ("m6a", "AMD", 0), ("m7g", "Graviton3", 1)]),
     ("Azure", 30.2, [("D2s_v5", "Intel", 0), ("D2as_v5", "AMD", 0),
                      ("D2ps_v5", "Ampere", 1)]),
-    ("GCP", 59.9, [("n2", "Intel", 0), ("n2d", "AMD", 0), ("t2a", "Ampere", 1),
-                   ("e2, burstable", "Intel", 1)]),
+    ("GCP", 59.9, [("n2", "Intel", 0), ("n2d", "AMD", 0), ("t2a", "Ampere", 1)]),
 ]
-W, Y0, H = 23.2, 10.5, 20.0
-rowy = [24.0, 20.2, 16.4, 12.6]
+W, Y0, H = 23.2, 12.0, 18.5
+rowy = [24.4, 20.4, 16.4]
 
 # declaration
 DX, DY, DW, DH = 29.0, 34.6, 42.0, 6.2
@@ -155,10 +167,18 @@ anchor = {}
 for name, x, types in clouds:
     card(x, Y0, W, H, CARD_FILL, CARD_EDGE)
     text(x + 1.6, Y0 + H - 2.3, name, size=7.2, weight="bold")
+    if ANNOT:
+        ax.text(x + W - 1.2, Y0 + H - 2.3, r"$A_{\mathrm{%s}}(d)$" % name, fontsize=6.6,
+                color="#B3261E", ha="right", va="center", zorder=5)
     arrow(50, DY, x + W / 2, Y0 + H + 0.3, color="#6B7280", lw=0.7, head=1.1)
     for (tname, vendor, faded), y in zip(types, rowy):
         col = MUTED if faded else INK
-        text(x + 1.6, y, tname.replace("_", "_"), size=6.2, color=col,
+        lab = tname
+        if ANNOT and tname == "D2s_v5":
+            lab = "D2s_v5  ($i$)"
+        if ANNOT and tname == "n2":
+            lab = "n2  ($j$)"
+        text(x + 1.6, y, lab, size=6.2, color=col,
              weight="bold" if tname in ("D2s_v5", "n2") else "normal")
         chip(x + W - 1.2 - (2.2 + 1.15 * len(vendor)), y, vendor, faded)
         anchor[(name, tname)] = (x, y)

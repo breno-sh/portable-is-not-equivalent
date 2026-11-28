@@ -18,10 +18,10 @@ them byte for byte (the bootstrap seed is fixed).
 
 | Path | What it is |
 |---|---|
-| `data/runs.jsonl` | 940 provisioned runs on 17 two-vCPU types (AWS, Azure, GCP), July 2026. One line per run: provider, region, type, processor model and ISA flags as recorded on the machine, kernel, start time, and the score of each of eight workloads. |
+| `data/runs.jsonl` | 940 provisioned runs on 17 two-vCPU types (AWS, Azure, GCP), July 2026; the analysis leaves out the two burstable types (AWS `t3`, GCP `e2`) and uses the other 811 runs over 15 types. One line per run: provider, region, type, processor model and ISA flags as recorded on the machine, kernel, start time, and the score of each of eight workloads. |
 | `data/experiment_config.json` | Instance catalogue (family, architecture, vCPU, RAM) and on-demand Linux prices frozen on 2026-07-23. |
 | `data/prices_verified.json` | How each price was obtained (provider pricing APIs) and on what date. |
-| `analysis/envelope.py` | Nominally equivalent sets, performance variation per set at L0–L3, directed migration ratios under L3/L4. |
+| `analysis/envelope.py` | Nominally equivalent sets, performance variation per set at L0 and L1, directed migration ratios under L1 and L2. |
 | `analysis/ci.py` | Reproducibility baseline across regions, bootstrap intervals, intra-type heterogeneity, acceptance check. |
 | `analysis/wmw.py` | Exact Wilcoxon–Mann–Whitney test between the two processor models of a mixed pool. |
 | `analysis/fig_*.py` | Figures 1 and 2 (need matplotlib; not required for any number). |
@@ -35,9 +35,9 @@ this paper adds no runs.
 
 | Paper | Output |
 |---|---|
-| Table 1 (variation per set, L0 → L3) | `results/envelope_strat.json` → `per_set` |
+| Table 1 (variation per set, L0 → L1) | `results/envelope_strat.json` → `per_set` |
 | Reproducibility baseline: 72 comparisons, median 1.003, p90 1.011, max 1.020 | `results/ci.json` → `noise_floor_dedicated` |
-| Fig. 2, the 8 L4 pairs, 6–10 of 16 outside the margin, worst 58–76% | `results/ci.json` → `L4_pairs`, `worst_moves`; `results/envelope_strat.json` → `delivered_vs_source_L4` |
+| Fig. 2, the 8 L2 pairs, 6–10 of 16 outside the margin, worst 58–76% | `results/ci.json` → `L2_pairs`, `worst_moves`; `results/envelope_strat.json` → `delivered_vs_source_L2` |
 | Table 2 (intra-type heterogeneity on `Standard_D2s_v5`) | `results/ci.json` → `floor` |
 | Table 2, column *p* (exact Wilcoxon–Mann–Whitney) | `results/wmw.json` |
 | Acceptance check: 50 equivalent, 40 not, 6 inconclusive | `results/ci.json` → `acceptance_check` |
@@ -46,9 +46,11 @@ this paper adds no runs.
 ## Definitions used by the scripts
 
 * **Nominally equivalent types**: same nominal vCPU and RAM in the measured catalogue.
-* **Matching levels**: L0 nominal size; L1 + same instruction set; L2 dedicated
-  tiers only; L3 both; L4 = L3 + same silicon vendor (Intel, AMD, AWS Graviton3,
-  Ampere Altra), read from the processor recorded on every run.
+* **Matching levels**: L0 nominal size; L1 + same instruction set; L2 = L1 + same
+  silicon vendor (Intel, AMD, AWS Graviton3, Ampere Altra), read from the
+  processor recorded on every run.
+* **Burstable types** (AWS `t3`, GCP `e2`) are left out of every analysis: their
+  CPU credits make throughput depend on prior load. Their runs stay in the data.
 * **Equivalence margin**: log-symmetric, a migration is outside when
   φ < 1/1.1 or φ > 1.1.
 * **Bootstrap**: percentile, 10,000 resamples, seed 20271210, each group of runs
