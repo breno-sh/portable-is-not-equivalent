@@ -28,7 +28,7 @@ M_LO = 1 / M_HI
 DISK_CONFOUNDED = {"io_rand_read_iops", "oltp_postgresql"}
 
 BENCH_LABEL = {
-    "cpu_hpc": "CPU (HPL)",
+    "cpu_hpc": "CPU (sieve)",
     "memory_bandwidth": "Memory bandwidth",
     "video_compression_h265": "H.265 encode",
     "apache_benchmark": "HTTP serving",

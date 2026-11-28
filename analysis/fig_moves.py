@@ -17,14 +17,14 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ORDER = [("cpu_hpc", "CPU (HPL)"), ("memory_bandwidth", "Memory bandwidth"),
+ORDER = [("cpu_hpc", "CPU (sieve)"), ("memory_bandwidth", "Memory bandwidth"),
          ("video_compression_h265", "H.265 encode"),
          ("apache_benchmark", "HTTP serving"),
          ("onnx_inference", "INT8 classification"), ("llm_inference", "LLM decode")]
 SLOWER, EQUIV, FASTER = "#D55E00", "#CFE8D4", "#0072B2"
 PT = len(sys.argv) > 2 and sys.argv[2] == "pt"
 if PT:
-    ORDER = [("cpu_hpc", "CPU (HPL)"), ("memory_bandwidth", "Banda de memória"),
+    ORDER = [("cpu_hpc", "CPU (crivo)"), ("memory_bandwidth", "Banda de memória"),
              ("video_compression_h265", "Codificação H.265"),
              ("apache_benchmark", "Servidor HTTP"),
              ("onnx_inference", "Classificação INT8"),

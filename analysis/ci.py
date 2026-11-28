@@ -31,7 +31,7 @@ M_LO = 1 / M_HI
 
 DISK = {"io_rand_read_iops", "oltp_postgresql"}
 LABEL = {
-    "cpu_hpc": "CPU (HPL)", "memory_bandwidth": "Memory bandwidth",
+    "cpu_hpc": "CPU (sieve)", "memory_bandwidth": "Memory bandwidth",
     "video_compression_h265": "H.265 encode", "apache_benchmark": "HTTP serving",
     "onnx_inference": "INT8 classification", "llm_inference": "LLM decode",
     "oltp_postgresql": "PostgreSQL OLTP", "io_rand_read_iops": "Random-read I/O",
