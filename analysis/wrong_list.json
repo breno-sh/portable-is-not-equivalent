@@ -1,0 +1,85 @@
+{
+ "wrong": [
+  [
+   "m6i.large",
+   "azure",
+   "Standard_D2as_v5",
+   0.526,
+   [
+    "apache_benchmark"
+   ]
+  ],
+  [
+   "c6i.large",
+   "azure",
+   "Standard_D2as_v5",
+   0.527,
+   [
+    "apache_benchmark"
+   ]
+  ],
+  [
+   "Standard_D2s_v5",
+   "aws",
+   "m6a.large",
+   0.533,
+   [
+    "apache_benchmark"
+   ]
+  ],
+  [
+   "n2-standard-2",
+   "aws",
+   "m6a.large",
+   0.867,
+   [
+    "apache_benchmark"
+   ]
+  ],
+  [
+   "n2-standard-2",
+   "azure",
+   "Standard_D2as_v5",
+   0.823,
+   [
+    "apache_benchmark"
+   ]
+  ],
+  [
+   "n2-highcpu-2",
+   "aws",
+   "c6a.large",
+   0.883,
+   [
+    "apache_benchmark"
+   ]
+  ],
+  [
+   "n2-highcpu-2",
+   "azure",
+   "Standard_D2as_v5",
+   0.837,
+   [
+    "apache_benchmark"
+   ]
+  ]
+ ],
+ "near": 12,
+ "pairs": 60,
+ "eqmem": {
+  "cpu_hpc": [
+   34,
+   -0.646024208041678,
+   1.82505194625779
+  ],
+  "apache_benchmark": [
+   34,
+   -0.4787100749225425,
+   0.9183182944719521
+  ]
+ },
+ "picks_dearer10": {
+  "cpu_hpc": 7,
+  "apache_benchmark": 17
+ }
+}

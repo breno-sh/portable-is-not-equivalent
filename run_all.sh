@@ -25,3 +25,4 @@ python3 analysis/nov_analysis.py > results/nov_analysis.log
 # New cloud runs (cost money, AWS account and key needed): exp_nov/run_campaign.sh, exp_nov/run_topup.sh, exp_nov/http_ext.py
 python3 analysis/inject2.py data/runs.jsonl data/experiment_config.json > results/inject2.log
 python3 analysis/verdicts_budget.py data/runs.jsonl data/experiment_config.json > results/verdicts_budget.log
+python3 analysis/wrong_list.py > results/wrong_list.log
