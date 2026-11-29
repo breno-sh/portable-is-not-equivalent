@@ -23,3 +23,5 @@ python3 analysis/cross.py data/runs.jsonl data/experiment_config.json > results/
 python3 analysis/nov_analysis.py > results/nov_analysis.log
 # Figures (matplotlib): python3 analysis/fig_scatter.py results/fig_scatter.pdf; python3 analysis/fig_operating.py results/fig_operating.pdf
 # New cloud runs (cost money, AWS account and key needed): exp_nov/run_campaign.sh, exp_nov/run_topup.sh, exp_nov/http_ext.py
+python3 analysis/inject2.py data/runs.jsonl data/experiment_config.json > results/inject2.log
+python3 analysis/verdicts_budget.py data/runs.jsonl data/experiment_config.json > results/verdicts_budget.log
