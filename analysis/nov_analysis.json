@@ -1,0 +1,614 @@
+{
+ "temporal": {
+  "c6a.large": {
+   "ratios": {
+    "CPU": [
+     0.998,
+     0.997,
+     0.999
+    ],
+    "Mem": [
+     0.999,
+     0.993,
+     1.005
+    ],
+    "H.265": [
+     0.989,
+     0.982,
+     0.997
+    ],
+    "HTTP": [
+     0.99,
+     0.98,
+     0.997
+    ],
+    "INT8": [
+     0.999,
+     0.993,
+     1.0
+    ],
+    "LLM": [
+     0.992,
+     0.987,
+     1.002
+    ]
+   },
+   "noninf10": true,
+   "equiv10": true,
+   "equiv5": true,
+   "n_nov": 30,
+   "cpu_jul": [
+    "AMD EPYC 7R13 Processor"
+   ],
+   "cpu_nov": [
+    "AMD EPYC 7R13 Processor"
+   ]
+  },
+  "c6i.large": {
+   "ratios": {
+    "CPU": [
+     0.999,
+     0.997,
+     0.999
+    ],
+    "Mem": [
+     0.999,
+     0.983,
+     1.013
+    ],
+    "H.265": [
+     0.994,
+     0.982,
+     1.002
+    ],
+    "HTTP": [
+     0.995,
+     0.988,
+     1.013
+    ],
+    "INT8": [
+     0.994,
+     0.987,
+     1.003
+    ],
+    "LLM": [
+     0.991,
+     0.972,
+     1.014
+    ]
+   },
+   "noninf10": true,
+   "equiv10": true,
+   "equiv5": true,
+   "n_nov": 30,
+   "cpu_jul": [
+    "Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz"
+   ],
+   "cpu_nov": [
+    "Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz"
+   ]
+  },
+  "c7g.large": {
+   "ratios": {
+    "CPU": [
+     0.992,
+     0.991,
+     1.0
+    ],
+    "Mem": [
+     1.017,
+     0.983,
+     1.066
+    ],
+    "H.265": [
+     0.994,
+     0.992,
+     0.997
+    ],
+    "HTTP": [
+     0.992,
+     0.98,
+     1.006
+    ],
+    "INT8": [
+     0.991,
+     0.988,
+     1.0
+    ],
+    "LLM": [
+     0.983,
+     0.98,
+     0.989
+    ]
+   },
+   "noninf10": true,
+   "equiv10": true,
+   "equiv5": false,
+   "n_nov": 30,
+   "cpu_jul": [
+    "ARM Neoverse-V1"
+   ],
+   "cpu_nov": [
+    "ARM Neoverse-V1"
+   ]
+  },
+  "m6a.large": {
+   "ratios": {
+    "CPU": [
+     0.999,
+     0.997,
+     1.0
+    ],
+    "Mem": [
+     0.997,
+     0.991,
+     1.001
+    ],
+    "H.265": [
+     1.0,
+     0.99,
+     1.004
+    ],
+    "HTTP": [
+     0.988,
+     0.98,
+     0.994
+    ],
+    "INT8": [
+     0.998,
+     0.992,
+     1.002
+    ],
+    "LLM": [
+     0.987,
+     0.977,
+     0.995
+    ]
+   },
+   "noninf10": true,
+   "equiv10": true,
+   "equiv5": true,
+   "n_nov": 30,
+   "cpu_jul": [
+    "AMD EPYC 7R13 Processor"
+   ],
+   "cpu_nov": [
+    "AMD EPYC 7R13 Processor"
+   ]
+  },
+  "m6i.large": {
+   "ratios": {
+    "CPU": [
+     0.998,
+     0.997,
+     0.999
+    ],
+    "Mem": [
+     1.005,
+     0.963,
+     1.026
+    ],
+    "H.265": [
+     0.993,
+     0.985,
+     1.005
+    ],
+    "HTTP": [
+     0.996,
+     0.983,
+     1.004
+    ],
+    "INT8": [
+     0.991,
+     0.988,
+     0.999
+    ],
+    "LLM": [
+     0.989,
+     0.978,
+     1.011
+    ]
+   },
+   "noninf10": true,
+   "equiv10": true,
+   "equiv5": true,
+   "n_nov": 30,
+   "cpu_jul": [
+    "Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz"
+   ],
+   "cpu_nov": [
+    "Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz"
+   ]
+  },
+  "m7g.large": {
+   "ratios": {
+    "CPU": [
+     0.998,
+     0.993,
+     1.0
+    ],
+    "Mem": [
+     0.985,
+     0.948,
+     1.019
+    ],
+    "H.265": [
+     0.992,
+     0.99,
+     0.996
+    ],
+    "HTTP": [
+     0.978,
+     0.967,
+     0.995
+    ],
+    "INT8": [
+     0.989,
+     0.984,
+     0.993
+    ],
+    "LLM": [
+     0.988,
+     0.983,
+     0.992
+    ]
+   },
+   "noninf10": true,
+   "equiv10": true,
+   "equiv5": false,
+   "n_nov": 30,
+   "cpu_jul": [
+    "ARM Neoverse-V1"
+   ],
+   "cpu_nov": [
+    "ARM Neoverse-V1"
+   ]
+  }
+ },
+ "july_decisions_regraded": [
+  {
+   "source": "Standard_D2as_v5",
+   "size_pick": "m6a.large",
+   "test_pick": "m6a.large",
+   "size_jul": true,
+   "size_nov": true,
+   "test_nov": true
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "size_pick": "m7g.large",
+   "test_pick": null,
+   "size_jul": false,
+   "size_nov": false,
+   "test_nov": null
+  },
+  {
+   "source": "Standard_D2s_v5",
+   "size_pick": "m6a.large",
+   "test_pick": "m6i.large",
+   "size_jul": false,
+   "size_nov": false,
+   "test_nov": true
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "size_pick": "c6a.large",
+   "test_pick": "c6a.large",
+   "size_jul": true,
+   "size_nov": true,
+   "test_nov": true
+  },
+  {
+   "source": "n2-highcpu-2",
+   "size_pick": "c6a.large",
+   "test_pick": "c6i.large",
+   "size_jul": false,
+   "size_nov": false,
+   "test_nov": true
+  },
+  {
+   "source": "n2-standard-2",
+   "size_pick": "m6a.large",
+   "test_pick": "m6i.large",
+   "size_jul": false,
+   "size_nov": false,
+   "test_nov": true
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "size_pick": "c6a.large",
+   "test_pick": "c6a.large",
+   "size_jul": true,
+   "size_nov": true,
+   "test_nov": true
+  },
+  {
+   "source": "n2d-standard-2",
+   "size_pick": "m6a.large",
+   "test_pick": "m6a.large",
+   "size_jul": true,
+   "size_nov": true,
+   "test_nov": true
+  },
+  {
+   "source": "t2a-standard-2",
+   "size_pick": "m7g.large",
+   "test_pick": null,
+   "size_jul": false,
+   "size_nov": false,
+   "test_nov": null
+  }
+ ],
+ "catalogue": [
+  {
+   "source": "Standard_D2as_v5",
+   "had_target_july": true,
+   "new_verdicts": {
+    "m7i.large": "rejected",
+    "m8i.large": "rejected",
+    "m7a.large": "accepted",
+    "m8a.large": "accepted"
+   },
+   "new_pick": "m7a.large",
+   "new_pick_price_ratio": 1.348
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "had_target_july": false,
+   "new_verdicts": {
+    "m8g.large": "accepted"
+   },
+   "new_pick": "m8g.large",
+   "new_pick_price_ratio": 1.166
+  },
+  {
+   "source": "Standard_D2s_v5",
+   "had_target_july": true,
+   "new_verdicts": {
+    "m7i.large": "accepted",
+    "m8i.large": "accepted",
+    "m7a.large": "inconclusive",
+    "m8a.large": "accepted"
+   },
+   "new_pick": "m7i.large",
+   "new_pick_price_ratio": 1.05
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "had_target_july": true,
+   "new_verdicts": {
+    "c7i.large": "rejected",
+    "m7i.large": "rejected",
+    "c7a.large": "accepted",
+    "m8i.large": "rejected",
+    "m7a.large": "accepted",
+    "m8a.large": "accepted"
+   },
+   "new_pick": "c7a.large",
+   "new_pick_price_ratio": 1.369
+  },
+  {
+   "source": "n2-highcpu-2",
+   "had_target_july": true,
+   "new_verdicts": {
+    "c7i.large": "accepted",
+    "m7i.large": "accepted",
+    "c7a.large": "accepted",
+    "m8i.large": "accepted",
+    "m7a.large": "accepted",
+    "m8a.large": "accepted"
+   },
+   "new_pick": "c7i.large",
+   "new_pick_price_ratio": 1.245
+  },
+  {
+   "source": "n2-standard-2",
+   "had_target_july": true,
+   "new_verdicts": {
+    "m7i.large": "accepted",
+    "m8i.large": "accepted",
+    "m7a.large": "accepted",
+    "m8a.large": "accepted"
+   },
+   "new_pick": "m7i.large",
+   "new_pick_price_ratio": 1.038
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "had_target_july": true,
+   "new_verdicts": {
+    "c7i.large": "rejected",
+    "m7i.large": "rejected",
+    "c7a.large": "accepted",
+    "m8i.large": "rejected",
+    "m7a.large": "accepted",
+    "m8a.large": "accepted"
+   },
+   "new_pick": "c7a.large",
+   "new_pick_price_ratio": 1.645
+  },
+  {
+   "source": "n2d-standard-2",
+   "had_target_july": true,
+   "new_verdicts": {
+    "m7i.large": "rejected",
+    "m8i.large": "rejected",
+    "m7a.large": "accepted",
+    "m8a.large": "accepted"
+   },
+   "new_pick": "m7a.large",
+   "new_pick_price_ratio": 1.372
+  },
+  {
+   "source": "t2a-standard-2",
+   "had_target_july": false,
+   "new_verdicts": {
+    "m8g.large": "accepted"
+   },
+   "new_pick": "m8g.large",
+   "new_pick_price_ratio": 1.166
+  }
+ ],
+ "http_ext": {
+  "medians": {
+   "m6i.large": {
+    "colo_rps": {
+     "median": 19814.175000000003,
+     "n": 10
+    },
+    "ext1_rps": {
+     "median": 30874.705,
+     "n": 10
+    },
+    "ext4_rps": {
+     "median": 31035.364999999998,
+     "n": 10
+    },
+    "ext1_keepalive_rps": {
+     "median": 78420.695,
+     "n": 10
+    }
+   },
+   "m6a.large": {
+    "colo_rps": {
+     "median": 10936.61,
+     "n": 10
+    },
+    "ext1_rps": {
+     "median": 15823.39,
+     "n": 10
+    },
+    "ext4_rps": {
+     "median": 15213.33,
+     "n": 10
+    },
+    "ext1_keepalive_rps": {
+     "median": 51857.965,
+     "n": 10
+    }
+   },
+   "c6i.large": {
+    "colo_rps": {
+     "median": 19872.315000000002,
+     "n": 10
+    },
+    "ext1_rps": {
+     "median": 25583.78,
+     "n": 10
+    },
+    "ext4_rps": {
+     "median": 25517.045,
+     "n": 10
+    },
+    "ext1_keepalive_rps": {
+     "median": 78228.37,
+     "n": 10
+    }
+   },
+   "c6a.large": {
+    "colo_rps": {
+     "median": 10961.01,
+     "n": 10
+    },
+    "ext1_rps": {
+     "median": 15871.34,
+     "n": 10
+    },
+    "ext4_rps": {
+     "median": 15446.335,
+     "n": 10
+    },
+    "ext1_keepalive_rps": {
+     "median": 52018.104999999996,
+     "n": 10
+    }
+   },
+   "m7g.large": {
+    "colo_rps": {
+     "median": 25477.885000000002,
+     "n": 10
+    },
+    "ext1_rps": {
+     "median": 38106.78999999999,
+     "n": 10
+    },
+    "ext4_rps": {
+     "median": 41450.759999999995,
+     "n": 10
+    },
+    "ext1_keepalive_rps": {
+     "median": 135412.35,
+     "n": 10
+    }
+   }
+  },
+  "ratios": {
+   "m6a.large/m6i.large": {
+    "colo_rps": [
+     0.552,
+     0.542,
+     0.562
+    ],
+    "ext1_rps": [
+     0.513,
+     0.429,
+     0.633
+    ],
+    "ext4_rps": [
+     0.49,
+     0.408,
+     0.613
+    ],
+    "ext1_keepalive_rps": [
+     0.661,
+     0.616,
+     0.676
+    ]
+   },
+   "c6a.large/c6i.large": {
+    "colo_rps": [
+     0.552,
+     0.538,
+     0.567
+    ],
+    "ext1_rps": [
+     0.62,
+     0.439,
+     0.63
+    ],
+    "ext4_rps": [
+     0.605,
+     0.423,
+     0.62
+    ],
+    "ext1_keepalive_rps": [
+     0.665,
+     0.627,
+     0.68
+    ]
+   },
+   "m7g.large/m6i.large": {
+    "colo_rps": [
+     1.286,
+     1.231,
+     1.31
+    ],
+    "ext1_rps": [
+     1.234,
+     1.036,
+     1.519
+    ],
+    "ext4_rps": [
+     1.336,
+     1.112,
+     1.672
+    ],
+    "ext1_keepalive_rps": [
+     1.727,
+     1.601,
+     1.766
+    ]
+   }
+  }
+ }
+}

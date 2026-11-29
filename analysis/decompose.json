@@ -1,0 +1,36 @@
+{
+ "CPU": {
+  "size accepted": 25,
+  "no target existed": 5
+ },
+ "Mem": {
+  "size accepted": 24,
+  "no target existed": 6
+ },
+ "H.265": {
+  "size accepted": 25,
+  "no target existed": 5
+ },
+ "HTTP": {
+  "size wrong, target existed": 9,
+  "no target existed": 8,
+  "size accepted": 13
+ },
+ "INT8": {
+  "size accepted": 23,
+  "no target existed": 7
+ },
+ "LLM": {
+  "size accepted": 25,
+  "no target existed": 5
+ },
+ "all six": {
+  "size wrong, target existed": 7,
+  "no target existed": 14,
+  "size accepted": 9
+ },
+ "five, no HTTP": {
+  "size accepted": 20,
+  "no target existed": 10
+ }
+}

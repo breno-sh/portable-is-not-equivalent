@@ -1,0 +1,24 @@
+{
+ "all six": {
+  "migrations": {
+   "accepted": 16,
+   "none: all rejected": 13,
+   "none: some inconclusive": 1
+  },
+  "candidates": {
+   "accepted": 19,
+   "rejected": 40,
+   "inconclusive": 1
+  }
+ },
+ "five, no HTTP": {
+  "migrations": {
+   "accepted": 20,
+   "none: all rejected": 10
+  },
+  "candidates": {
+   "accepted": 32,
+   "rejected": 28
+  }
+ }
+}

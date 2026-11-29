@@ -1,0 +1,709 @@
+{
+ "seed": 20271210,
+ "B": 2000,
+ "R": 20,
+ "margin": [
+  0.9090909090909091,
+  1.1
+ ],
+ "n_tasks": 30,
+ "cost": {
+  "CPU": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.7666666666666667,
+    "pass_point": 0.7666666666666667,
+    "pass_split_min_max": [
+     0.7666666666666667,
+     0.7666666666666667
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 0.9441436079228014,
+    "worst_med": 1.1067696700015626
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.8125,
+    "pass_point": 0.8125,
+    "pass_split_min_max": [
+     0.8125,
+     0.8125
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.0000007839747456,
+    "worst_med": 1.0000001987739893
+   },
+   "point": {
+    "found": 0.7666666666666666,
+    "pass": 1,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     1.0,
+     1.0
+    ],
+    "n_eval": 460,
+    "price_med": 0.9825581395348839,
+    "cpw_med": 0.8446402089102134,
+    "worst_med": 1.1354204152822085
+   },
+   "tested": {
+    "found": 0.7666666666666666,
+    "pass": 1,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     1.0,
+     1.0
+    ],
+    "n_eval": 460,
+    "price_med": 0.9825581395348839,
+    "cpw_med": 0.8446402089102134,
+    "worst_med": 1.1354204152822085
+   },
+   "paired": {
+    "same_pick": 1,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 1.0,
+    "p90": 1.0
+   }
+  },
+  "Mem": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.6916666666666667,
+    "pass_point": 0.7,
+    "pass_split_min_max": [
+     0.6666666666666666,
+     0.7
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 0.9954056073313058,
+    "worst_med": 1.0382496009977653
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.7625,
+    "pass_point": 0.80625,
+    "pass_split_min_max": [
+     0.75,
+     0.8125
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.0000000012677273,
+    "worst_med": 1.0000000007173213
+   },
+   "point": {
+    "found": 0.7,
+    "pass": 0.9880952380952381,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9523809523809523,
+     1.0
+    ],
+    "n_eval": 420,
+    "price_med": 0.9825581395348839,
+    "cpw_med": 0.9023721918791789,
+    "worst_med": 1.0727870364848173
+   },
+   "tested": {
+    "found": 0.6933333333333334,
+    "pass": 0.9879807692307693,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9523809523809523,
+     1.0
+    ],
+    "n_eval": 416,
+    "price_med": 0.9825581395348839,
+    "cpw_med": 0.9021522055935148,
+    "worst_med": 1.0733663701024114
+   },
+   "paired": {
+    "same_pick": 1,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 1.0,
+    "p90": 1.0
+   }
+  },
+  "H.265": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.7616666666666667,
+    "pass_point": 0.7666666666666667,
+    "pass_split_min_max": [
+     0.7333333333333333,
+     0.7666666666666667
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 0.9792533475464769,
+    "worst_med": 1.0289815494767762
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.8625,
+    "pass_point": 0.875,
+    "pass_split_min_max": [
+     0.8125,
+     0.875
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.0000012947914778,
+    "worst_med": 1.0000221301630492
+   },
+   "point": {
+    "found": 0.7666666666666666,
+    "pass": 0.991304347826087,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9565217391304348,
+     1.0
+    ],
+    "n_eval": 460,
+    "price_med": 1.0,
+    "cpw_med": 0.9179273195260746,
+    "worst_med": 1.0665232782974248
+   },
+   "tested": {
+    "found": 0.7583333333333333,
+    "pass": 0.9934065934065934,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9565217391304348,
+     1.0
+    ],
+    "n_eval": 455,
+    "price_med": 1.0,
+    "cpw_med": 0.9172449782726413,
+    "worst_med": 1.0668904339486933
+   },
+   "paired": {
+    "same_pick": 1,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 1.0,
+    "p90": 1.0
+   }
+  },
+  "HTTP": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.425,
+    "pass_point": 0.43333333333333335,
+    "pass_split_min_max": [
+     0.4,
+     0.43333333333333335
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 1.171699428672412,
+    "worst_med": 0.8743367208331143
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.73125,
+    "pass_point": 0.75,
+    "pass_split_min_max": [
+     0.6875,
+     0.75
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.00007878214504,
+    "worst_med": 1.0000000053701625
+   },
+   "point": {
+    "found": 0.73,
+    "pass": 0.9497716894977168,
+    "pass_point": 0.997716894977169,
+    "pass_split_min_max": [
+     0.9090909090909091,
+     1.0
+    ],
+    "n_eval": 438,
+    "price_med": 1.02,
+    "cpw_med": 0.9548945086528938,
+    "worst_med": 1.1385344651315181
+   },
+   "tested": {
+    "found": 0.7066666666666667,
+    "pass": 0.9764150943396226,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9523809523809523,
+     1.0
+    ],
+    "n_eval": 424,
+    "price_med": 1.02,
+    "cpw_med": 0.952721985908316,
+    "worst_med": 1.1512219050421506
+   },
+   "paired": {
+    "same_pick": 0.6014150943396226,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 0.5642530281377226,
+    "p90": 1.0
+   }
+  },
+  "INT8": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.75,
+    "pass_point": 0.7666666666666667,
+    "pass_split_min_max": [
+     0.7,
+     0.7666666666666667
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 0.9779291095666253,
+    "worst_med": 1.0732434970117435
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.859375,
+    "pass_point": 0.875,
+    "pass_split_min_max": [
+     0.8125,
+     0.875
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.0000000638651103,
+    "worst_med": 1.000053245825045
+   },
+   "point": {
+    "found": 0.7666666666666666,
+    "pass": 0.9760869565217392,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9130434782608695,
+     1.0
+    ],
+    "n_eval": 460,
+    "price_med": 1.0,
+    "cpw_med": 0.7930010643772656,
+    "worst_med": 1.2989080982711556
+   },
+   "tested": {
+    "found": 0.74,
+    "pass": 0.972972972972973,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9130434782608695,
+     1.0
+    ],
+    "n_eval": 444,
+    "price_med": 1.0,
+    "cpw_med": 0.7893365876956077,
+    "worst_med": 1.3036725744564224
+   },
+   "paired": {
+    "same_pick": 1,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 1.0,
+    "p90": 1.0
+   }
+  },
+  "LLM": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.7333333333333333,
+    "pass_point": 0.7483333333333333,
+    "pass_split_min_max": [
+     0.7333333333333333,
+     0.7333333333333333
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 0.9763290871264642,
+    "worst_med": 1.054298130196762
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.8625,
+    "pass_point": 0.875,
+    "pass_split_min_max": [
+     0.8125,
+     0.875
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.0000060727598252,
+    "worst_med": 1.0000000106194655
+   },
+   "point": {
+    "found": 0.755,
+    "pass": 0.9713024282560706,
+    "pass_point": 0.9757174392935982,
+    "pass_split_min_max": [
+     0.9565217391304348,
+     1.0
+    ],
+    "n_eval": 453,
+    "price_med": 1.0,
+    "cpw_med": 0.7904653489836302,
+    "worst_med": 1.2165514345276482
+   },
+   "tested": {
+    "found": 0.7333333333333334,
+    "pass": 1,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     1.0,
+     1.0
+    ],
+    "n_eval": 440,
+    "price_med": 0.9976851851851851,
+    "cpw_med": 0.7564187210639092,
+    "worst_med": 1.2312667393635057
+   },
+   "paired": {
+    "same_pick": 1,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 1.0,
+    "p90": 1.0
+   }
+  },
+  "all six": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.29,
+    "pass_point": 0.3,
+    "pass_split_min_max": [
+     0.26666666666666666,
+     0.3
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 0.9772608990261884,
+    "worst_med": 0.8737395507320803
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.659375,
+    "pass_point": 0.6875,
+    "pass_split_min_max": [
+     0.625,
+     0.6875
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.0000175782175544,
+    "worst_med": 0.9871938269121815
+   },
+   "point": {
+    "found": 0.3883333333333333,
+    "pass": 0.9055793991416309,
+    "pass_point": 0.9828326180257511,
+    "pass_split_min_max": [
+     0.8333333333333334,
+     1.0
+    ],
+    "n_eval": 233,
+    "price_med": 1.0,
+    "cpw_med": 0.971467106142462,
+    "worst_med": 0.9971599375174636
+   },
+   "tested": {
+    "found": 0.355,
+    "pass": 0.9530516431924883,
+    "pass_point": 0.9953051643192489,
+    "pass_split_min_max": [
+     0.8333333333333334,
+     1.0
+    ],
+    "n_eval": 213,
+    "price_med": 1.0,
+    "cpw_med": 0.9737647060986258,
+    "worst_med": 0.9960279736513741
+   },
+   "paired": {
+    "same_pick": 0.8215962441314554,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 1.0,
+    "p90": 1.1543205675245045
+   }
+  },
+  "five, no HTTP": {
+   "nominal": {
+    "found": 1,
+    "pass": 0.595,
+    "pass_point": 0.6,
+    "pass_split_min_max": [
+     0.5666666666666667,
+     0.6
+    ],
+    "n_eval": 600,
+    "price_med": 1.0023255813953489,
+    "cpw_med": 0.9582244167563921,
+    "worst_med": 0.9996824159748827
+   },
+   "like": {
+    "found": 0.5333333333333333,
+    "pass": 0.728125,
+    "pass_point": 0.75,
+    "pass_split_min_max": [
+     0.6875,
+     0.75
+    ],
+    "n_eval": 320,
+    "price_med": 1.0,
+    "cpw_med": 1.0000000014152766,
+    "worst_med": 0.9882721001477184
+   },
+   "point": {
+    "found": 0.6,
+    "pass": 0.9916666666666667,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9444444444444444,
+     1.0
+    ],
+    "n_eval": 360,
+    "price_med": 0.9814751481988144,
+    "cpw_med": 0.7965204621956181,
+    "worst_med": 1.0585219133482142
+   },
+   "tested": {
+    "found": 0.5933333333333333,
+    "pass": 0.9915730337078652,
+    "pass_point": 1,
+    "pass_split_min_max": [
+     0.9444444444444444,
+     1.0
+    ],
+    "n_eval": 356,
+    "price_med": 0.9825581395348839,
+    "cpw_med": 0.7564856315481783,
+    "worst_med": 1.0597744068925739
+   },
+   "paired": {
+    "same_pick": 1,
+    "cpw_tested_over_nominal_med": 1.0,
+    "p10": 1.0,
+    "p90": 1.0
+   }
+  }
+ },
+ "aa_check": {
+  "5": 0.64,
+  "10": 0.91,
+  "15": 0.9366666666666666
+ },
+ "in_sample_all_six": [
+  {
+   "source": "m6i.large",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": false,
+   "tested": "Standard_D2s_v5"
+  },
+  {
+   "source": "m6i.large",
+   "provider": "gcp",
+   "nominal": "n2d-standard-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "m6a.large",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "m6a.large",
+   "provider": "gcp",
+   "nominal": "n2d-standard-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "m7g.large",
+   "provider": "azure",
+   "nominal": "Standard_D2ps_v5",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "m7g.large",
+   "provider": "gcp",
+   "nominal": "t2a-standard-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "c6i.large",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": false,
+   "tested": "Standard_D2s_v5"
+  },
+  {
+   "source": "c6i.large",
+   "provider": "gcp",
+   "nominal": "c2d-highcpu-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "c6a.large",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "c6a.large",
+   "provider": "gcp",
+   "nominal": "c2d-highcpu-2",
+   "nominal_pass": true,
+   "tested": "c2d-highcpu-2"
+  },
+  {
+   "source": "c7g.large",
+   "provider": "azure",
+   "nominal": "Standard_D2ps_v5",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "c7g.large",
+   "provider": "gcp",
+   "nominal": "t2a-standard-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "Standard_D2s_v5",
+   "provider": "aws",
+   "nominal": "m6a.large",
+   "nominal_pass": false,
+   "tested": "m6i.large"
+  },
+  {
+   "source": "Standard_D2s_v5",
+   "provider": "gcp",
+   "nominal": "n2d-standard-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "provider": "aws",
+   "nominal": "m6a.large",
+   "nominal_pass": true,
+   "tested": "m6a.large"
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "provider": "gcp",
+   "nominal": "n2d-standard-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "provider": "aws",
+   "nominal": "m7g.large",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "provider": "gcp",
+   "nominal": "t2a-standard-2",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "n2-standard-2",
+   "provider": "aws",
+   "nominal": "m6a.large",
+   "nominal_pass": false,
+   "tested": "m6i.large"
+  },
+  {
+   "source": "n2-standard-2",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": false,
+   "tested": "Standard_D2s_v5"
+  },
+  {
+   "source": "n2d-standard-2",
+   "provider": "aws",
+   "nominal": "m6a.large",
+   "nominal_pass": true,
+   "tested": "m6a.large"
+  },
+  {
+   "source": "n2d-standard-2",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": true,
+   "tested": "Standard_D2as_v5"
+  },
+  {
+   "source": "t2a-standard-2",
+   "provider": "aws",
+   "nominal": "m7g.large",
+   "nominal_pass": false,
+   "tested": null
+  },
+  {
+   "source": "t2a-standard-2",
+   "provider": "azure",
+   "nominal": "Standard_D2ps_v5",
+   "nominal_pass": true,
+   "tested": "Standard_D2ps_v5"
+  },
+  {
+   "source": "n2-highcpu-2",
+   "provider": "aws",
+   "nominal": "c6a.large",
+   "nominal_pass": false,
+   "tested": "c6i.large"
+  },
+  {
+   "source": "n2-highcpu-2",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": false,
+   "tested": "Standard_D2s_v5"
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "provider": "aws",
+   "nominal": "c6a.large",
+   "nominal_pass": true,
+   "tested": "c6a.large"
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": true,
+   "tested": "Standard_D2as_v5"
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "provider": "aws",
+   "nominal": "c6a.large",
+   "nominal_pass": true,
+   "tested": "c6a.large"
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "provider": "azure",
+   "nominal": "Standard_D2as_v5",
+   "nominal_pass": true,
+   "tested": "Standard_D2as_v5"
+  }
+ ]
+}

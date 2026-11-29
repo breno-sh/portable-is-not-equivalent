@@ -1,0 +1,2712 @@
+[
+ {
+  "source": "m6i.large",
+  "src_vendor": "Intel",
+  "src_price": 0.096,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.332
+    },
+    "tested_phi": {
+     "CPU": 1.332
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.069
+    },
+    "tested_phi": {
+     "Mem": 1.069
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.063
+    },
+    "tested_phi": {
+     "H265": 1.063
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.526
+    },
+    "tested_phi": {
+     "HTTP": 1.04
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.334
+    },
+    "tested_phi": {
+     "INT8": 1.334
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.284
+    },
+    "tested_phi": {
+     "LLM": 1.284
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.332,
+     "Mem": 1.069,
+     "H265": 1.063,
+     "HTTP": 0.526,
+     "INT8": 1.334,
+     "LLM": 1.284
+    },
+    "tested_phi": {
+     "CPU": 1.007,
+     "Mem": 1.059,
+     "H265": 1.019,
+     "HTTP": 1.04,
+     "INT8": 1.015,
+     "LLM": 1.023
+    }
+   }
+  }
+ },
+ {
+  "source": "m6i.large",
+  "src_vendor": "Intel",
+  "src_price": 0.096,
+  "provider": "gcp",
+  "nominal": "n2d-standard-2",
+  "profiles": {
+   "CPU": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.333
+    },
+    "tested_phi": {
+     "CPU": 1.333
+    }
+   },
+   "Mem": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.072
+    },
+    "tested_phi": {
+     "Mem": 1.072
+    }
+   },
+   "H265": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.036
+    },
+    "tested_phi": {
+     "H265": 1.036
+    }
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.477
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.319
+    },
+    "tested_phi": {
+     "INT8": 1.319
+    }
+   },
+   "LLM": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.241
+    },
+    "tested_phi": {
+     "LLM": 1.241
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.333,
+     "Mem": 1.072,
+     "H265": 1.036,
+     "HTTP": 0.477,
+     "INT8": 1.319,
+     "LLM": 1.241
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "m6a.large",
+  "src_vendor": "AMD",
+  "src_price": 0.0864,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.903
+    },
+    "tested_phi": null
+   },
+   "Mem": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "Mem": 0.898
+    },
+    "tested_phi": null
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 0.922
+    },
+    "tested_phi": {
+     "H265": 0.922
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 0.949
+    },
+    "tested_phi": {
+     "HTTP": 0.949
+    }
+   },
+   "INT8": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "INT8": 0.91
+    },
+    "tested_phi": null
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 0.939
+    },
+    "tested_phi": {
+     "LLM": 0.939
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.903,
+     "Mem": 0.898,
+     "H265": 0.922,
+     "HTTP": 0.949,
+     "INT8": 0.91,
+     "LLM": 0.939
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "m6a.large",
+  "src_vendor": "AMD",
+  "src_price": 0.0864,
+  "provider": "gcp",
+  "nominal": "n2d-standard-2",
+  "profiles": {
+   "CPU": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.904
+    },
+    "tested_phi": null
+   },
+   "Mem": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "Mem": 0.901
+    },
+    "tested_phi": null
+   },
+   "H265": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "H265": 0.898
+    },
+    "tested_phi": null
+   },
+   "HTTP": {
+    "tested": "n2-standard-2",
+    "tested_price": 0.0971,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.86
+    },
+    "tested_phi": {
+     "HTTP": 1.153
+    }
+   },
+   "INT8": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "INT8": 0.899
+    },
+    "tested_phi": null
+   },
+   "LLM": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "LLM": 0.907
+    },
+    "tested_phi": null
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.904,
+     "Mem": 0.901,
+     "H265": 0.898,
+     "HTTP": 0.86,
+     "INT8": 0.899,
+     "LLM": 0.907
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "m7g.large",
+  "src_vendor": "Grav3",
+  "src_price": 0.0816,
+  "provider": "azure",
+  "nominal": "Standard_D2ps_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.136
+    },
+    "tested_phi": {
+     "CPU": 1.136
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 0.939
+    },
+    "tested_phi": {
+     "Mem": 0.939
+    }
+   },
+   "H265": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "H265": 0.824
+    },
+    "tested_phi": null
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.799
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "INT8": 0.748
+    },
+    "tested_phi": null
+   },
+   "LLM": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "LLM": 0.678
+    },
+    "tested_phi": null
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.136,
+     "Mem": 0.939,
+     "H265": 0.824,
+     "HTTP": 0.799,
+     "INT8": 0.748,
+     "LLM": 0.678
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "m7g.large",
+  "src_vendor": "Grav3",
+  "src_price": 0.0816,
+  "provider": "gcp",
+  "nominal": "t2a-standard-2",
+  "profiles": {
+   "CPU": {
+    "tested": "t2a-standard-2",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.117
+    },
+    "tested_phi": {
+     "CPU": 1.117
+    }
+   },
+   "Mem": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "Mem": 0.608
+    },
+    "tested_phi": null
+   },
+   "H265": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "H265": 0.803
+    },
+    "tested_phi": null
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.687
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "INT8": 0.715
+    },
+    "tested_phi": null
+   },
+   "LLM": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "LLM": 0.657
+    },
+    "tested_phi": null
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.117,
+     "Mem": 0.608,
+     "H265": 0.803,
+     "HTTP": 0.687,
+     "INT8": 0.715,
+     "LLM": 0.657
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "c6i.large",
+  "src_vendor": "Intel",
+  "src_price": 0.085,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.332
+    },
+    "tested_phi": {
+     "CPU": 1.332
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.059
+    },
+    "tested_phi": {
+     "Mem": 1.059
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.062
+    },
+    "tested_phi": {
+     "H265": 1.062
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.527
+    },
+    "tested_phi": {
+     "HTTP": 1.041
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.33
+    },
+    "tested_phi": {
+     "INT8": 1.33
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.278
+    },
+    "tested_phi": {
+     "LLM": 1.278
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.332,
+     "Mem": 1.059,
+     "H265": 1.062,
+     "HTTP": 0.527,
+     "INT8": 1.33,
+     "LLM": 1.278
+    },
+    "tested_phi": {
+     "CPU": 1.007,
+     "Mem": 1.049,
+     "H265": 1.018,
+     "HTTP": 1.041,
+     "INT8": 1.012,
+     "LLM": 1.018
+    }
+   }
+  }
+ },
+ {
+  "source": "c6i.large",
+  "src_vendor": "Intel",
+  "src_price": 0.085,
+  "provider": "gcp",
+  "nominal": "c2d-highcpu-2",
+  "profiles": {
+   "CPU": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.448
+    },
+    "tested_phi": {
+     "CPU": 1.448
+    }
+   },
+   "Mem": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.156
+    },
+    "tested_phi": {
+     "Mem": 1.156
+    }
+   },
+   "H265": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.143
+    },
+    "tested_phi": {
+     "H265": 1.143
+    }
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.557
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.438
+    },
+    "tested_phi": {
+     "INT8": 1.438
+    }
+   },
+   "LLM": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.35
+    },
+    "tested_phi": {
+     "LLM": 1.35
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.448,
+     "Mem": 1.156,
+     "H265": 1.143,
+     "HTTP": 0.557,
+     "INT8": 1.438,
+     "LLM": 1.35
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "c6a.large",
+  "src_vendor": "AMD",
+  "src_price": 0.0765,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.903
+    },
+    "tested_phi": null
+   },
+   "Mem": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "Mem": 0.901
+    },
+    "tested_phi": null
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 0.92
+    },
+    "tested_phi": {
+     "H265": 0.92
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 0.948
+    },
+    "tested_phi": {
+     "HTTP": 0.948
+    }
+   },
+   "INT8": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "INT8": 0.909
+    },
+    "tested_phi": null
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 0.937
+    },
+    "tested_phi": {
+     "LLM": 0.937
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.903,
+     "Mem": 0.901,
+     "H265": 0.92,
+     "HTTP": 0.948,
+     "INT8": 0.909,
+     "LLM": 0.937
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "c6a.large",
+  "src_vendor": "AMD",
+  "src_price": 0.0765,
+  "provider": "gcp",
+  "nominal": "c2d-highcpu-2",
+  "profiles": {
+   "CPU": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 0.982
+    },
+    "tested_phi": {
+     "CPU": 0.982
+    }
+   },
+   "Mem": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 0.982
+    },
+    "tested_phi": {
+     "Mem": 0.982
+    }
+   },
+   "H265": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 0.99
+    },
+    "tested_phi": {
+     "H265": 0.99
+    }
+   },
+   "HTTP": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.001
+    },
+    "tested_phi": {
+     "HTTP": 1.001
+    }
+   },
+   "INT8": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 0.983
+    },
+    "tested_phi": {
+     "INT8": 0.983
+    }
+   },
+   "LLM": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 0.99
+    },
+    "tested_phi": {
+     "LLM": 0.99
+    }
+   },
+   "all6": {
+    "tested": "c2d-highcpu-2",
+    "tested_price": 0.075,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 0.982,
+     "Mem": 0.982,
+     "H265": 0.99,
+     "HTTP": 1.001,
+     "INT8": 0.983,
+     "LLM": 0.99
+    },
+    "tested_phi": {
+     "CPU": 0.982,
+     "Mem": 0.982,
+     "H265": 0.99,
+     "HTTP": 1.001,
+     "INT8": 0.983,
+     "LLM": 0.99
+    }
+   }
+  }
+ },
+ {
+  "source": "c7g.large",
+  "src_vendor": "Grav3",
+  "src_price": 0.0725,
+  "provider": "azure",
+  "nominal": "Standard_D2ps_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.136
+    },
+    "tested_phi": {
+     "CPU": 1.136
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 0.937
+    },
+    "tested_phi": {
+     "Mem": 0.937
+    }
+   },
+   "H265": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "H265": 0.826
+    },
+    "tested_phi": null
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.799
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "INT8": 0.751
+    },
+    "tested_phi": null
+   },
+   "LLM": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "LLM": 0.681
+    },
+    "tested_phi": null
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.136,
+     "Mem": 0.937,
+     "H265": 0.826,
+     "HTTP": 0.799,
+     "INT8": 0.751,
+     "LLM": 0.681
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "c7g.large",
+  "src_vendor": "Grav3",
+  "src_price": 0.0725,
+  "provider": "gcp",
+  "nominal": "t2a-standard-2",
+  "profiles": {
+   "CPU": {
+    "tested": "t2a-standard-2",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.117
+    },
+    "tested_phi": {
+     "CPU": 1.117
+    }
+   },
+   "Mem": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "Mem": 0.606
+    },
+    "tested_phi": null
+   },
+   "H265": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "H265": 0.805
+    },
+    "tested_phi": null
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.687
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "INT8": 0.718
+    },
+    "tested_phi": null
+   },
+   "LLM": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "LLM": 0.66
+    },
+    "tested_phi": null
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.117,
+     "Mem": 0.606,
+     "H265": 0.805,
+     "HTTP": 0.687,
+     "INT8": 0.718,
+     "LLM": 0.66
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "Standard_D2s_v5",
+  "src_vendor": "Intel",
+  "src_price": 0.096,
+  "provider": "aws",
+  "nominal": "m6a.large",
+  "profiles": {
+   "CPU": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.463
+    },
+    "tested_phi": {
+     "CPU": 1.463
+    }
+   },
+   "Mem": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.125
+    },
+    "tested_phi": {
+     "Mem": 1.125
+    }
+   },
+   "H265": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.132
+    },
+    "tested_phi": {
+     "H265": 1.132
+    }
+   },
+   "HTTP": {
+    "tested": "m6i.large",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.533
+    },
+    "tested_phi": {
+     "HTTP": 0.962
+    }
+   },
+   "INT8": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.445
+    },
+    "tested_phi": {
+     "INT8": 1.445
+    }
+   },
+   "LLM": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.337
+    },
+    "tested_phi": {
+     "LLM": 1.337
+    }
+   },
+   "all6": {
+    "tested": "m6i.large",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.463,
+     "Mem": 1.125,
+     "H265": 1.132,
+     "HTTP": 0.533,
+     "INT8": 1.445,
+     "LLM": 1.337
+    },
+    "tested_phi": {
+     "CPU": 0.993,
+     "Mem": 0.945,
+     "H265": 0.981,
+     "HTTP": 0.962,
+     "INT8": 0.985,
+     "LLM": 0.978
+    }
+   }
+  }
+ },
+ {
+  "source": "Standard_D2s_v5",
+  "src_vendor": "Intel",
+  "src_price": 0.096,
+  "provider": "gcp",
+  "nominal": "n2d-standard-2",
+  "profiles": {
+   "CPU": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.323
+    },
+    "tested_phi": {
+     "CPU": 1.323
+    }
+   },
+   "Mem": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.013
+    },
+    "tested_phi": {
+     "Mem": 1.013
+    }
+   },
+   "H265": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.017
+    },
+    "tested_phi": {
+     "H265": 1.017
+    }
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.459
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.3
+    },
+    "tested_phi": {
+     "INT8": 1.3
+    }
+   },
+   "LLM": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.213
+    },
+    "tested_phi": {
+     "LLM": 1.213
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.323,
+     "Mem": 1.013,
+     "H265": 1.017,
+     "HTTP": 0.459,
+     "INT8": 1.3,
+     "LLM": 1.213
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "Standard_D2as_v5",
+  "src_vendor": "AMD",
+  "src_price": 0.086,
+  "provider": "aws",
+  "nominal": "m6a.large",
+  "profiles": {
+   "CPU": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.107
+    },
+    "tested_phi": {
+     "CPU": 1.107
+    }
+   },
+   "Mem": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.113
+    },
+    "tested_phi": {
+     "Mem": 1.113
+    }
+   },
+   "H265": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.085
+    },
+    "tested_phi": {
+     "H265": 1.085
+    }
+   },
+   "HTTP": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.054
+    },
+    "tested_phi": {
+     "HTTP": 1.054
+    }
+   },
+   "INT8": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.099
+    },
+    "tested_phi": {
+     "INT8": 1.099
+    }
+   },
+   "LLM": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.065
+    },
+    "tested_phi": {
+     "LLM": 1.065
+    }
+   },
+   "all6": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.107,
+     "Mem": 1.113,
+     "H265": 1.085,
+     "HTTP": 1.054,
+     "INT8": 1.099,
+     "LLM": 1.065
+    },
+    "tested_phi": {
+     "CPU": 1.107,
+     "Mem": 1.113,
+     "H265": 1.085,
+     "HTTP": 1.054,
+     "INT8": 1.099,
+     "LLM": 1.065
+    }
+   }
+  }
+ },
+ {
+  "source": "Standard_D2as_v5",
+  "src_vendor": "AMD",
+  "src_price": 0.086,
+  "provider": "gcp",
+  "nominal": "n2d-standard-2",
+  "profiles": {
+   "CPU": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.001
+    },
+    "tested_phi": {
+     "CPU": 1.001
+    }
+   },
+   "Mem": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.003
+    },
+    "tested_phi": {
+     "Mem": 1.003
+    }
+   },
+   "H265": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 0.974
+    },
+    "tested_phi": {
+     "H265": 0.974
+    }
+   },
+   "HTTP": {
+    "tested": "n2-standard-2",
+    "tested_price": 0.0971,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.907
+    },
+    "tested_phi": {
+     "HTTP": 1.215
+    }
+   },
+   "INT8": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 0.989
+    },
+    "tested_phi": {
+     "INT8": 0.989
+    }
+   },
+   "LLM": {
+    "tested": "n2d-standard-2",
+    "tested_price": 0.0845,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 0.967
+    },
+    "tested_phi": {
+     "LLM": 0.967
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 1.001,
+     "Mem": 1.003,
+     "H265": 0.974,
+     "HTTP": 0.907,
+     "INT8": 0.989,
+     "LLM": 0.967
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "Standard_D2ps_v5",
+  "src_vendor": "Altra",
+  "src_price": 0.077,
+  "provider": "aws",
+  "nominal": "m7g.large",
+  "profiles": {
+   "CPU": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.881
+    },
+    "tested_phi": null
+   },
+   "Mem": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.065
+    },
+    "tested_phi": {
+     "Mem": 1.065
+    }
+   },
+   "H265": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.213
+    },
+    "tested_phi": {
+     "H265": 1.213
+    }
+   },
+   "HTTP": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.252
+    },
+    "tested_phi": {
+     "HTTP": 1.252
+    }
+   },
+   "INT8": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.336
+    },
+    "tested_phi": {
+     "INT8": 1.336
+    }
+   },
+   "LLM": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.475
+    },
+    "tested_phi": {
+     "LLM": 1.475
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.881,
+     "Mem": 1.065,
+     "H265": 1.213,
+     "HTTP": 1.252,
+     "INT8": 1.336,
+     "LLM": 1.475
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "Standard_D2ps_v5",
+  "src_vendor": "Altra",
+  "src_price": 0.077,
+  "provider": "gcp",
+  "nominal": "t2a-standard-2",
+  "profiles": {
+   "CPU": {
+    "tested": "t2a-standard-2",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 0.983
+    },
+    "tested_phi": {
+     "CPU": 0.983
+    }
+   },
+   "Mem": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "Mem": 0.647
+    },
+    "tested_phi": null
+   },
+   "H265": {
+    "tested": "t2a-standard-2",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 0.974
+    },
+    "tested_phi": {
+     "H265": 0.974
+    }
+   },
+   "HTTP": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.86
+    },
+    "tested_phi": null
+   },
+   "INT8": {
+    "tested": "t2a-standard-2",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 0.955
+    },
+    "tested_phi": {
+     "INT8": 0.955
+    }
+   },
+   "LLM": {
+    "tested": "t2a-standard-2",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 0.97
+    },
+    "tested_phi": {
+     "LLM": 0.97
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.983,
+     "Mem": 0.647,
+     "H265": 0.974,
+     "HTTP": 0.86,
+     "INT8": 0.955,
+     "LLM": 0.97
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "n2-standard-2",
+  "src_vendor": "Intel",
+  "src_price": 0.0971,
+  "provider": "aws",
+  "nominal": "m6a.large",
+  "profiles": {
+   "CPU": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 2.514
+    },
+    "tested_phi": {
+     "CPU": 2.514
+    }
+   },
+   "Mem": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.281
+    },
+    "tested_phi": {
+     "Mem": 1.281
+    }
+   },
+   "H265": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.599
+    },
+    "tested_phi": {
+     "H265": 1.599
+    }
+   },
+   "HTTP": {
+    "tested": "m6i.large",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.867
+    },
+    "tested_phi": {
+     "HTTP": 1.564
+    }
+   },
+   "INT8": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.905
+    },
+    "tested_phi": {
+     "INT8": 1.905
+    }
+   },
+   "LLM": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.797
+    },
+    "tested_phi": {
+     "LLM": 1.797
+    }
+   },
+   "all6": {
+    "tested": "m6i.large",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 2.514,
+     "Mem": 1.281,
+     "H265": 1.599,
+     "HTTP": 0.867,
+     "INT8": 1.905,
+     "LLM": 1.797
+    },
+    "tested_phi": {
+     "CPU": 1.705,
+     "Mem": 1.076,
+     "H265": 1.386,
+     "HTTP": 1.564,
+     "INT8": 1.299,
+     "LLM": 1.314
+    }
+   }
+  }
+ },
+ {
+  "source": "n2-standard-2",
+  "src_vendor": "Intel",
+  "src_price": 0.0971,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 2.271
+    },
+    "tested_phi": {
+     "CPU": 2.271
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.15
+    },
+    "tested_phi": {
+     "Mem": 1.15
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.474
+    },
+    "tested_phi": {
+     "H265": 1.474
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.823
+    },
+    "tested_phi": {
+     "HTTP": 1.626
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.733
+    },
+    "tested_phi": {
+     "INT8": 1.733
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.687
+    },
+    "tested_phi": {
+     "LLM": 1.687
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 2.271,
+     "Mem": 1.15,
+     "H265": 1.474,
+     "HTTP": 0.823,
+     "INT8": 1.733,
+     "LLM": 1.687
+    },
+    "tested_phi": {
+     "CPU": 1.718,
+     "Mem": 1.139,
+     "H265": 1.413,
+     "HTTP": 1.626,
+     "INT8": 1.319,
+     "LLM": 1.344
+    }
+   }
+  }
+ },
+ {
+  "source": "n2d-standard-2",
+  "src_vendor": "AMD",
+  "src_price": 0.0845,
+  "provider": "aws",
+  "nominal": "m6a.large",
+  "profiles": {
+   "CPU": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.106
+    },
+    "tested_phi": {
+     "CPU": 1.106
+    }
+   },
+   "Mem": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.11
+    },
+    "tested_phi": {
+     "Mem": 1.11
+    }
+   },
+   "H265": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.113
+    },
+    "tested_phi": {
+     "H265": 1.113
+    }
+   },
+   "HTTP": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.163
+    },
+    "tested_phi": {
+     "HTTP": 1.163
+    }
+   },
+   "INT8": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.112
+    },
+    "tested_phi": {
+     "INT8": 1.112
+    }
+   },
+   "LLM": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.102
+    },
+    "tested_phi": {
+     "LLM": 1.102
+    }
+   },
+   "all6": {
+    "tested": "m6a.large",
+    "tested_price": 0.0864,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.106,
+     "Mem": 1.11,
+     "H265": 1.113,
+     "HTTP": 1.163,
+     "INT8": 1.112,
+     "LLM": 1.102
+    },
+    "tested_phi": {
+     "CPU": 1.106,
+     "Mem": 1.11,
+     "H265": 1.113,
+     "HTTP": 1.163,
+     "INT8": 1.112,
+     "LLM": 1.102
+    }
+   }
+  }
+ },
+ {
+  "source": "n2d-standard-2",
+  "src_vendor": "AMD",
+  "src_price": 0.0845,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 0.999
+    },
+    "tested_phi": {
+     "CPU": 0.999
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 0.997
+    },
+    "tested_phi": {
+     "Mem": 0.997
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.026
+    },
+    "tested_phi": {
+     "H265": 1.026
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.103
+    },
+    "tested_phi": {
+     "HTTP": 1.103
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.011
+    },
+    "tested_phi": {
+     "INT8": 1.011
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.035
+    },
+    "tested_phi": {
+     "LLM": 1.035
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 0.999,
+     "Mem": 0.997,
+     "H265": 1.026,
+     "HTTP": 1.103,
+     "INT8": 1.011,
+     "LLM": 1.035
+    },
+    "tested_phi": {
+     "CPU": 0.999,
+     "Mem": 0.997,
+     "H265": 1.026,
+     "HTTP": 1.103,
+     "INT8": 1.011,
+     "LLM": 1.035
+    }
+   }
+  }
+ },
+ {
+  "source": "t2a-standard-2",
+  "src_vendor": "Altra",
+  "src_price": 0.077,
+  "provider": "aws",
+  "nominal": "m7g.large",
+  "profiles": {
+   "CPU": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.895
+    },
+    "tested_phi": null
+   },
+   "Mem": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.646
+    },
+    "tested_phi": {
+     "Mem": 1.646
+    }
+   },
+   "H265": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.245
+    },
+    "tested_phi": {
+     "H265": 1.245
+    }
+   },
+   "HTTP": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.457
+    },
+    "tested_phi": {
+     "HTTP": 1.457
+    }
+   },
+   "INT8": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.399
+    },
+    "tested_phi": {
+     "INT8": 1.399
+    }
+   },
+   "LLM": {
+    "tested": "m7g.large",
+    "tested_price": 0.0816,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.522
+    },
+    "tested_phi": {
+     "LLM": 1.522
+    }
+   },
+   "all6": {
+    "tested": null,
+    "tested_price": null,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 0.895,
+     "Mem": 1.646,
+     "H265": 1.245,
+     "HTTP": 1.457,
+     "INT8": 1.399,
+     "LLM": 1.522
+    },
+    "tested_phi": null
+   }
+  }
+ },
+ {
+  "source": "t2a-standard-2",
+  "src_vendor": "Altra",
+  "src_price": 0.077,
+  "provider": "azure",
+  "nominal": "Standard_D2ps_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.017
+    },
+    "tested_phi": {
+     "CPU": 1.017
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.546
+    },
+    "tested_phi": {
+     "Mem": 1.546
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.026
+    },
+    "tested_phi": {
+     "H265": 1.026
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.163
+    },
+    "tested_phi": {
+     "HTTP": 1.163
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.047
+    },
+    "tested_phi": {
+     "INT8": 1.047
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.031
+    },
+    "tested_phi": {
+     "LLM": 1.031
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2ps_v5",
+    "tested_price": 0.077,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.017,
+     "Mem": 1.546,
+     "H265": 1.026,
+     "HTTP": 1.163,
+     "INT8": 1.047,
+     "LLM": 1.031
+    },
+    "tested_phi": {
+     "CPU": 1.017,
+     "Mem": 1.546,
+     "H265": 1.026,
+     "HTTP": 1.163,
+     "INT8": 1.047,
+     "LLM": 1.031
+    }
+   }
+  }
+ },
+ {
+  "source": "n2-highcpu-2",
+  "src_vendor": "Intel",
+  "src_price": 0.0717,
+  "provider": "aws",
+  "nominal": "c6a.large",
+  "profiles": {
+   "CPU": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 2.515
+    },
+    "tested_phi": {
+     "CPU": 2.515
+    }
+   },
+   "Mem": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.276
+    },
+    "tested_phi": {
+     "Mem": 1.276
+    }
+   },
+   "H265": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.604
+    },
+    "tested_phi": {
+     "H265": 1.604
+    }
+   },
+   "HTTP": {
+    "tested": "c6i.large",
+    "tested_price": 0.085,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.883
+    },
+    "tested_phi": {
+     "HTTP": 1.587
+    }
+   },
+   "INT8": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.907
+    },
+    "tested_phi": {
+     "INT8": 1.907
+    }
+   },
+   "LLM": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.803
+    },
+    "tested_phi": {
+     "LLM": 1.803
+    }
+   },
+   "all6": {
+    "tested": "c6i.large",
+    "tested_price": 0.085,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 2.515,
+     "Mem": 1.276,
+     "H265": 1.604,
+     "HTTP": 0.883,
+     "INT8": 1.907,
+     "LLM": 1.803
+    },
+    "tested_phi": {
+     "CPU": 1.706,
+     "Mem": 1.085,
+     "H265": 1.389,
+     "HTTP": 1.587,
+     "INT8": 1.304,
+     "LLM": 1.322
+    }
+   }
+  }
+ },
+ {
+  "source": "n2-highcpu-2",
+  "src_vendor": "Intel",
+  "src_price": 0.0717,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 2.272
+    },
+    "tested_phi": {
+     "CPU": 2.272
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.15
+    },
+    "tested_phi": {
+     "Mem": 1.15
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.475
+    },
+    "tested_phi": {
+     "H265": 1.475
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "HTTP": 0.837
+    },
+    "tested_phi": {
+     "HTTP": 1.653
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.734
+    },
+    "tested_phi": {
+     "INT8": 1.734
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.689
+    },
+    "tested_phi": {
+     "LLM": 1.689
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2s_v5",
+    "tested_price": 0.096,
+    "nominal_pass": false,
+    "nominal_phi": {
+     "CPU": 2.272,
+     "Mem": 1.15,
+     "H265": 1.475,
+     "HTTP": 0.837,
+     "INT8": 1.734,
+     "LLM": 1.689
+    },
+    "tested_phi": {
+     "CPU": 1.718,
+     "Mem": 1.138,
+     "H265": 1.414,
+     "HTTP": 1.653,
+     "INT8": 1.32,
+     "LLM": 1.346
+    }
+   }
+  }
+ },
+ {
+  "source": "n2d-highcpu-2",
+  "src_vendor": "AMD",
+  "src_price": 0.0624,
+  "provider": "aws",
+  "nominal": "c6a.large",
+  "profiles": {
+   "CPU": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.106
+    },
+    "tested_phi": {
+     "CPU": 1.106
+    }
+   },
+   "Mem": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.107
+    },
+    "tested_phi": {
+     "Mem": 1.107
+    }
+   },
+   "H265": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.124
+    },
+    "tested_phi": {
+     "H265": 1.124
+    }
+   },
+   "HTTP": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.173
+    },
+    "tested_phi": {
+     "HTTP": 1.173
+    }
+   },
+   "INT8": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.117
+    },
+    "tested_phi": {
+     "INT8": 1.117
+    }
+   },
+   "LLM": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.115
+    },
+    "tested_phi": {
+     "LLM": 1.115
+    }
+   },
+   "all6": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.106,
+     "Mem": 1.107,
+     "H265": 1.124,
+     "HTTP": 1.173,
+     "INT8": 1.117,
+     "LLM": 1.115
+    },
+    "tested_phi": {
+     "CPU": 1.106,
+     "Mem": 1.107,
+     "H265": 1.124,
+     "HTTP": 1.173,
+     "INT8": 1.117,
+     "LLM": 1.115
+    }
+   }
+  }
+ },
+ {
+  "source": "n2d-highcpu-2",
+  "src_vendor": "AMD",
+  "src_price": 0.0624,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.0
+    },
+    "tested_phi": {
+     "CPU": 1.0
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 0.997
+    },
+    "tested_phi": {
+     "Mem": 0.997
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.034
+    },
+    "tested_phi": {
+     "H265": 1.034
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 1.112
+    },
+    "tested_phi": {
+     "HTTP": 1.112
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.015
+    },
+    "tested_phi": {
+     "INT8": 1.015
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.044
+    },
+    "tested_phi": {
+     "LLM": 1.044
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.0,
+     "Mem": 0.997,
+     "H265": 1.034,
+     "HTTP": 1.112,
+     "INT8": 1.015,
+     "LLM": 1.044
+    },
+    "tested_phi": {
+     "CPU": 1.0,
+     "Mem": 0.997,
+     "H265": 1.034,
+     "HTTP": 1.112,
+     "INT8": 1.015,
+     "LLM": 1.044
+    }
+   }
+  }
+ },
+ {
+  "source": "c2d-highcpu-2",
+  "src_vendor": "AMD",
+  "src_price": 0.075,
+  "provider": "aws",
+  "nominal": "c6a.large",
+  "profiles": {
+   "CPU": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.018
+    },
+    "tested_phi": {
+     "CPU": 1.018
+    }
+   },
+   "Mem": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 1.018
+    },
+    "tested_phi": {
+     "Mem": 1.018
+    }
+   },
+   "H265": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 1.01
+    },
+    "tested_phi": {
+     "H265": 1.01
+    }
+   },
+   "HTTP": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 0.999
+    },
+    "tested_phi": {
+     "HTTP": 0.999
+    }
+   },
+   "INT8": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 1.017
+    },
+    "tested_phi": {
+     "INT8": 1.017
+    }
+   },
+   "LLM": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 1.01
+    },
+    "tested_phi": {
+     "LLM": 1.01
+    }
+   },
+   "all6": {
+    "tested": "c6a.large",
+    "tested_price": 0.0765,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 1.018,
+     "Mem": 1.018,
+     "H265": 1.01,
+     "HTTP": 0.999,
+     "INT8": 1.017,
+     "LLM": 1.01
+    },
+    "tested_phi": {
+     "CPU": 1.018,
+     "Mem": 1.018,
+     "H265": 1.01,
+     "HTTP": 0.999,
+     "INT8": 1.017,
+     "LLM": 1.01
+    }
+   }
+  }
+ },
+ {
+  "source": "c2d-highcpu-2",
+  "src_vendor": "AMD",
+  "src_price": 0.075,
+  "provider": "azure",
+  "nominal": "Standard_D2as_v5",
+  "profiles": {
+   "CPU": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 0.92
+    },
+    "tested_phi": {
+     "CPU": 0.92
+    }
+   },
+   "Mem": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "Mem": 0.917
+    },
+    "tested_phi": {
+     "Mem": 0.917
+    }
+   },
+   "H265": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "H265": 0.929
+    },
+    "tested_phi": {
+     "H265": 0.929
+    }
+   },
+   "HTTP": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "HTTP": 0.947
+    },
+    "tested_phi": {
+     "HTTP": 0.947
+    }
+   },
+   "INT8": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "INT8": 0.925
+    },
+    "tested_phi": {
+     "INT8": 0.925
+    }
+   },
+   "LLM": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "LLM": 0.946
+    },
+    "tested_phi": {
+     "LLM": 0.946
+    }
+   },
+   "all6": {
+    "tested": "Standard_D2as_v5",
+    "tested_price": 0.086,
+    "nominal_pass": true,
+    "nominal_phi": {
+     "CPU": 0.92,
+     "Mem": 0.917,
+     "H265": 0.929,
+     "HTTP": 0.947,
+     "INT8": 0.925,
+     "LLM": 0.946
+    },
+    "tested_phi": {
+     "CPU": 0.92,
+     "Mem": 0.917,
+     "H265": 0.929,
+     "HTTP": 0.947,
+     "INT8": 0.925,
+     "LLM": 0.946
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,122 @@
+{
+ "scaled copy|n=3|L=0.00": {
+  "point": 0.99,
+  "test": 0.895,
+  "trials": 600
+ },
+ "scaled copy|n=3|L=9.09": {
+  "point": 0.5266666666666666,
+  "test": 0.03666666666666667,
+  "trials": 600
+ },
+ "scaled copy|n=3|L=10.00": {
+  "point": 0.17166666666666666,
+  "test": 0.005,
+  "trials": 600
+ },
+ "scaled copy|n=3|L=12.00": {
+  "point": 0.04,
+  "test": 0.0016666666666666668,
+  "trials": 600
+ },
+ "scaled copy|n=5|L=0.00": {
+  "point": 0.9983333333333333,
+  "test": 0.92,
+  "trials": 600
+ },
+ "scaled copy|n=5|L=9.09": {
+  "point": 0.5083333333333333,
+  "test": 0.03333333333333333,
+  "trials": 600
+ },
+ "scaled copy|n=5|L=10.00": {
+  "point": 0.13833333333333334,
+  "test": 0.0016666666666666668,
+  "trials": 600
+ },
+ "scaled copy|n=5|L=12.00": {
+  "point": 0.02666666666666667,
+  "test": 0.0,
+  "trials": 600
+ },
+ "scaled copy|n=10|L=0.00": {
+  "point": 1.0,
+  "test": 0.98,
+  "trials": 600
+ },
+ "scaled copy|n=10|L=9.09": {
+  "point": 0.5,
+  "test": 0.04666666666666667,
+  "trials": 600
+ },
+ "scaled copy|n=10|L=10.00": {
+  "point": 0.105,
+  "test": 0.005,
+  "trials": 600
+ },
+ "scaled copy|n=10|L=12.00": {
+  "point": 0.015,
+  "test": 0.0,
+  "trials": 600
+ },
+ "other type|n=3|L=0.00": {
+  "point": 0.9933333333333333,
+  "test": 0.935,
+  "trials": 600
+ },
+ "other type|n=3|L=9.09": {
+  "point": 0.49,
+  "test": 0.056666666666666664,
+  "trials": 600
+ },
+ "other type|n=3|L=10.00": {
+  "point": 0.19333333333333333,
+  "test": 0.013333333333333334,
+  "trials": 600
+ },
+ "other type|n=3|L=12.00": {
+  "point": 0.056666666666666664,
+  "test": 0.0033333333333333335,
+  "trials": 600
+ },
+ "other type|n=5|L=0.00": {
+  "point": 0.9966666666666667,
+  "test": 0.9283333333333333,
+  "trials": 600
+ },
+ "other type|n=5|L=9.09": {
+  "point": 0.5,
+  "test": 0.03833333333333333,
+  "trials": 600
+ },
+ "other type|n=5|L=10.00": {
+  "point": 0.16,
+  "test": 0.0016666666666666668,
+  "trials": 600
+ },
+ "other type|n=5|L=12.00": {
+  "point": 0.04,
+  "test": 0.0,
+  "trials": 600
+ },
+ "other type|n=10|L=0.00": {
+  "point": 1.0,
+  "test": 0.9833333333333333,
+  "trials": 600
+ },
+ "other type|n=10|L=9.09": {
+  "point": 0.5266666666666666,
+  "test": 0.03333333333333333,
+  "trials": 600
+ },
+ "other type|n=10|L=10.00": {
+  "point": 0.09833333333333333,
+  "test": 0.0,
+  "trials": 600
+ },
+ "other type|n=10|L=12.00": {
+  "point": 0.015,
+  "test": 0.0,
+  "trials": 600
+ }
+}

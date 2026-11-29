@@ -1,0 +1,28 @@
+{
+ "all six": {
+  "migrations": {
+   "accepted": 16,
+   "no target, either ISA": 14,
+   "none: all rejected": 13,
+   "none: some inconclusive": 1
+  },
+  "candidates": {
+   "rejected also at alpha/6": 40,
+   "accepted": 19,
+   "rejected": 40,
+   "inconclusive": 1
+  }
+ },
+ "five, no HTTP": {
+  "migrations": {
+   "accepted": 20,
+   "no target, either ISA": 10,
+   "none: all rejected": 10
+  },
+  "candidates": {
+   "accepted": 32,
+   "rejected also at alpha/6": 28,
+   "rejected": 28
+  }
+ }
+}

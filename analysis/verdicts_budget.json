@@ -1,0 +1,17 @@
+{
+ "3": {
+  "none, measure more": 5.5,
+  "none, all rejected": 12.0,
+  "accepted": 12.5
+ },
+ "5": {
+  "none, measure more": 5.8,
+  "none, all rejected": 12.0,
+  "accepted": 12.2
+ },
+ "10": {
+  "none, measure more": 2.8,
+  "none, all rejected": 12.85,
+  "accepted": 14.35
+ }
+}

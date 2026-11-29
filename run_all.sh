@@ -14,8 +14,9 @@ echo "done: results/*.json, results/*.log, audit/audit_numbers.json"
 # --- AINA 2027 v3 (cost per unit of work, acceptance test, November runs) ---
 python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m1.1.log
 SEL_MODES=cost SEL_TAG=cost python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m1.1_cost.log
+SEL_ANYISA=1 SEL_MODES=noninf SEL_R=10 SEL_B=1000 python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m1.1_anyisa.log
 for n in 3 5 10; do SEL_NSEL=$n SEL_MODES=noninf SEL_B=1000 python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_n$n.log; done
-for m in 1.05 1.15 1.2; do SEL_MARGIN=$m SEL_MODES=noninf SEL_R=10 SEL_B=1000 python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m$m.log; done
+for m in 1.05 1.15 1.2; do SEL_MARGIN=$m SEL_MODES=noninf SEL_R=20 SEL_B=2000 python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m$m.log; done
 python3 analysis/verdicts.py data/runs.jsonl data/experiment_config.json > results/verdicts.log
 python3 analysis/decompose.py data/runs.jsonl data/experiment_config.json > results/decompose.log
 python3 analysis/inject.py data/runs.jsonl data/experiment_config.json > results/inject.log

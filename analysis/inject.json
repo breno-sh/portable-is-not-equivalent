@@ -1,0 +1,242 @@
+{
+ "all six|n=3|L=0": {
+  "point": 0.9583333333333334,
+  "test": 0.625,
+  "trials": 600
+ },
+ "all six|n=3|L=3": {
+  "point": 0.9183333333333333,
+  "test": 0.45166666666666666,
+  "trials": 600
+ },
+ "all six|n=3|L=6": {
+  "point": 0.79,
+  "test": 0.185,
+  "trials": 600
+ },
+ "all six|n=3|L=8": {
+  "point": 0.41833333333333333,
+  "test": 0.005,
+  "trials": 600
+ },
+ "all six|n=3|L=10": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=3|L=12": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=3|L=15": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=3|L=20": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=5|L=0": {
+  "point": 0.98,
+  "test": 0.6816666666666666,
+  "trials": 600
+ },
+ "all six|n=5|L=3": {
+  "point": 0.9516666666666667,
+  "test": 0.54,
+  "trials": 600
+ },
+ "all six|n=5|L=6": {
+  "point": 0.8616666666666667,
+  "test": 0.23,
+  "trials": 600
+ },
+ "all six|n=5|L=8": {
+  "point": 0.4816666666666667,
+  "test": 0.015,
+  "trials": 600
+ },
+ "all six|n=5|L=10": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=5|L=12": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=5|L=15": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=5|L=20": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=10|L=0": {
+  "point": 0.9966666666666667,
+  "test": 0.9166666666666666,
+  "trials": 600
+ },
+ "all six|n=10|L=3": {
+  "point": 0.9916666666666667,
+  "test": 0.8066666666666666,
+  "trials": 600
+ },
+ "all six|n=10|L=6": {
+  "point": 0.9416666666666667,
+  "test": 0.5066666666666667,
+  "trials": 600
+ },
+ "all six|n=10|L=8": {
+  "point": 0.7133333333333334,
+  "test": 0.07666666666666666,
+  "trials": 600
+ },
+ "all six|n=10|L=10": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=10|L=12": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=10|L=15": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "all six|n=10|L=20": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=3|L=0": {
+  "point": 0.9866666666666667,
+  "test": 0.8883333333333333,
+  "trials": 600
+ },
+ "one workload|n=3|L=3": {
+  "point": 0.98,
+  "test": 0.8466666666666667,
+  "trials": 600
+ },
+ "one workload|n=3|L=6": {
+  "point": 0.9533333333333334,
+  "test": 0.7016666666666667,
+  "trials": 600
+ },
+ "one workload|n=3|L=8": {
+  "point": 0.8283333333333334,
+  "test": 0.38,
+  "trials": 600
+ },
+ "one workload|n=3|L=10": {
+  "point": 0.15833333333333333,
+  "test": 0.0033333333333333335,
+  "trials": 600
+ },
+ "one workload|n=3|L=12": {
+  "point": 0.02666666666666667,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=3|L=15": {
+  "point": 0.015,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=3|L=20": {
+  "point": 0.0033333333333333335,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=5|L=0": {
+  "point": 0.9983333333333333,
+  "test": 0.915,
+  "trials": 600
+ },
+ "one workload|n=5|L=3": {
+  "point": 0.9983333333333333,
+  "test": 0.87,
+  "trials": 600
+ },
+ "one workload|n=5|L=6": {
+  "point": 0.9883333333333333,
+  "test": 0.7566666666666667,
+  "trials": 600
+ },
+ "one workload|n=5|L=8": {
+  "point": 0.8833333333333333,
+  "test": 0.425,
+  "trials": 600
+ },
+ "one workload|n=5|L=10": {
+  "point": 0.12833333333333333,
+  "test": 0.0033333333333333335,
+  "trials": 600
+ },
+ "one workload|n=5|L=12": {
+  "point": 0.025,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=5|L=15": {
+  "point": 0.006666666666666667,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=5|L=20": {
+  "point": 0.0016666666666666668,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=10|L=0": {
+  "point": 1.0,
+  "test": 0.9766666666666667,
+  "trials": 600
+ },
+ "one workload|n=10|L=3": {
+  "point": 1.0,
+  "test": 0.9533333333333334,
+  "trials": 600
+ },
+ "one workload|n=10|L=6": {
+  "point": 0.9966666666666667,
+  "test": 0.8866666666666667,
+  "trials": 600
+ },
+ "one workload|n=10|L=8": {
+  "point": 0.9416666666666667,
+  "test": 0.5983333333333334,
+  "trials": 600
+ },
+ "one workload|n=10|L=10": {
+  "point": 0.09166666666666666,
+  "test": 0.0016666666666666668,
+  "trials": 600
+ },
+ "one workload|n=10|L=12": {
+  "point": 0.011666666666666667,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=10|L=15": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ },
+ "one workload|n=10|L=20": {
+  "point": 0.0,
+  "test": 0.0,
+  "trials": 600
+ }
+}

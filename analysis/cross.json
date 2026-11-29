@@ -1,0 +1,4138 @@
+{
+ "machines": [
+  {
+   "name": "c7g.large",
+   "provider": "aws",
+   "arch": "arm64",
+   "ram_gb": 4,
+   "price_hr": 0.0725,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 2264.0950000000003,
+    "memory_bandwidth": 6009.29,
+    "video_compression_h265": 5.17,
+    "apache_benchmark": 31612.835,
+    "onnx_inference": 5.8165,
+    "llm_inference": 35.558499999999995
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 0.8894895703973944,
+    "memory_bandwidth": 3.598422989885475,
+    "video_compression_h265": 3.8953363421448524,
+    "apache_benchmark": 0.006370478601140608,
+    "onnx_inference": 0.34623723697909203,
+    "llm_inference": 0.5663593483664634
+   }
+  },
+  {
+   "name": "m7g.large",
+   "provider": "aws",
+   "arch": "arm64",
+   "ram_gb": 8,
+   "price_hr": 0.0816,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 2264.075,
+    "memory_bandwidth": 5995.889999999999,
+    "video_compression_h265": 5.18,
+    "apache_benchmark": 31614.815,
+    "onnx_inference": 5.837,
+    "llm_inference": 35.700500000000005
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.0011446911726278,
+    "memory_bandwidth": 4.059138511658265,
+    "video_compression_h265": 4.3758043758043765,
+    "apache_benchmark": 0.007169634447225666,
+    "onnx_inference": 0.38832733710239276,
+    "llm_inference": 0.6349117425993099
+   }
+  },
+  {
+   "name": "c6a.large",
+   "provider": "aws",
+   "arch": "x86_64",
+   "ram_gb": 4,
+   "price_hr": 0.0765,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 1746.455,
+    "memory_bandwidth": 9527.23,
+    "video_compression_h265": 24.165,
+    "apache_benchmark": 12682.794999999998,
+    "onnx_inference": 3.9695,
+    "llm_inference": 44.8825
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.21675050316212,
+    "memory_bandwidth": 2.394926307016835,
+    "video_compression_h265": 0.8793709911028347,
+    "apache_benchmark": 0.016754981847455552,
+    "onnx_inference": 0.5353319057815845,
+    "llm_inference": 0.47345847490670084
+   }
+  },
+  {
+   "name": "c6i.large",
+   "provider": "aws",
+   "arch": "x86_64",
+   "ram_gb": 4,
+   "price_hr": 0.085,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 1184.72,
+    "memory_bandwidth": 8098.985000000001,
+    "video_compression_h265": 20.93,
+    "apache_benchmark": 22810.945,
+    "onnx_inference": 2.7135,
+    "llm_inference": 32.91
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.992969740623195,
+    "memory_bandwidth": 3.1302981189755394,
+    "video_compression_h265": 1.1280989541859108,
+    "apache_benchmark": 0.01035078165815187,
+    "onnx_inference": 0.8701349220973325,
+    "llm_inference": 0.7174448833519027
+   }
+  },
+  {
+   "name": "m6a.large",
+   "provider": "aws",
+   "arch": "x86_64",
+   "ram_gb": 8,
+   "price_hr": 0.0864,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 1746.2849999999999,
+    "memory_bandwidth": 9553.755000000001,
+    "video_compression_h265": 24.11,
+    "apache_benchmark": 12672.619999999999,
+    "onnx_inference": 3.968,
+    "llm_inference": 44.7995
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.374346111888953,
+    "memory_bandwidth": 2.6973481919936195,
+    "video_compression_h265": 0.9954375777685607,
+    "apache_benchmark": 0.018938467341402174,
+    "onnx_inference": 0.6048387096774194,
+    "llm_inference": 0.5357202647350975
+   }
+  },
+  {
+   "name": "m6i.large",
+   "provider": "aws",
+   "arch": "x86_64",
+   "ram_gb": 8,
+   "price_hr": 0.096,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 1184.77,
+    "memory_bandwidth": 8026.125,
+    "video_compression_h265": 20.9,
+    "apache_benchmark": 22849.905,
+    "onnx_inference": 2.705,
+    "llm_inference": 32.7585
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 2.2507884793391684,
+    "memory_bandwidth": 3.5674893309868296,
+    "video_compression_h265": 1.2759170653907494,
+    "apache_benchmark": 0.011670362159784326,
+    "onnx_inference": 0.9858287122612447,
+    "llm_inference": 0.8140380868069865
+   }
+  },
+  {
+   "name": "Standard_D2ps_v5",
+   "provider": "azure",
+   "arch": "arm64",
+   "ram_gb": 8,
+   "price_hr": 0.077,
+   "runs": 30,
+   "median": {
+    "cpu_hpc": 2571.28,
+    "memory_bandwidth": 5632.055,
+    "video_compression_h265": 4.27,
+    "apache_benchmark": 25252.225,
+    "onnx_inference": 4.368,
+    "llm_inference": 24.198
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 0.8318381852186028,
+    "memory_bandwidth": 4.077755733722219,
+    "video_compression_h265": 5.009107468123862,
+    "apache_benchmark": 0.008470100709497436,
+    "onnx_inference": 0.48967236467236464,
+    "llm_inference": 0.8839114343701499
+   }
+  },
+  {
+   "name": "Standard_D2as_v5",
+   "provider": "azure",
+   "arch": "x86_64",
+   "ram_gb": 8,
+   "price_hr": 0.086,
+   "runs": 30,
+   "median": {
+    "cpu_hpc": 1577.69,
+    "memory_bandwidth": 8580.795,
+    "video_compression_h265": 22.225,
+    "apache_benchmark": 12024.23,
+    "onnx_inference": 3.609,
+    "llm_inference": 42.048
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.5141687460077002,
+    "memory_bandwidth": 2.989291683216868,
+    "video_compression_h265": 1.0748656417947755,
+    "apache_benchmark": 0.01986729203357628,
+    "onnx_inference": 0.6619254333302546,
+    "llm_inference": 0.5681337730424487
+   }
+  },
+  {
+   "name": "Standard_D2s_v5 (8370C)",
+   "provider": "azure",
+   "arch": "x86_64",
+   "ram_gb": 8,
+   "price_hr": 0.096,
+   "runs": 25,
+   "median": {
+    "cpu_hpc": 1193.38,
+    "memory_bandwidth": 8494.4,
+    "video_compression_h265": 21.26,
+    "apache_benchmark": 23558.78,
+    "onnx_inference": 2.74,
+    "llm_inference": 33.652
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 2.234549486891574,
+    "memory_bandwidth": 3.3708225780121808,
+    "video_compression_h265": 1.2543116964565695,
+    "apache_benchmark": 0.011319205267278979,
+    "onnx_inference": 0.9732360097323602,
+    "llm_inference": 0.7924244225207022
+   }
+  },
+  {
+   "name": "Standard_D2s_v5 (8573C)",
+   "provider": "azure",
+   "arch": "x86_64",
+   "ram_gb": 8,
+   "price_hr": 0.096,
+   "runs": 5,
+   "median": {
+    "cpu_hpc": 1034.34,
+    "memory_bandwidth": 9745.84,
+    "video_compression_h265": 22.24,
+    "apache_benchmark": 28759.09,
+    "onnx_inference": 3.222,
+    "llm_inference": 30.516
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 2.578133560209087,
+    "memory_bandwidth": 2.937983314590294,
+    "video_compression_h265": 1.1990407673860912,
+    "apache_benchmark": 0.00927243061816861,
+    "onnx_inference": 0.8276432857438444,
+    "llm_inference": 0.8738585223052389
+   }
+  },
+  {
+   "name": "t2a-standard-2",
+   "provider": "gcp",
+   "arch": "arm64",
+   "ram_gb": 8,
+   "price_hr": 0.077,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 2528.735,
+    "memory_bandwidth": 3643.3599999999997,
+    "video_compression_h265": 4.16,
+    "apache_benchmark": 21704.824999999997,
+    "onnx_inference": 4.1735,
+    "llm_inference": 23.46
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 0.8458335447917195,
+    "memory_bandwidth": 6.3035617037264755,
+    "video_compression_h265": 5.14155982905983,
+    "apache_benchmark": 0.009854439687437652,
+    "onnx_inference": 0.5124928450674229,
+    "llm_inference": 0.9117173439424079
+   }
+  },
+  {
+   "name": "c2d-highcpu-2",
+   "provider": "gcp",
+   "arch": "x86_64",
+   "ram_gb": 4,
+   "price_hr": 0.075,
+   "runs": 61,
+   "median": {
+    "cpu_hpc": 1715.42,
+    "memory_bandwidth": 9360.02,
+    "video_compression_h265": 23.93,
+    "apache_benchmark": 12694.5,
+    "onnx_inference": 3.903,
+    "llm_inference": 44.436
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.21447420068166,
+    "memory_bandwidth": 2.389911702467872,
+    "video_compression_h265": 0.8705947903607745,
+    "apache_benchmark": 0.01641130673388738,
+    "onnx_inference": 0.5337774361602187,
+    "llm_inference": 0.46883907942509073
+   }
+  },
+  {
+   "name": "n2-highcpu-2",
+   "provider": "gcp",
+   "arch": "x86_64",
+   "ram_gb": 2,
+   "price_hr": 0.0717,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 694.55,
+    "memory_bandwidth": 7464.370000000001,
+    "video_compression_h265": 15.065000000000001,
+    "apache_benchmark": 14369.61,
+    "onnx_inference": 2.081,
+    "llm_inference": 24.895000000000003
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 2.8675641302522017,
+    "memory_bandwidth": 2.864991686460701,
+    "video_compression_h265": 1.3220488992145147,
+    "apache_benchmark": 0.013860269462196028,
+    "onnx_inference": 0.9570719205510173,
+    "llm_inference": 0.8000267791390505
+   }
+  },
+  {
+   "name": "n2-standard-2",
+   "provider": "gcp",
+   "arch": "x86_64",
+   "ram_gb": 8,
+   "price_hr": 0.0971,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 694.6949999999999,
+    "memory_bandwidth": 7459.24,
+    "video_compression_h265": 15.075,
+    "apache_benchmark": 14613.4,
+    "onnx_inference": 2.0825,
+    "llm_inference": 24.928
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 3.8825991582237136,
+    "memory_bandwidth": 3.882594350928811,
+    "video_compression_h265": 1.7892021374608442,
+    "apache_benchmark": 0.018457184653962955,
+    "onnx_inference": 1.2951847405628918,
+    "llm_inference": 1.0820050634716876
+   }
+  },
+  {
+   "name": "n2d-highcpu-2",
+   "provider": "gcp",
+   "arch": "x86_64",
+   "ram_gb": 2,
+   "price_hr": 0.0624,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 1578.4650000000001,
+    "memory_bandwidth": 8607.845,
+    "video_compression_h265": 21.49,
+    "apache_benchmark": 10808.955,
+    "onnx_inference": 3.555,
+    "llm_inference": 40.260000000000005
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.098113251376073,
+    "memory_bandwidth": 2.1621584669953204,
+    "video_compression_h265": 0.8065767023421746,
+    "apache_benchmark": 0.016036086127968276,
+    "onnx_inference": 0.4875761837787154,
+    "llm_inference": 0.43053485676436487
+   }
+  },
+  {
+   "name": "n2d-standard-2",
+   "provider": "gcp",
+   "arch": "x86_64",
+   "ram_gb": 8,
+   "price_hr": 0.0845,
+   "runs": 60,
+   "median": {
+    "cpu_hpc": 1579.19,
+    "memory_bandwidth": 8603.855,
+    "video_compression_h265": 21.655,
+    "apache_benchmark": 10900.925,
+    "onnx_inference": 3.5685000000000002,
+    "llm_inference": 40.6415
+   },
+   "usd_per_unit": {
+    "cpu_hpc": 1.486345672289099,
+    "memory_bandwidth": 2.929280735463606,
+    "video_compression_h265": 1.0839169809384541,
+    "apache_benchmark": 0.02153232154355912,
+    "onnx_inference": 0.6577615867233354,
+    "llm_inference": 0.5775432063831853
+   }
+  }
+ ],
+ "units": {
+  "cpu_hpc": "100M events",
+  "memory_bandwidth": "PiB",
+  "video_compression_h265": "1M frames",
+  "apache_benchmark": "10M requests",
+  "onnx_inference": "100k inferences",
+  "llm_inference": "1M tokens"
+ },
+ "pairs": [
+  {
+   "source": "c7g.large",
+   "target": "Standard_D2ps_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1356767273458048,
+    "memory_bandwidth": 0.9372246970939995,
+    "video_compression_h265": 0.8259187620889747,
+    "apache_benchmark": 0.7987965963824504,
+    "onnx_inference": 0.750967076420528,
+    "llm_inference": 0.6805123950672836
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9351859908227649,
+    "memory_bandwidth": 1.1332063365491112,
+    "video_compression_h265": 1.2859242509892597,
+    "apache_benchmark": 1.3295862430149124,
+    "onnx_inference": 1.4142683465959327,
+    "llm_inference": 1.560690111180462
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "Standard_D2as_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6968303008486835,
+    "memory_bandwidth": 1.4279216013871856,
+    "video_compression_h265": 4.2988394584139265,
+    "apache_benchmark": 0.3803591167954408,
+    "onnx_inference": 0.6204762314106422,
+    "llm_inference": 1.1825020740469931
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.7022894887134201,
+    "memory_bandwidth": 0.8307227059240211,
+    "video_compression_h265": 0.27593654241495674,
+    "apache_benchmark": 3.118649834255643,
+    "onnx_inference": 1.9117684715414527,
+    "llm_inference": 1.003133036792106
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5270891901620736,
+    "memory_bandwidth": 1.413544694963964,
+    "video_compression_h265": 4.112185686653772,
+    "apache_benchmark": 0.7452283226101044,
+    "onnx_inference": 0.4710736697326572,
+    "llm_inference": 0.9463841275644362
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.5121705315704284,
+    "memory_bandwidth": 0.9367499561577284,
+    "video_compression_h265": 0.32200343854413344,
+    "apache_benchmark": 1.7768218019368782,
+    "onnx_inference": 2.810893531336522,
+    "llm_inference": 1.3991548383659118
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.4568447878733003,
+    "memory_bandwidth": 1.6217955865002356,
+    "video_compression_h265": 4.30174081237911,
+    "apache_benchmark": 0.9097282796686852,
+    "onnx_inference": 0.553941373678329,
+    "llm_inference": 0.8581914310221186
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.898441584938722,
+    "memory_bandwidth": 0.816464135219356,
+    "video_compression_h265": 0.3078144381046887,
+    "apache_benchmark": 1.45553124007173,
+    "onnx_inference": 2.3903936300006423,
+    "llm_inference": 1.5429400517987173
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "t2a-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1168855547139143,
+    "memory_bandwidth": 0.6062879308537281,
+    "video_compression_h265": 0.8046421663442941,
+    "apache_benchmark": 0.6865826807371119,
+    "onnx_inference": 0.7175277228573885,
+    "llm_inference": 0.659757863801904
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9509201377300345,
+    "memory_bandwidth": 1.751756733837201,
+    "video_compression_h265": 1.3199270557029181,
+    "apache_benchmark": 1.5468915766663518,
+    "onnx_inference": 1.4801783006903166,
+    "llm_inference": 1.609785989358262
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7576625539122696,
+    "memory_bandwidth": 1.5575916622429606,
+    "video_compression_h265": 4.628626692456479,
+    "apache_benchmark": 0.401561580921167,
+    "onnx_inference": 0.6710220923235624,
+    "llm_inference": 1.2496590126130183
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.3653608104017152,
+    "memory_bandwidth": 0.6641553005818069,
+    "video_compression_h265": 0.22349669294061705,
+    "apache_benchmark": 2.576149730877206,
+    "onnx_inference": 1.5416523098942458,
+    "llm_inference": 0.8278120256641864
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.30676716303865337,
+    "memory_bandwidth": 1.2421384223427394,
+    "video_compression_h265": 2.913926499032882,
+    "apache_benchmark": 0.4545498687479311,
+    "onnx_inference": 0.3577752944210436,
+    "llm_inference": 0.7001138968179199
+   },
+   "cost_ratio": {
+    "cpu_hpc": 3.2238310888469095,
+    "memory_bandwidth": 0.7961797972372012,
+    "video_compression_h265": 0.33939274637490413,
+    "apache_benchmark": 2.1757030091450904,
+    "onnx_inference": 2.7642085204394444,
+    "llm_inference": 1.4125780415676874
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "n2-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.306831206287722,
+    "memory_bandwidth": 1.2412847441211856,
+    "video_compression_h265": 2.9158607350096712,
+    "apache_benchmark": 0.46226160988092335,
+    "onnx_inference": 0.3580331814665177,
+    "llm_inference": 0.7010419449639328
+   },
+   "cost_ratio": {
+    "cpu_hpc": 4.364974348703265,
+    "memory_bandwidth": 1.0789710831222707,
+    "video_compression_h265": 0.4593190369989136,
+    "apache_benchmark": 2.8972995295295823,
+    "onnx_inference": 3.7407436353851886,
+    "llm_inference": 1.9104567914213628
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6971726009730157,
+    "memory_bandwidth": 1.4324229651090228,
+    "video_compression_h265": 4.156673114119922,
+    "apache_benchmark": 0.34191666138136617,
+    "onnx_inference": 0.6111922977735752,
+    "llm_inference": 1.1322187381357485
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.2345431446548298,
+    "memory_bandwidth": 0.6008627871355764,
+    "video_compression_h265": 0.2070621459861042,
+    "apache_benchmark": 2.5172498225011037,
+    "onnx_inference": 1.4082141713953151,
+    "llm_inference": 0.7601796597975229
+   }
+  },
+  {
+   "source": "c7g.large",
+   "target": "n2d-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6974928172183588,
+    "memory_bandwidth": 1.4317589931589256,
+    "video_compression_h265": 4.188588007736945,
+    "apache_benchmark": 0.34482592276206797,
+    "onnx_inference": 0.613513281182842,
+    "llm_inference": 1.1429475371570794
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.6710096686406892,
+    "memory_bandwidth": 0.8140456927096373,
+    "video_compression_h265": 0.2782601772307105,
+    "apache_benchmark": 3.3800163051648657,
+    "onnx_inference": 1.8997424784875323,
+    "llm_inference": 1.019746929310833
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "Standard_D2ps_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1356867594933915,
+    "memory_bandwidth": 0.9393192670312499,
+    "video_compression_h265": 0.8243243243243243,
+    "apache_benchmark": 0.7987465686577637,
+    "onnx_inference": 0.7483296213808465,
+    "llm_inference": 0.677805632974328
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.830887076117121,
+    "memory_bandwidth": 1.0045864958809567,
+    "video_compression_h265": 1.1447283831565411,
+    "apache_benchmark": 1.1813852954211626,
+    "onnx_inference": 1.2609783496732025,
+    "llm_inference": 1.3921800071793327
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "Standard_D2as_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6968364563894748,
+    "memory_bandwidth": 1.4311128122764094,
+    "video_compression_h265": 4.290540540540541,
+    "apache_benchmark": 0.38033529533543053,
+    "onnx_inference": 0.6182970704128834,
+    "llm_inference": 1.1777986302712846
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.5124374721841396,
+    "memory_bandwidth": 0.7364350032972055,
+    "video_compression_h265": 0.24563841284545307,
+    "apache_benchmark": 2.7710327743786225,
+    "onnx_inference": 1.7045553328008953,
+    "llm_inference": 0.8948232249044975
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5270938462727605,
+    "memory_bandwidth": 1.4167037754194958,
+    "video_compression_h265": 4.104247104247105,
+    "apache_benchmark": 0.7451816498056371,
+    "onnx_inference": 0.4694192222031866,
+    "llm_inference": 0.9426198512625873
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.231994542441488,
+    "memory_bandwidth": 0.8304280744130387,
+    "video_compression_h265": 0.28664711416081007,
+    "apache_benchmark": 1.5787702079649284,
+    "onnx_inference": 2.5062258480034356,
+    "llm_inference": 1.2480859454206028
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.4568488234709539,
+    "memory_bandwidth": 1.6254200794210703,
+    "video_compression_h265": 4.293436293436294,
+    "apache_benchmark": 0.909671304418514,
+    "onnx_inference": 0.5519958882987837,
+    "llm_inference": 0.8547779442864945
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.5751857677928176,
+    "memory_bandwidth": 0.7237947919619157,
+    "video_compression_h265": 0.2740160812526449,
+    "apache_benchmark": 1.2932919643841303,
+    "onnx_inference": 2.1313031730383027,
+    "llm_inference": 1.3763464489216846
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "t2a-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1168954208672417,
+    "memory_bandwidth": 0.607642902054574,
+    "video_compression_h265": 0.8030888030888031,
+    "apache_benchmark": 0.6865396808426681,
+    "onnx_inference": 0.7150077094397806,
+    "llm_inference": 0.6571336535902857
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8448664336430787,
+    "memory_bandwidth": 1.552930920100902,
+    "video_compression_h265": 1.1749976432880844,
+    "apache_benchmark": 1.3744689160897021,
+    "onnx_inference": 1.3197444426434768,
+    "llm_inference": 1.4359749281212912
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7576692468226539,
+    "memory_bandwidth": 1.5610726681109897,
+    "video_compression_h265": 4.61969111969112,
+    "apache_benchmark": 0.40153643157488034,
+    "onnx_inference": 0.6686654103135172,
+    "llm_inference": 1.2446884497416
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.213085592312498,
+    "memory_bandwidth": 0.5887731339060736,
+    "video_compression_h265": 0.1989565153265652,
+    "apache_benchmark": 2.2890018807357513,
+    "onnx_inference": 1.3745553947943514,
+    "llm_inference": 0.7384318921330347
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.3067698729061537,
+    "memory_bandwidth": 1.2449144330533084,
+    "video_compression_h265": 2.9083011583011587,
+    "apache_benchmark": 0.4545214008052871,
+    "onnx_inference": 0.35651875963679974,
+    "llm_inference": 0.6973291690592569
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.8642854080297435,
+    "memory_bandwidth": 0.7058127428350003,
+    "video_compression_h265": 0.30212705726166994,
+    "apache_benchmark": 1.933190536312398,
+    "onnx_inference": 2.464600941289539,
+    "llm_inference": 1.2600598247935446
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "n2-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.30683391672095667,
+    "memory_bandwidth": 1.2440588469768459,
+    "video_compression_h265": 2.9102316602316605,
+    "apache_benchmark": 0.46223265896068033,
+    "onnx_inference": 0.3567757409628234,
+    "llm_inference": 0.6982535258609822
+   },
+   "cost_ratio": {
+    "cpu_hpc": 3.8781598628626552,
+    "memory_bandwidth": 0.9565069878196073,
+    "video_compression_h265": 0.4088853120020811,
+    "apache_benchmark": 2.5743550511288724,
+    "onnx_inference": 3.335291175293647,
+    "llm_inference": 1.704181842726661
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6971787595375596,
+    "memory_bandwidth": 1.4356242359349487,
+    "video_compression_h265": 4.148648648648648,
+    "apache_benchmark": 0.3418952475287298,
+    "onnx_inference": 0.6090457426760323,
+    "llm_inference": 1.1277152981050684
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.0968576880629184,
+    "memory_bandwidth": 0.5326643722024705,
+    "video_compression_h265": 0.1843264993293734,
+    "apache_benchmark": 2.236667189381397,
+    "onnx_inference": 1.2555803756101598,
+    "llm_inference": 0.6781018964963034
+   }
+  },
+  {
+   "source": "m7g.large",
+   "target": "n2d-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6974989786115744,
+    "memory_bandwidth": 1.4349587800977004,
+    "video_compression_h265": 4.180501930501931,
+    "apache_benchmark": 0.3448043267056916,
+    "onnx_inference": 0.611358574610245,
+    "llm_inference": 1.1384014229492583
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.4846462108770329,
+    "memory_bandwidth": 0.7216508446436132,
+    "video_compression_h265": 0.2477069100556408,
+    "apache_benchmark": 3.003266303471188,
+    "onnx_inference": 1.6938328154576952,
+    "llm_inference": 0.9096432899771872
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4722852864803275,
+    "memory_bandwidth": 0.5911534622340388,
+    "video_compression_h265": 0.17670184150631077,
+    "apache_benchmark": 1.991061512860533,
+    "onnx_inference": 1.1003904773900997,
+    "llm_inference": 0.5391410906255222
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6836555095369199,
+    "memory_bandwidth": 1.7026643875324696,
+    "video_compression_h265": 5.696239151398264,
+    "apache_benchmark": 0.5055272984842848,
+    "onnx_inference": 0.9147079772079773,
+    "llm_inference": 1.8669249389702707
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9033671065100447,
+    "memory_bandwidth": 0.900660002959937,
+    "video_compression_h265": 0.9197186012828472,
+    "apache_benchmark": 0.9480741429629669,
+    "onnx_inference": 0.9091825166897594,
+    "llm_inference": 0.9368462095471509
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.2444365069688836,
+    "memory_bandwidth": 1.2481768956558776,
+    "video_compression_h265": 1.2223119168927412,
+    "apache_benchmark": 1.1857543156093224,
+    "onnx_inference": 1.2364767094609157,
+    "llm_inference": 1.1999653679330684
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6833156308064051,
+    "memory_bandwidth": 0.8915917848104853,
+    "video_compression_h265": 0.8797848127457067,
+    "apache_benchmark": 1.857538499991524,
+    "onnx_inference": 0.6902632573371962,
+    "llm_inference": 0.749779981061661
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.8364894701784582,
+    "memory_bandwidth": 1.4074848850823056,
+    "video_compression_h265": 1.4263737479940235,
+    "apache_benchmark": 0.6755725174956211,
+    "onnx_inference": 1.8180048661800492,
+    "llm_inference": 1.6736936067663726
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5922511602073915,
+    "memory_bandwidth": 1.022945809012693,
+    "video_compression_h265": 0.9203393337471549,
+    "apache_benchmark": 2.2675672042321904,
+    "onnx_inference": 0.8116891296133014,
+    "llm_inference": 0.6799086503648415
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.118867880891746,
+    "memory_bandwidth": 1.2267531180322206,
+    "video_compression_h265": 1.3635209479475245,
+    "apache_benchmark": 0.5534133490915564,
+    "onnx_inference": 1.5460376577695014,
+    "llm_inference": 1.8456920059936415
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "t2a-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4479245099358415,
+    "memory_bandwidth": 0.38241545548916106,
+    "video_compression_h265": 0.17214980343471964,
+    "apache_benchmark": 1.7113597594221148,
+    "onnx_inference": 1.051391862955032,
+    "llm_inference": 0.5226981562969978
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6951577522208104,
+    "memory_bandwidth": 2.6320482952890147,
+    "video_compression_h265": 5.846860859728507,
+    "apache_benchmark": 0.5881498277441684,
+    "onnx_inference": 0.9573366345859461,
+    "llm_inference": 1.9256542912703587
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "c2d-highcpu-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9822297167691124,
+    "memory_bandwidth": 0.9824492533506592,
+    "video_compression_h265": 0.9902751913925099,
+    "apache_benchmark": 1.0009229038236447,
+    "onnx_inference": 0.9832472603602469,
+    "llm_inference": 0.9900518019272545
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9981291953654062,
+    "memory_bandwidth": 0.9979061549684135,
+    "video_compression_h265": 0.9900199110149701,
+    "apache_benchmark": 0.9794881834730029,
+    "onnx_inference": 0.9970962507472886,
+    "llm_inference": 0.9902432932845475
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.39769132328058837,
+    "memory_bandwidth": 0.7834774640687798,
+    "video_compression_h265": 0.6234223049865508,
+    "apache_benchmark": 1.1330002574353684,
+    "onnx_inference": 0.5242473863206953,
+    "llm_inference": 0.554670528602462
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.356739629693933,
+    "memory_bandwidth": 1.196275508798176,
+    "video_compression_h265": 1.5034029011538235,
+    "apache_benchmark": 0.8272327352178468,
+    "onnx_inference": 1.7878103475893006,
+    "llm_inference": 1.6897506783392204
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "n2-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.39777434860903943,
+    "memory_bandwidth": 0.7829390074554724,
+    "video_compression_h265": 0.6238361266294227,
+    "apache_benchmark": 1.1522223610805034,
+    "onnx_inference": 0.5246252676659529,
+    "llm_inference": 0.5554057817634935
+   },
+   "cost_ratio": {
+    "cpu_hpc": 3.1909575119414564,
+    "memory_bandwidth": 1.6211748727104023,
+    "video_compression_h265": 2.0346385718466493,
+    "apache_benchmark": 1.1015938317334497,
+    "onnx_inference": 2.419405095371482,
+    "llm_inference": 2.2853219887655536
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9038108625759039,
+    "memory_bandwidth": 0.9034992332503781,
+    "video_compression_h265": 0.8893027105317608,
+    "apache_benchmark": 0.852253387364536,
+    "onnx_inference": 0.8955787882604862,
+    "llm_inference": 0.8970088564585307
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.902496648673882,
+    "memory_bandwidth": 0.9028079321941832,
+    "video_compression_h265": 0.9172200476281718,
+    "apache_benchmark": 0.9570936139452488,
+    "onnx_inference": 0.9107923112986405,
+    "llm_inference": 0.909340268645958
+   }
+  },
+  {
+   "source": "c6a.large",
+   "target": "n2d-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9042259892181591,
+    "memory_bandwidth": 0.9030804336622502,
+    "video_compression_h265": 0.8961307676391476,
+    "apache_benchmark": 0.8595049435081148,
+    "onnx_inference": 0.8989797203678046,
+    "llm_inference": 0.9055088286080321
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.2215698028694861,
+    "memory_bandwidth": 1.2231193614939964,
+    "video_compression_h265": 1.2326048867942467,
+    "apache_benchmark": 1.285129505934324,
+    "onnx_inference": 1.2286986439991907,
+    "llm_inference": 1.2198391981408618
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.1703693699777165,
+    "memory_bandwidth": 0.6954025720506952,
+    "video_compression_h265": 0.20401337792642138,
+    "apache_benchmark": 1.1070223088083373,
+    "onnx_inference": 1.609729132117192,
+    "llm_inference": 0.7352780309936191
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.4173862594413951,
+    "memory_bandwidth": 1.3026732850150247,
+    "video_compression_h265": 4.440308582449373,
+    "apache_benchmark": 0.8183054178161238,
+    "onnx_inference": 0.5627545248868777,
+    "llm_inference": 1.2320269540992688
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3316986292119657,
+    "memory_bandwidth": 1.0594901706818818,
+    "video_compression_h265": 1.0618729096989967,
+    "apache_benchmark": 0.527125465428986,
+    "onnx_inference": 1.3300165837479272,
+    "llm_inference": 1.2776663628076574
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7597550103968085,
+    "memory_bandwidth": 0.9549543109316314,
+    "video_compression_h265": 0.952811486799444,
+    "apache_benchmark": 1.9194001660666447,
+    "onnx_inference": 0.7607158574152851,
+    "llm_inference": 0.7918849046467898
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0073097440745493,
+    "memory_bandwidth": 1.0488227845835,
+    "video_compression_h265": 1.0157668418537984,
+    "apache_benchmark": 1.0327840429232547,
+    "onnx_inference": 1.009765984890363,
+    "llm_inference": 1.0225463384989366
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.1212159629643137,
+    "memory_bandwidth": 1.0768375566463166,
+    "video_compression_h265": 1.1118809141718775,
+    "apache_benchmark": 1.0935604325461177,
+    "onnx_inference": 1.1184886217260626,
+    "llm_inference": 1.1045091280301493
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.8730670538186237,
+    "memory_bandwidth": 1.2033409124723653,
+    "video_compression_h265": 1.0625895843287148,
+    "apache_benchmark": 1.2607583771737647,
+    "onnx_inference": 1.1873963515754562,
+    "llm_inference": 0.9272561531449408
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.2936140010850907,
+    "memory_bandwidth": 0.9385634220525344,
+    "video_compression_h265": 1.0628861616589083,
+    "apache_benchmark": 0.8958193617064666,
+    "onnx_inference": 0.9511666118961549,
+    "llm_inference": 1.2180148504545347
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "t2a-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.134457930987913,
+    "memory_bandwidth": 0.4498539014456749,
+    "video_compression_h265": 0.1987577639751553,
+    "apache_benchmark": 0.9515092426026189,
+    "onnx_inference": 1.5380504882992445,
+    "llm_inference": 0.7128532360984504
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.4244086237492146,
+    "memory_bandwidth": 2.0137256785591586,
+    "video_compression_h265": 4.557720588235294,
+    "apache_benchmark": 0.9520478755028787,
+    "onnx_inference": 0.5889808948618384,
+    "llm_inference": 1.2707838122461257
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "c2d-highcpu-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4479539469241678,
+    "memory_bandwidth": 1.1557028442452975,
+    "video_compression_h265": 1.1433349259436216,
+    "apache_benchmark": 0.556509166981026,
+    "onnx_inference": 1.4383637368711997,
+    "llm_inference": 1.350227894257065
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6093791470721969,
+    "memory_bandwidth": 0.7634773467678614,
+    "video_compression_h265": 0.7717361913423957,
+    "apache_benchmark": 1.5855137588534174,
+    "onnx_inference": 0.6134421485734954,
+    "llm_inference": 0.653484456164318
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5862566682422851,
+    "memory_bandwidth": 0.9216426502827206,
+    "video_compression_h265": 0.7197802197802199,
+    "apache_benchmark": 0.6299436520494877,
+    "onnx_inference": 0.7669062096922794,
+    "llm_inference": 0.7564570039501674
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.4388397735308935,
+    "memory_bandwidth": 0.9152456339840034,
+    "video_compression_h265": 1.1719263583295911,
+    "apache_benchmark": 1.3390553409345876,
+    "onnx_inference": 1.099912089775843,
+    "llm_inference": 1.115105561003272
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "n2-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5863790600310621,
+    "memory_bandwidth": 0.9210092375773012,
+    "video_compression_h265": 0.7202580028666985,
+    "apache_benchmark": 0.6406310654819429,
+    "onnx_inference": 0.7674590012898471,
+    "llm_inference": 0.757459738681252
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.94814757047422,
+    "memory_bandwidth": 1.2403273437098308,
+    "video_compression_h265": 1.5860329723929374,
+    "apache_benchmark": 1.7831681957494292,
+    "onnx_inference": 1.488487253725019,
+    "llm_inference": 1.5081368458808426
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3323527922209468,
+    "memory_bandwidth": 1.062830095376149,
+    "video_compression_h265": 1.0267558528428093,
+    "apache_benchmark": 0.47384950513887086,
+    "onnx_inference": 1.3101160862354895,
+    "llm_inference": 1.2233363719234278
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5509934390838752,
+    "memory_bandwidth": 0.6907196646506422,
+    "video_compression_h265": 0.714987545506802,
+    "apache_benchmark": 1.5492632979402945,
+    "onnx_inference": 0.5603454951600892,
+    "llm_inference": 0.6000946787060574
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "n2d-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3329647511648322,
+    "memory_bandwidth": 1.0623374410497117,
+    "video_compression_h265": 1.0346392737697085,
+    "apache_benchmark": 0.4778813416103541,
+    "onnx_inference": 1.3150912106135988,
+    "llm_inference": 1.2349285931327865
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7457944001820739,
+    "memory_bandwidth": 0.9357833101283909,
+    "video_compression_h265": 0.9608350197617722,
+    "apache_benchmark": 2.080260433916226,
+    "onnx_inference": 0.7559305689488909,
+    "llm_inference": 0.8050001049347558
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4724286127407613,
+    "memory_bandwidth": 0.5895121865695739,
+    "video_compression_h265": 0.1771049357113231,
+    "apache_benchmark": 1.992660160250998,
+    "onnx_inference": 1.1008064516129032,
+    "llm_inference": 0.5401399569191621
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6052610605310281,
+    "memory_bandwidth": 1.5117646827450686,
+    "video_compression_h265": 5.032065877352763,
+    "apache_benchmark": 0.44724319855496414,
+    "onnx_inference": 0.8095916429249762,
+    "llm_inference": 1.6499495960027304
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9034550488608676,
+    "memory_bandwidth": 0.8981594148060107,
+    "video_compression_h265": 0.9218166735794278,
+    "apache_benchmark": 0.9488353631687844,
+    "onnx_inference": 0.9095262096774194,
+    "llm_inference": 0.9385819038158908
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.10173757025919,
+    "memory_bandwidth": 1.1082335206443896,
+    "video_compression_h265": 1.0797921093196683,
+    "apache_benchmark": 1.049044343210581,
+    "onnx_inference": 1.0943833831060208,
+    "llm_inference": 1.0605045402256326
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6833821512525162,
+    "memory_bandwidth": 0.8891163736143536,
+    "video_compression_h265": 0.8817917876399834,
+    "apache_benchmark": 1.8590299401386612,
+    "onnx_inference": 0.6905241935483871,
+    "llm_inference": 0.7511690978693959
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.6259001044651882,
+    "memory_bandwidth": 1.2496801814528786,
+    "video_compression_h265": 1.2600606250653288,
+    "apache_benchmark": 0.5976832793926038,
+    "onnx_inference": 1.6090835360908355,
+    "llm_inference": 1.4791757465298416
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5923088155713414,
+    "memory_bandwidth": 1.0201057071277209,
+    "video_compression_h265": 0.922438822065533,
+    "apache_benchmark": 2.2693878613893577,
+    "onnx_inference": 0.8119959677419355,
+    "llm_inference": 0.6811683166106763
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.8758983184123852,
+    "memory_bandwidth": 1.0892117388889344,
+    "video_compression_h265": 1.2045363709032775,
+    "apache_benchmark": 0.4896082904183995,
+    "onnx_inference": 1.3683702324298226,
+    "llm_inference": 1.631184369583898
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "t2a-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4480654646864632,
+    "memory_bandwidth": 0.3813537190350809,
+    "video_compression_h265": 0.17254251347988386,
+    "apache_benchmark": 1.7127338308889557,
+    "onnx_inference": 1.051789314516129,
+    "llm_inference": 0.5236665587785578
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6154443465694198,
+    "memory_bandwidth": 2.336947718665676,
+    "video_compression_h265": 5.165125311609688,
+    "apache_benchmark": 0.5203398727992339,
+    "onnx_inference": 0.8473215038448058,
+    "llm_inference": 1.7018533812478294
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9823253363568949,
+    "memory_bandwidth": 0.9797215859104613,
+    "video_compression_h265": 0.9925342181667358,
+    "apache_benchmark": 1.0017265569392912,
+    "onnx_inference": 0.9836189516129032,
+    "llm_inference": 0.991886070157033
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8836741998072385,
+    "memory_bandwidth": 0.8860226905676126,
+    "video_compression_h265": 0.8745850164832615,
+    "apache_benchmark": 0.8665593914249827,
+    "onnx_inference": 0.8825120277848948,
+    "llm_inference": 0.8751565141126814
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.3977300383385301,
+    "memory_bandwidth": 0.7813022209591935,
+    "video_compression_h265": 0.6248444628784737,
+    "apache_benchmark": 1.1339099570570255,
+    "onnx_inference": 0.524445564516129,
+    "llm_inference": 0.5556981662741772
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.0864934279989438,
+    "memory_bandwidth": 1.0621512250308238,
+    "video_compression_h265": 1.3281082900025813,
+    "apache_benchmark": 0.7318580333000608,
+    "onnx_inference": 1.5823589086443486,
+    "llm_inference": 1.4933666538349957
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "n2-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.3978130717494567,
+    "memory_bandwidth": 0.7807652593142695,
+    "video_compression_h265": 0.6252592285358772,
+    "apache_benchmark": 1.1531474943618605,
+    "onnx_inference": 0.5248235887096774,
+    "llm_inference": 0.5564347816381879
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.82505194625779,
+    "memory_bandwidth": 1.4394116274840927,
+    "video_compression_h265": 1.79740264725754,
+    "apache_benchmark": 0.9745870307896,
+    "onnx_inference": 2.1413721043973144,
+    "llm_inference": 2.0197202433749943
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9038988481261652,
+    "memory_bandwidth": 0.9009907622709603,
+    "video_compression_h265": 0.8913313977602654,
+    "apache_benchmark": 0.8529376719257739,
+    "onnx_inference": 0.8959173387096775,
+    "llm_inference": 0.8986707440931261
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7990077913246939,
+    "memory_bandwidth": 0.8015867115017367,
+    "video_compression_h265": 0.8102735122279097,
+    "apache_benchmark": 0.8467467741125555,
+    "onnx_inference": 0.8061259571808095,
+    "llm_inference": 0.8036560964839652
+   }
+  },
+  {
+   "source": "m6a.large",
+   "target": "n2d-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9043140151807982,
+    "memory_bandwidth": 0.9005731254360195,
+    "video_compression_h265": 0.8981750311074244,
+    "apache_benchmark": 0.8601950504315603,
+    "onnx_inference": 0.899319556451613,
+    "llm_inference": 0.9071864641346443
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.0814929801389037,
+    "memory_bandwidth": 1.0859853926750793,
+    "video_compression_h265": 1.0888849337677555,
+    "apache_benchmark": 1.136962202663909,
+    "onnx_inference": 1.0874991567159145,
+    "llm_inference": 1.0780686197651463
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.1702777754332065,
+    "memory_bandwidth": 0.7017153358563442,
+    "video_compression_h265": 0.20430622009569377,
+    "apache_benchmark": 1.105134791588849,
+    "onnx_inference": 1.6147874306839187,
+    "llm_inference": 0.7386785109208298
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.3695763475130415,
+    "memory_bandwidth": 1.1430323556410582,
+    "video_compression_h265": 3.925887978142077,
+    "apache_benchmark": 0.7257787370716837,
+    "onnx_inference": 0.49671140491452986,
+    "llm_inference": 1.0858354771055456
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3316424284882298,
+    "memory_bandwidth": 1.069108068962295,
+    "video_compression_h265": 1.0633971291866031,
+    "apache_benchmark": 0.526226695472038,
+    "onnx_inference": 1.3341959334565618,
+    "llm_inference": 1.2835752552772564
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6727281394528287,
+    "memory_bandwidth": 0.8379258929388242,
+    "video_compression_h265": 0.8424259467566554,
+    "apache_benchmark": 1.7023715084042803,
+    "onnx_inference": 0.6714406114343769,
+    "llm_inference": 0.6979203826579146
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0072672333026664,
+    "memory_bandwidth": 1.0583438458783037,
+    "video_compression_h265": 1.0172248803827753,
+    "apache_benchmark": 1.0310231049100642,
+    "onnx_inference": 1.0129390018484288,
+    "llm_inference": 1.0272753636460767
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9927851983441989,
+    "memory_bandwidth": 0.9448725042380863,
+    "video_compression_h265": 0.9830667920978364,
+    "apache_benchmark": 0.969910368873091,
+    "onnx_inference": 0.9872262773722629,
+    "llm_inference": 0.9734488291929159
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.8730302083948783,
+    "memory_bandwidth": 1.2142646669470012,
+    "video_compression_h265": 1.0641148325358851,
+    "apache_benchmark": 1.2586087338218694,
+    "onnx_inference": 1.1911275415896487,
+    "llm_inference": 0.931544484637575
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.145435736798345,
+    "memory_bandwidth": 0.8235436863318093,
+    "video_compression_h265": 0.9397482014388491,
+    "apache_benchmark": 0.794528095290915,
+    "onnx_inference": 0.8395406579764121,
+    "llm_inference": 1.0734860401101063
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "t2a-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.13436785198815,
+    "memory_bandwidth": 0.45393760999236865,
+    "video_compression_h265": 0.19904306220095697,
+    "apache_benchmark": 0.949886881367778,
+    "onnx_inference": 1.542883548983364,
+    "llm_inference": 0.7161500068684464
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.37579432832358206,
+    "memory_bandwidth": 1.7669461962995698,
+    "video_compression_h265": 4.029697516025642,
+    "apache_benchmark": 0.8443987900731751,
+    "onnx_inference": 0.5198599297152671,
+    "llm_inference": 1.1199934729326513
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4478928399604987,
+    "memory_bandwidth": 1.1661941472379262,
+    "video_compression_h265": 1.144976076555024,
+    "apache_benchmark": 0.555560296640183,
+    "onnx_inference": 1.442883548983364,
+    "llm_inference": 1.356472365950822
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5395772245281039,
+    "memory_bandwidth": 0.6699141835434111,
+    "video_compression_h265": 0.6823286669452571,
+    "apache_benchmark": 1.4062379992319507,
+    "onnx_inference": 0.5414504868050217,
+    "llm_inference": 0.5759424368755063
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5862319268718823,
+    "memory_bandwidth": 0.9300091887430112,
+    "video_compression_h265": 0.7208133971291867,
+    "apache_benchmark": 0.6288695729807192,
+    "onnx_inference": 0.7693160813308687,
+    "llm_inference": 0.7599554314147474
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.274026482974588,
+    "memory_bandwidth": 0.8030834630886463,
+    "video_compression_h265": 1.036155824759376,
+    "apache_benchmark": 1.1876469018209261,
+    "onnx_inference": 0.9708298294089381,
+    "llm_inference": 0.982787896665997
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "n2-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5863543134954463,
+    "memory_bandwidth": 0.9293700260088149,
+    "video_compression_h265": 0.7212918660287081,
+    "apache_benchmark": 0.639538763946721,
+    "onnx_inference": 0.7698706099815157,
+    "llm_inference": 0.760962803547171
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.724995126758266,
+    "memory_bandwidth": 1.0883268289564352,
+    "video_compression_h265": 1.4022871752349368,
+    "apache_benchmark": 1.5815434346644177,
+    "onnx_inference": 1.3138030212084832,
+    "llm_inference": 1.3291823576901478
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.332296563890038,
+    "memory_bandwidth": 1.0724783130090796,
+    "video_compression_h265": 1.0282296650717704,
+    "apache_benchmark": 0.4730415728205435,
+    "onnx_inference": 1.3142329020332717,
+    "llm_inference": 1.2289940015568481
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.4878793638123113,
+    "memory_bandwidth": 0.6060728614420915,
+    "video_compression_h265": 0.6321544904606794,
+    "apache_benchmark": 1.3740864172345986,
+    "onnx_inference": 0.4945850914205344,
+    "llm_inference": 0.5288878539493292
+   }
+  },
+  {
+   "source": "m6i.large",
+   "target": "n2d-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3329084970078582,
+    "memory_bandwidth": 1.0719811864380382,
+    "video_compression_h265": 1.0361244019138758,
+    "apache_benchmark": 0.47706653484992606,
+    "onnx_inference": 1.3192236598890943,
+    "llm_inference": 1.2406398339362303
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6603666608092336,
+    "memory_bandwidth": 0.8211042735349445,
+    "video_compression_h265": 0.8495199338105135,
+    "apache_benchmark": 1.8450431313741722,
+    "onnx_inference": 0.6672169095324832,
+    "llm_inference": 0.7094793422363841
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.8805322640863694,
+    "memory_bandwidth": 1.0669799922053318,
+    "video_compression_h265": 1.2107728337236534,
+    "apache_benchmark": 1.251883150890664,
+    "onnx_inference": 1.3316163003663002,
+    "llm_inference": 1.4694809488387468
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.069306009513907,
+    "memory_bandwidth": 0.8824518251859085,
+    "video_compression_h265": 0.7776507824863723,
+    "apache_benchmark": 0.7521136784120473,
+    "onnx_inference": 0.7070793901362112,
+    "llm_inference": 0.6407421901607541
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "m7g.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.8805244858591829,
+    "memory_bandwidth": 1.0646007540764426,
+    "video_compression_h265": 1.2131147540983607,
+    "apache_benchmark": 1.2519615598229463,
+    "onnx_inference": 1.3363095238095237,
+    "llm_inference": 1.4753492024134227
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.2035329814891007,
+    "memory_bandwidth": 0.9954344440227272,
+    "video_compression_h265": 0.8735696735696737,
+    "apache_benchmark": 0.8464638961360198,
+    "onnx_inference": 0.7930350273334683,
+    "llm_inference": 0.7182979175416256
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "c6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6792161880464204,
+    "memory_bandwidth": 1.691608125275765,
+    "video_compression_h265": 5.659250585480094,
+    "apache_benchmark": 0.5022446536889323,
+    "onnx_inference": 0.908768315018315,
+    "llm_inference": 1.8548020497561781
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.4627249924122734,
+    "memory_bandwidth": 0.5873148033883631,
+    "video_compression_h265": 0.17555442695107498,
+    "apache_benchmark": 1.9781325419978024,
+    "onnx_inference": 1.093245084679774,
+    "llm_inference": 0.5356401744526292
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "c6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.46075106561712453,
+    "memory_bandwidth": 1.4380159639776244,
+    "video_compression_h265": 4.901639344262295,
+    "apache_benchmark": 0.9033241625242925,
+    "onnx_inference": 0.6212225274725274,
+    "llm_inference": 1.3600297545251672
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.395862291533843,
+    "memory_bandwidth": 0.7676521899260921,
+    "video_compression_h265": 0.22520957303566,
+    "apache_benchmark": 1.2220376136195932,
+    "onnx_inference": 1.7769737172722253,
+    "llm_inference": 0.811670553694255
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "m6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6791500731153355,
+    "memory_bandwidth": 1.6963177738853759,
+    "video_compression_h265": 5.6463700234192045,
+    "apache_benchmark": 0.5018417188980376,
+    "onnx_inference": 0.9084249084249083,
+    "llm_inference": 1.851372014216051
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.652179638192231,
+    "memory_bandwidth": 0.6614786093455999,
+    "video_compression_h265": 0.1987255382527054,
+    "apache_benchmark": 2.235919972021899,
+    "onnx_inference": 1.2351906158357773,
+    "llm_inference": 0.6060791204911118
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "m6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.46077051118509066,
+    "memory_bandwidth": 1.425079300539501,
+    "video_compression_h265": 4.894613583138174,
+    "apache_benchmark": 0.9048669968685927,
+    "onnx_inference": 0.6192765567765568,
+    "llm_inference": 1.3537689065212
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.705800862877764,
+    "memory_bandwidth": 0.874865873275442,
+    "video_compression_h265": 0.2547194432361896,
+    "apache_benchmark": 1.3778303895133703,
+    "onnx_inference": 2.0132414720215093,
+    "llm_inference": 0.9209498317973982
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "t2a-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9834537662176036,
+    "memory_bandwidth": 0.6468970917364976,
+    "video_compression_h265": 0.9742388758782202,
+    "apache_benchmark": 0.8595212897081346,
+    "onnx_inference": 0.9554716117216115,
+    "llm_inference": 0.9695016117034466
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.016824617842518,
+    "memory_bandwidth": 1.5458409270563436,
+    "video_compression_h265": 1.0264423076923077,
+    "apache_benchmark": 1.1634383138311415,
+    "onnx_inference": 1.0466035701449625,
+    "llm_inference": 1.0314578005115091
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6671463240098316,
+    "memory_bandwidth": 1.6619191396390838,
+    "video_compression_h265": 5.604215456674473,
+    "apache_benchmark": 0.502708177200227,
+    "onnx_inference": 0.893543956043956,
+    "llm_inference": 1.8363501115794694
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.4599885197173323,
+    "memory_bandwidth": 0.5860850572053111,
+    "video_compression_h265": 0.17380237814838734,
+    "apache_benchmark": 1.9375574502302613,
+    "onnx_inference": 1.090070575082105,
+    "llm_inference": 0.5304140903654812
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.2701183846177779,
+    "memory_bandwidth": 1.3253368441891993,
+    "video_compression_h265": 3.5281030444964876,
+    "apache_benchmark": 0.5690433219250978,
+    "onnx_inference": 0.4764194139194139,
+    "llm_inference": 1.0288040333911894
+   },
+   "cost_ratio": {
+    "cpu_hpc": 3.4472619569617624,
+    "memory_bandwidth": 0.7025903152481147,
+    "video_compression_h265": 0.2639290347886431,
+    "apache_benchmark": 1.6363759933402742,
+    "onnx_inference": 1.9545148748416412,
+    "llm_inference": 0.9050983481270687
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "n2-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.2701747767648797,
+    "memory_bandwidth": 1.3244259866070198,
+    "video_compression_h265": 3.5304449648711946,
+    "apache_benchmark": 0.5786975207135213,
+    "onnx_inference": 0.4767628205128205,
+    "llm_inference": 1.0301677824613604
+   },
+   "cost_ratio": {
+    "cpu_hpc": 4.667493302442454,
+    "memory_bandwidth": 0.9521400016240643,
+    "video_compression_h265": 0.3571898085330922,
+    "apache_benchmark": 2.179098606615988,
+    "onnx_inference": 2.645002728364073,
+    "llm_inference": 1.224110268742811
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6138829687937525,
+    "memory_bandwidth": 1.5283666441467634,
+    "video_compression_h265": 5.032786885245902,
+    "apache_benchmark": 0.42803970739212094,
+    "onnx_inference": 0.8138736263736264,
+    "llm_inference": 1.6637738656087282
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.3201044035836063,
+    "memory_bandwidth": 0.5302324631940813,
+    "video_compression_h265": 0.1610220398494014,
+    "apache_benchmark": 1.8932580234833785,
+    "onnx_inference": 0.9957192174913695,
+    "llm_inference": 0.48707918013432167
+   }
+  },
+  {
+   "source": "Standard_D2ps_v5",
+   "target": "n2d-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6141649295292617,
+    "memory_bandwidth": 1.527658199360624,
+    "video_compression_h265": 5.071428571428572,
+    "apache_benchmark": 0.43168176269615843,
+    "onnx_inference": 0.8169642857142857,
+    "llm_inference": 1.6795396313744937
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.7868206806333315,
+    "memory_bandwidth": 0.7183561073163466,
+    "video_compression_h265": 0.21638924455825864,
+    "apache_benchmark": 2.5421564963702443,
+    "onnx_inference": 1.3432687531048189,
+    "llm_inference": 0.6533948808963267
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4350696271130579,
+    "memory_bandwidth": 0.7003185602266456,
+    "video_compression_h265": 0.2326209223847019,
+    "apache_benchmark": 2.6290943370178383,
+    "onnx_inference": 1.611665281241341,
+    "llm_inference": 0.8456644786910197
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5874441489712738,
+    "memory_bandwidth": 1.2037711174484995,
+    "video_compression_h265": 3.624021636453601,
+    "apache_benchmark": 0.32065158101941227,
+    "onnx_inference": 0.5230758927589716,
+    "llm_inference": 0.996876748469849
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.435056950351463,
+    "memory_bandwidth": 0.6987569333610696,
+    "video_compression_h265": 0.23307086614173225,
+    "apache_benchmark": 2.629259004526693,
+    "onnx_inference": 1.6173455250761983,
+    "llm_inference": 0.8490415715372908
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6611843586207112,
+    "memory_bandwidth": 1.3578930869971517,
+    "video_compression_h265": 4.071024512884979,
+    "apache_benchmark": 0.36087628022524576,
+    "onnx_inference": 0.5866632668103637,
+    "llm_inference": 1.1175391654667075
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "c6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1069696835246468,
+    "memory_bandwidth": 1.1102968897404029,
+    "video_compression_h265": 1.087289088863892,
+    "apache_benchmark": 1.05476982725713,
+    "onnx_inference": 1.099889165973954,
+    "llm_inference": 1.0674110540334856
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8035765540467259,
+    "memory_bandwidth": 0.8011684910050603,
+    "video_compression_h265": 0.8181217790481141,
+    "apache_benchmark": 0.8433450225193834,
+    "onnx_inference": 0.8087495642647278,
+    "llm_inference": 0.8333573840739193
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "c6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7509206498107993,
+    "memory_bandwidth": 0.9438501910370777,
+    "video_compression_h265": 0.9417322834645668,
+    "apache_benchmark": 1.8970815594844743,
+    "onnx_inference": 0.7518703241895262,
+    "llm_inference": 0.7826769406392693
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.3162137614304317,
+    "memory_bandwidth": 1.0471705175344181,
+    "video_compression_h265": 1.0495255502838923,
+    "apache_benchmark": 0.5209960995519046,
+    "onnx_inference": 1.3145512746345793,
+    "llm_inference": 1.2628097771936153
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1068619310510937,
+    "memory_bandwidth": 1.1133880951590152,
+    "video_compression_h265": 1.084814398200225,
+    "apache_benchmark": 1.0539236192255137,
+    "onnx_inference": 1.0994735383762815,
+    "llm_inference": 1.065437119482496
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9076571653671974,
+    "memory_bandwidth": 0.9023369004562716,
+    "video_compression_h265": 0.926104192991425,
+    "apache_benchmark": 0.9532485509044532,
+    "onnx_inference": 0.9137565641410353,
+    "llm_inference": 0.9429474010429416
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7509523417147855,
+    "memory_bandwidth": 0.935359136303804,
+    "video_compression_h265": 0.9403824521934757,
+    "apache_benchmark": 1.900321683800127,
+    "onnx_inference": 0.7495151011360488,
+    "llm_inference": 0.7790739155251141
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.4864845713356984,
+    "memory_bandwidth": 1.193422960702097,
+    "video_compression_h265": 1.1870479581617892,
+    "apache_benchmark": 0.5874158461083215,
+    "onnx_inference": 1.489334995486395,
+    "llm_inference": 1.4328281919374029
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "t2a-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.6028085365312577,
+    "memory_bandwidth": 0.42459469081827494,
+    "video_compression_h265": 0.18717660292463442,
+    "apache_benchmark": 1.8050906378204674,
+    "onnx_inference": 1.156414519257412,
+    "llm_inference": 0.5579337899543378
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5586124710484667,
+    "memory_bandwidth": 2.108714160989141,
+    "video_compression_h265": 4.7834442084078725,
+    "apache_benchmark": 0.4960132297236771,
+    "onnx_inference": 0.7742455860760449,
+    "llm_inference": 1.604758222803783
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0872985187204076,
+    "memory_bandwidth": 1.090810350323018,
+    "video_compression_h265": 1.0767154105736783,
+    "apache_benchmark": 1.0557432783637706,
+    "onnx_inference": 1.081463009143807,
+    "llm_inference": 1.0567922374429224
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8020732193051645,
+    "memory_bandwidth": 0.7994909683407058,
+    "video_compression_h265": 0.8099568508926229,
+    "apache_benchmark": 0.8260464841485096,
+    "onnx_inference": 0.8064011583218634,
+    "llm_inference": 0.8252265604883534
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.44023223827241087,
+    "memory_bandwidth": 0.8698925915372644,
+    "video_compression_h265": 0.6778402699662542,
+    "apache_benchmark": 1.195054485817387,
+    "onnx_inference": 0.5766140205042948,
+    "llm_inference": 0.5920614535768646
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.893820710414808,
+    "memory_bandwidth": 0.9584182442101454,
+    "video_compression_h265": 1.229966656118062,
+    "apache_benchmark": 0.6976426097110661,
+    "onnx_inference": 1.4458908396008183,
+    "llm_inference": 1.4081662050379034
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "n2-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.44032414479397086,
+    "memory_bandwidth": 0.869294744834249,
+    "video_compression_h265": 0.6782902137232845,
+    "apache_benchmark": 1.2153293807586847,
+    "onnx_inference": 0.5770296481019673,
+    "llm_inference": 0.5928462709284626
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.5641786415554297,
+    "memory_bandwidth": 1.2988342264247137,
+    "video_compression_h265": 1.664582128119095,
+    "apache_benchmark": 0.9290236748304599,
+    "onnx_inference": 1.9566928166615485,
+    "llm_inference": 1.9044899543242686
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0004912245117863,
+    "memory_bandwidth": 1.0031523885607334,
+    "video_compression_h265": 0.9669291338582676,
+    "apache_benchmark": 0.8989311581697955,
+    "onnx_inference": 0.9850374064837906,
+    "llm_inference": 0.9574771689497718
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7252251469800768,
+    "memory_bandwidth": 0.7233012687034126,
+    "video_compression_h265": 0.7503976971441558,
+    "apache_benchmark": 0.8071601354058139,
+    "onnx_inference": 0.7366028848984398,
+    "llm_inference": 0.7578054275118705
+   }
+  },
+  {
+   "source": "Standard_D2as_v5",
+   "target": "n2d-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0009507571195861,
+    "memory_bandwidth": 1.0026873966806105,
+    "video_compression_h265": 0.9743532058492689,
+    "apache_benchmark": 0.9065798807907034,
+    "onnx_inference": 0.988778054862843,
+    "llm_inference": 0.9665501331811263
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9816248527174001,
+    "memory_bandwidth": 0.979924693167218,
+    "video_compression_h265": 1.0084209028475084,
+    "apache_benchmark": 1.0838075721225064,
+    "onnx_inference": 0.9937094929470074,
+    "llm_inference": 1.016562003153496
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.897212120196417,
+    "memory_bandwidth": 0.707441373139951,
+    "video_compression_h265": 0.24317968015051739,
+    "apache_benchmark": 1.3418706316710798,
+    "onnx_inference": 2.1228102189781017,
+    "llm_inference": 1.0566533935575892
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.39806214882031593,
+    "memory_bandwidth": 1.0675207331759102,
+    "video_compression_h265": 3.1055568987749833,
+    "apache_benchmark": 0.5628026394711725,
+    "onnx_inference": 0.355758760996017,
+    "llm_inference": 0.7147171796710584
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.897195361075265,
+    "memory_bandwidth": 0.7058638632510831,
+    "video_compression_h265": 0.24365004703668858,
+    "apache_benchmark": 1.3419546767701893,
+    "onnx_inference": 2.1302919708029195,
+    "llm_inference": 1.0608730536075124
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.44802976933184646,
+    "memory_bandwidth": 1.2041982091065717,
+    "video_compression_h265": 3.488610038610039,
+    "apache_benchmark": 0.6334044023347914,
+    "onnx_inference": 0.3990063388727085,
+    "llm_inference": 0.801226873573199
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "c6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.463452546548459,
+    "memory_bandwidth": 1.1215895177999624,
+    "video_compression_h265": 1.1366415804327374,
+    "apache_benchmark": 0.5383468498793231,
+    "onnx_inference": 1.4487226277372263,
+    "llm_inference": 1.333724592891953
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.544517143298854,
+    "memory_bandwidth": 0.7104872035208555,
+    "video_compression_h265": 0.701078522656735,
+    "apache_benchmark": 1.480225992180746,
+    "onnx_inference": 0.550053533190578,
+    "llm_inference": 0.597480922408511
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "c6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9927433005413195,
+    "memory_bandwidth": 0.9534499199472595,
+    "video_compression_h265": 0.9844778927563499,
+    "apache_benchmark": 0.9682566329835416,
+    "onnx_inference": 0.9903284671532845,
+    "llm_inference": 0.9779507904433613
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8918888358993406,
+    "memory_bandwidth": 0.9286451738499741,
+    "video_compression_h265": 0.8993768912247173,
+    "apache_benchmark": 0.9144442046716317,
+    "onnx_inference": 0.894063632455009,
+    "llm_inference": 0.9053795705459334
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4633100940186694,
+    "memory_bandwidth": 1.1247121633075912,
+    "video_compression_h265": 1.1340545625587957,
+    "apache_benchmark": 0.5379149514533434,
+    "onnx_inference": 1.4481751824817517,
+    "llm_inference": 1.3312581718768572
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6150439361272646,
+    "memory_bandwidth": 0.8002047362529184,
+    "video_compression_h265": 0.793612608875985,
+    "apache_benchmark": 1.6731269461247953,
+    "onnx_inference": 0.6214717741935483,
+    "llm_inference": 0.6760521880824562
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9927851983441988,
+    "memory_bandwidth": 0.9448725042380863,
+    "video_compression_h265": 0.9830667920978362,
+    "apache_benchmark": 0.969910368873091,
+    "onnx_inference": 0.9872262773722628,
+    "llm_inference": 0.9734488291929156
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.0072672333026662,
+    "memory_bandwidth": 1.0583438458783037,
+    "video_compression_h265": 1.017224880382775,
+    "apache_benchmark": 1.0310231049100642,
+    "onnx_inference": 1.0129390018484288,
+    "llm_inference": 1.0272753636460765
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": false,
+   "same_type": true,
+   "perf_ratio": {
+    "cpu_hpc": 0.8667314686017864,
+    "memory_bandwidth": 1.1473252966660388,
+    "video_compression_h265": 1.0460959548447788,
+    "apache_benchmark": 1.2207376612880634,
+    "onnx_inference": 1.175912408759124,
+    "llm_inference": 0.9068108879115654
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.15375988553087,
+    "memory_bandwidth": 0.8715923922412024,
+    "video_compression_h265": 0.9559352517985612,
+    "apache_benchmark": 0.8191768237451186,
+    "onnx_inference": 0.8504034761018,
+    "llm_inference": 1.102765762223096
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "t2a-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.1189688112755367,
+    "memory_bandwidth": 0.4289131663213411,
+    "video_compression_h265": 0.19567262464722482,
+    "apache_benchmark": 0.9213051354951317,
+    "onnx_inference": 1.5231751824817517,
+    "llm_inference": 0.6971353857125877
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.37852531338132833,
+    "memory_bandwidth": 1.8700366328517268,
+    "video_compression_h265": 4.099108573717949,
+    "apache_benchmark": 0.8705946623235464,
+    "onnx_inference": 0.5265863983067769,
+    "llm_inference": 1.1505417021881215
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.437446580301329,
+    "memory_bandwidth": 1.1019047843284988,
+    "video_compression_h265": 1.125587958607714,
+    "apache_benchmark": 0.5388436922455238,
+    "onnx_inference": 1.4244525547445255,
+    "llm_inference": 1.3204564364673719
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5434984581035548,
+    "memory_bandwidth": 0.7089995534197575,
+    "video_compression_h265": 0.6940816966151274,
+    "apache_benchmark": 1.4498638682106424,
+    "onnx_inference": 0.5484563156546246,
+    "llm_inference": 0.5916514762804932
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5820023797952034,
+    "memory_bandwidth": 0.8787401111320401,
+    "video_compression_h265": 0.7086077140169332,
+    "apache_benchmark": 0.6099471195027927,
+    "onnx_inference": 0.7594890510948904,
+    "llm_inference": 0.739777724949483
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.2832851306601396,
+    "memory_bandwidth": 0.8499384408865046,
+    "video_compression_h265": 1.0540034848987718,
+    "apache_benchmark": 1.2244913962522295,
+    "onnx_inference": 0.9833913983661702,
+    "llm_inference": 1.0095937939345245
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "n2-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.5821238834235531,
+    "memory_bandwidth": 0.8781361838387644,
+    "video_compression_h265": 0.7090780809031043,
+    "apache_benchmark": 0.6202952784482049,
+    "onnx_inference": 0.760036496350365,
+    "llm_inference": 0.7407583501723524
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.7375310687903807,
+    "memory_bandwidth": 1.1518240017302925,
+    "video_compression_h265": 1.4264414040906581,
+    "apache_benchmark": 1.630607822557835,
+    "onnx_inference": 1.330802320928371,
+    "llm_inference": 1.3654362898480958
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3226843084348656,
+    "memory_bandwidth": 1.0133552693539272,
+    "video_compression_h265": 1.0108184383819379,
+    "apache_benchmark": 0.4588079263866805,
+    "onnx_inference": 1.2974452554744524,
+    "llm_inference": 1.19636277190063
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.49142489697269176,
+    "memory_bandwidth": 0.6414334830610914,
+    "video_compression_h265": 0.6430432759422987,
+    "apache_benchmark": 1.4167148443119617,
+    "onnx_inference": 0.50098452883263,
+    "llm_inference": 0.5433134624937902
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8370C)",
+   "target": "n2d-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3232918265766143,
+    "memory_bandwidth": 1.012885548125824,
+    "video_compression_h265": 1.018579492003763,
+    "apache_benchmark": 0.4627117787932991,
+    "onnx_inference": 1.3023722627737226,
+    "llm_inference": 1.2076993937953167
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6651656993986369,
+    "memory_bandwidth": 0.8690106547200838,
+    "video_compression_h265": 0.8641528130531825,
+    "apache_benchmark": 1.9022820980023867,
+    "onnx_inference": 0.675850030358227,
+    "llm_inference": 0.7288306492952606
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.1889272386255976,
+    "memory_bandwidth": 0.616600518785451,
+    "video_compression_h265": 0.23246402877697844,
+    "apache_benchmark": 1.0992293219291709,
+    "onnx_inference": 1.8052451893234014,
+    "llm_inference": 1.1652411849521562
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.3450129908418153,
+    "memory_bandwidth": 1.2247935418881986,
+    "video_compression_h265": 3.2487105093488067,
+    "apache_benchmark": 0.6870343778747882,
+    "onnx_inference": 0.418341141579988,
+    "llm_inference": 0.6481133203031624
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.1889079026238956,
+    "memory_bandwidth": 0.6152255731676284,
+    "video_compression_h265": 0.2329136690647482,
+    "apache_benchmark": 1.0992981697265107,
+    "onnx_inference": 1.8116076970825574,
+    "llm_inference": 1.1698944815834318
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.3883214999503109,
+    "memory_bandwidth": 1.38160706750791,
+    "video_compression_h265": 3.6494208494208498,
+    "apache_benchmark": 0.7732206087557368,
+    "onnx_inference": 0.46919650505396604,
+    "llm_inference": 0.7265612526435202
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "c6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.6884728425856101,
+    "memory_bandwidth": 0.9775688909319258,
+    "video_compression_h265": 1.0865557553956835,
+    "apache_benchmark": 0.44100126255733396,
+    "onnx_inference": 1.2319987585350713,
+    "llm_inference": 1.4707858172761832
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.47195014329026513,
+    "memory_bandwidth": 0.8151599415569898,
+    "video_compression_h265": 0.7333954065797641,
+    "apache_benchmark": 1.8069676158725267,
+    "onnx_inference": 0.6468147751605995,
+    "llm_inference": 0.541802205759483
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "c6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.145387396794091,
+    "memory_bandwidth": 0.8310196966090148,
+    "video_compression_h265": 0.9410971223021584,
+    "apache_benchmark": 0.7931733931776005,
+    "onnx_inference": 0.8421787709497206,
+    "llm_inference": 1.0784506488399528
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7730281205685733,
+    "memory_bandwidth": 1.0654580995849066,
+    "video_compression_h265": 0.9408345277910495,
+    "apache_benchmark": 1.1162964797892707,
+    "onnx_inference": 1.051340519624102,
+    "llm_inference": 0.8210080522637498
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.6883084865711468,
+    "memory_bandwidth": 0.9802905650000411,
+    "video_compression_h265": 1.0840827338129497,
+    "apache_benchmark": 0.4406474613765595,
+    "onnx_inference": 1.2315332091868405,
+    "llm_inference": 1.468065932625508
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5330779340142073,
+    "memory_bandwidth": 0.9180951364149489,
+    "video_compression_h265": 0.8301949398589795,
+    "apache_benchmark": 2.042449075250422,
+    "onnx_inference": 0.730796370967742,
+    "llm_inference": 0.6130514849496087
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.145435736798345,
+    "memory_bandwidth": 0.8235436863318093,
+    "video_compression_h265": 0.939748201438849,
+    "apache_benchmark": 0.794528095290915,
+    "onnx_inference": 0.8395406579764122,
+    "llm_inference": 1.073486040110106
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8730302083948782,
+    "memory_bandwidth": 1.2142646669470012,
+    "video_compression_h265": 1.064114832535885,
+    "apache_benchmark": 1.2586087338218692,
+    "onnx_inference": 1.191127541589649,
+    "llm_inference": 0.931544484637575
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": false,
+   "same_type": true,
+   "perf_ratio": {
+    "cpu_hpc": 1.1537598855308702,
+    "memory_bandwidth": 0.8715923922412023,
+    "video_compression_h265": 0.9559352517985613,
+    "apache_benchmark": 0.8191768237451185,
+    "onnx_inference": 0.8504034761018002,
+    "llm_inference": 1.1027657622230962
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8667314686017864,
+    "memory_bandwidth": 1.1473252966660388,
+    "video_compression_h265": 1.0460959548447788,
+    "apache_benchmark": 1.2207376612880632,
+    "onnx_inference": 1.1759124087591244,
+    "llm_inference": 0.9068108879115655
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "t2a-standard-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.444781213140747,
+    "memory_bandwidth": 0.3738374526977664,
+    "video_compression_h265": 0.18705035971223025,
+    "apache_benchmark": 0.754711814594968,
+    "onnx_inference": 1.2953134698944755,
+    "llm_inference": 0.7687770349980338
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.32807980076995014,
+    "memory_bandwidth": 2.1455403345629676,
+    "video_compression_h265": 4.288060897435898,
+    "apache_benchmark": 1.0627676920147173,
+    "onnx_inference": 0.6192194800527137,
+    "llm_inference": 1.0433237425404944
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "c2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.658468201945202,
+    "memory_bandwidth": 0.9604118269949025,
+    "video_compression_h265": 1.0759892086330936,
+    "apache_benchmark": 0.4414082643087803,
+    "onnx_inference": 1.2113594040968343,
+    "llm_inference": 1.4561541486433347
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.47106721677490054,
+    "memory_bandwidth": 0.8134531229634123,
+    "video_compression_h265": 0.7260760551608858,
+    "apache_benchmark": 1.7699034276655243,
+    "onnx_inference": 0.6449365872405842,
+    "llm_inference": 0.5365160005401025
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "n2-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6714909990912079,
+    "memory_bandwidth": 0.7659031956198749,
+    "video_compression_h265": 0.67738309352518,
+    "apache_benchmark": 0.4996545440067819,
+    "onnx_inference": 0.6458721291123526,
+    "llm_inference": 0.8158015467295846
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.1122636059318982,
+    "memory_bandwidth": 0.9751558738379794,
+    "video_compression_h265": 1.1025887819449052,
+    "apache_benchmark": 1.4947827633283017,
+    "onnx_inference": 1.1563821480057668,
+    "llm_inference": 0.9155106447077723
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "n2-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6716311851035442,
+    "memory_bandwidth": 0.7653768171855889,
+    "video_compression_h265": 0.6778327338129496,
+    "apache_benchmark": 0.5081315159832943,
+    "onnx_inference": 0.6463376784605835,
+    "llm_inference": 0.8168829466509373
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.5059728549939184,
+    "memory_bandwidth": 1.3215168144922718,
+    "video_compression_h265": 1.492194582642344,
+    "apache_benchmark": 1.9905443797872728,
+    "onnx_inference": 1.564906962785114,
+    "llm_inference": 1.2381924943838256
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "n2d-highcpu-2",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.5260600962932886,
+    "memory_bandwidth": 0.8832327434064174,
+    "video_compression_h265": 0.9662769784172662,
+    "apache_benchmark": 0.37584481984652507,
+    "onnx_inference": 1.1033519553072626,
+    "llm_inference": 1.3193079040503346
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.4259334226606227,
+    "memory_bandwidth": 0.7359328612445972,
+    "video_compression_h265": 0.6726849697533736,
+    "apache_benchmark": 1.7294371657574668,
+    "onnx_inference": 0.5891139240506329,
+    "llm_inference": 0.4926825633383009
+   }
+  },
+  {
+   "source": "Standard_D2s_v5 (8573C)",
+   "target": "n2d-standard-2",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.5267610263549705,
+    "memory_bandwidth": 0.8828233379575285,
+    "video_compression_h265": 0.9736960431654678,
+    "apache_benchmark": 0.37904276526134867,
+    "onnx_inference": 1.1075418994413408,
+    "llm_inference": 1.3318095425350636
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.576520043503315,
+    "memory_bandwidth": 0.9970379072326687,
+    "video_compression_h265": 0.9039867621026707,
+    "apache_benchmark": 2.3221873994255837,
+    "onnx_inference": 0.79474043715847,
+    "llm_inference": 0.6609115682245981
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.8953468829276299,
+    "memory_bandwidth": 1.6493813403012605,
+    "video_compression_h265": 1.2427884615384615,
+    "apache_benchmark": 1.4564888221858505,
+    "onnx_inference": 1.3936743740265964,
+    "llm_inference": 1.515707587382779
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.0516130222955686,
+    "memory_bandwidth": 0.5708555193103283,
+    "video_compression_h265": 0.7576176241553416,
+    "apache_benchmark": 0.646457718875852,
+    "onnx_inference": 0.6755942845085798,
+    "llm_inference": 0.6212005860472471
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "m7g.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.8953389738347434,
+    "memory_bandwidth": 1.6457034166264108,
+    "video_compression_h265": 1.2451923076923075,
+    "apache_benchmark": 1.4565800461418141,
+    "onnx_inference": 1.398586318437762,
+    "llm_inference": 1.521760443307758
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.1836190434125577,
+    "memory_bandwidth": 0.6439436468526396,
+    "video_compression_h265": 0.8510655367798226,
+    "apache_benchmark": 0.7275537396982041,
+    "onnx_inference": 0.7577224557180011,
+    "llm_inference": 0.6963909887398353
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "c6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6906437408427534,
+    "memory_bandwidth": 2.6149570725923326,
+    "video_compression_h265": 5.80889423076923,
+    "apache_benchmark": 0.5843306730185569,
+    "onnx_inference": 0.9511201629327903,
+    "llm_inference": 1.913150042625746
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.4385224027284662,
+    "memory_bandwidth": 0.3799322382457249,
+    "video_compression_h265": 0.1710319475682604,
+    "apache_benchmark": 1.7002470337115816,
+    "onnx_inference": 1.0445646430657134,
+    "llm_inference": 0.5193040124249393
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "c6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.4685030262166656,
+    "memory_bandwidth": 2.222943930876993,
+    "video_compression_h265": 5.03125,
+    "apache_benchmark": 1.0509619404901906,
+    "onnx_inference": 0.6501737151072241,
+    "llm_inference": 1.4028132992327365
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.3562197939476968,
+    "memory_bandwidth": 0.4965919691283424,
+    "video_compression_h265": 0.21940792127127529,
+    "apache_benchmark": 1.0503673457301637,
+    "onnx_inference": 1.6978479416290362,
+    "llm_inference": 0.786915909978809
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "m6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6905765135532193,
+    "memory_bandwidth": 2.6222374401651227,
+    "video_compression_h265": 5.795673076923077,
+    "apache_benchmark": 0.5838618832448546,
+    "onnx_inference": 0.9507607523661196,
+    "llm_inference": 1.90961210571185
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.6248422876481874,
+    "memory_bandwidth": 0.4279085886315714,
+    "video_compression_h265": 0.1936061449956099,
+    "apache_benchmark": 1.9218208180364387,
+    "onnx_inference": 1.18018956849602,
+    "llm_inference": 0.5875946841359402
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "m6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.46852279894888155,
+    "memory_bandwidth": 2.2029459070747883,
+    "video_compression_h265": 5.024038461538461,
+    "apache_benchmark": 1.0527569330782443,
+    "onnx_inference": 0.6481370552294238,
+    "llm_inference": 1.3963554987212274
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.6610300492319787,
+    "memory_bandwidth": 0.5659481890813947,
+    "video_compression_h265": 0.24815758404275146,
+    "apache_benchmark": 1.1842745533935934,
+    "onnx_inference": 1.923595074057181,
+    "llm_inference": 0.8928623462255955
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "Standard_D2ps_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0168246178425182,
+    "memory_bandwidth": 1.5458409270563438,
+    "video_compression_h265": 1.0264423076923075,
+    "apache_benchmark": 1.1634383138311413,
+    "onnx_inference": 1.0466035701449623,
+    "llm_inference": 1.031457800511509
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9834537662176037,
+    "memory_bandwidth": 0.6468970917364976,
+    "video_compression_h265": 0.97423887587822,
+    "apache_benchmark": 0.8595212897081345,
+    "onnx_inference": 0.9554716117216114,
+    "llm_inference": 0.9695016117034464
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "Standard_D2as_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6239048377943912,
+    "memory_bandwidth": 2.3551872447411184,
+    "video_compression_h265": 5.342548076923077,
+    "apache_benchmark": 0.553988802029042,
+    "onnx_inference": 0.8647418234096083,
+    "llm_inference": 1.7923273657289003
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.790149794047898,
+    "memory_bandwidth": 0.4742226416931382,
+    "video_compression_h265": 0.20905438768205917,
+    "apache_benchmark": 2.016075257825457,
+    "onnx_inference": 1.2915798526771092,
+    "llm_inference": 0.6231468303386111
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.4719276634364613,
+    "memory_bandwidth": 2.3314742435553995,
+    "video_compression_h265": 5.110576923076923,
+    "apache_benchmark": 1.085416721857928,
+    "onnx_inference": 0.6565233017850726,
+    "llm_inference": 1.4344416027280478
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.6418312452266433,
+    "memory_bandwidth": 0.5347488826863473,
+    "video_compression_h265": 0.24395548007965692,
+    "apache_benchmark": 1.1486401689289953,
+    "onnx_inference": 1.899023604133093,
+    "llm_inference": 0.8691558055637458
+   }
+  },
+  {
+   "source": "t2a-standard-2",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.4090345568040937,
+    "memory_bandwidth": 2.6749593781564274,
+    "video_compression_h265": 5.346153846153846,
+    "apache_benchmark": 1.3250090705638033,
+    "onnx_inference": 0.7720138972085779,
+    "llm_inference": 1.30076726342711
+   },
+   "cost_ratio": {
+    "cpu_hpc": 3.048038915084568,
+    "memory_bandwidth": 0.4660830579089036,
+    "video_compression_h265": 0.23320564327758572,
+    "apache_benchmark": 0.9409394052093107,
+    "onnx_inference": 1.6149362741541509,
+    "llm_inference": 0.9584752644131331
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.3198487833883248,
+    "memory_bandwidth": 0.6420167905624133,
+    "video_compression_h265": 0.2160468031759298,
+    "apache_benchmark": 2.490278073181299,
+    "onnx_inference": 1.4902638995644375,
+    "llm_inference": 0.8002182914753803
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7324071354485272,
+    "memory_bandwidth": 1.505671940168195,
+    "video_compression_h265": 4.474339136041263,
+    "apache_benchmark": 0.3881761948904614,
+    "onnx_inference": 0.6486546892461101,
+    "llm_inference": 1.2080037121925842
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.319837124435998,
+    "memory_bandwidth": 0.6405851696898083,
+    "video_compression_h265": 0.21646468867530297,
+    "apache_benchmark": 2.4904340462404977,
+    "onnx_inference": 1.495516269536254,
+    "llm_inference": 0.8034138986407419
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8243441405430477,
+    "memory_bandwidth": 1.6984470629047572,
+    "video_compression_h265": 5.026223938223939,
+    "apache_benchmark": 0.43687163755346986,
+    "onnx_inference": 0.7275079664211066,
+    "llm_inference": 1.3542210333188611
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "c6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0180917792727144,
+    "memory_bandwidth": 1.0178642780677818,
+    "video_compression_h265": 1.0098203092352696,
+    "apache_benchmark": 0.9990779471424631,
+    "onnx_inference": 1.0170381757622342,
+    "llm_inference": 1.0100481591502386
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.0018743111044948,
+    "memory_bandwidth": 1.0020982384176724,
+    "video_compression_h265": 1.01008069522036,
+    "apache_benchmark": 1.0209413619001177,
+    "onnx_inference": 1.0029122055674515,
+    "llm_inference": 1.0098528379657996
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "c6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6906297000151567,
+    "memory_bandwidth": 0.8652743263369096,
+    "video_compression_h265": 0.8746343501880485,
+    "apache_benchmark": 1.7969155933672063,
+    "onnx_inference": 0.6952344350499615,
+    "llm_inference": 0.7406157169862273
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.641014473180724,
+    "memory_bandwidth": 1.309796556811337,
+    "video_compression_h265": 1.2957795827361045,
+    "apache_benchmark": 0.6307103892451628,
+    "onnx_inference": 1.6301455684540265,
+    "llm_inference": 1.5302582801580074
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.0179926781779387,
+    "memory_bandwidth": 1.0206981395338899,
+    "video_compression_h265": 1.0075219389887171,
+    "apache_benchmark": 0.9982764189215801,
+    "onnx_inference": 1.0166538560081988,
+    "llm_inference": 1.008180304257809
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.131638787483143,
+    "memory_bandwidth": 1.1286392669688516,
+    "video_compression_h265": 1.1433994193280796,
+    "apache_benchmark": 1.1539889935940635,
+    "onnx_inference": 1.1331290322580645,
+    "llm_inference": 1.142652752820902
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6906588473959729,
+    "memory_bandwidth": 0.8574901549355664,
+    "video_compression_h265": 0.8733806936899289,
+    "apache_benchmark": 1.799984639016897,
+    "onnx_inference": 0.6930566231104279,
+    "llm_inference": 0.737206319200648
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.8533028351494383,
+    "memory_bandwidth": 1.4927285084645456,
+    "video_compression_h265": 1.4655693779904304,
+    "apache_benchmark": 0.7111171796994342,
+    "onnx_inference": 1.8468909426987061,
+    "llm_inference": 1.7362846284170523
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4989215469097947,
+    "memory_bandwidth": 0.6017139920641196,
+    "video_compression_h265": 0.17843710823234432,
+    "apache_benchmark": 1.9892256489030682,
+    "onnx_inference": 1.119139123750961,
+    "llm_inference": 0.5445584661085606
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6849368926500939,
+    "memory_bandwidth": 1.706236983362793,
+    "video_compression_h265": 5.753661202185793,
+    "apache_benchmark": 0.516113728592233,
+    "onnx_inference": 0.9173717948717948,
+    "llm_inference": 1.8853194478882551
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9197106248032552,
+    "memory_bandwidth": 0.9167496436973425,
+    "video_compression_h265": 0.9287505223568743,
+    "apache_benchmark": 0.9471999684902911,
+    "onnx_inference": 0.9246733282090699,
+    "llm_inference": 0.9462597893599785
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.246768968132734,
+    "memory_bandwidth": 1.2507958683703937,
+    "video_compression_h265": 1.234633670791151,
+    "apache_benchmark": 1.2105856258571235,
+    "onnx_inference": 1.240077583818232,
+    "llm_inference": 1.2117884322678842
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6956780263725502,
+    "memory_bandwidth": 0.9075194283772897,
+    "video_compression_h265": 0.8884245716673632,
+    "apache_benchmark": 1.8558257513096221,
+    "onnx_inference": 0.7020240840379196,
+    "llm_inference": 0.7573138896390315
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.8399316227857012,
+    "memory_bandwidth": 1.4104381239404786,
+    "video_compression_h265": 1.440752587017874,
+    "apache_benchmark": 0.6897199260742705,
+    "onnx_inference": 1.8232992700729929,
+    "llm_inference": 1.6901842386782364
+   }
+  },
+  {
+   "source": "c2d-highcpu-2",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6029660374718727,
+    "memory_bandwidth": 1.041219997393168,
+    "video_compression_h265": 0.929377350605934,
+    "apache_benchmark": 2.265476387411871,
+    "onnx_inference": 0.8255188316679477,
+    "llm_inference": 0.6867404806913313
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.1228392984898585,
+    "memory_bandwidth": 1.2293271385534754,
+    "video_compression_h265": 1.3772661870503597,
+    "apache_benchmark": 0.5650025783152388,
+    "onnx_inference": 1.5505400372439477,
+    "llm_inference": 1.8638773102634687
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 3.25980131020085,
+    "memory_bandwidth": 0.8050632538312007,
+    "video_compression_h265": 0.3431795552605376,
+    "apache_benchmark": 2.19997863546749,
+    "onnx_inference": 2.7950504565112926,
+    "llm_inference": 1.4283390239003813
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.31018994867925204,
+    "memory_bandwidth": 1.2559977073897992,
+    "video_compression_h265": 2.946438928589734,
+    "apache_benchmark": 0.4596215548706415,
+    "onnx_inference": 0.36176720844526716,
+    "llm_inference": 0.7079254884142147
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 3.2597725145777843,
+    "memory_bandwidth": 0.8032680587912977,
+    "video_compression_h265": 0.3438433455028211,
+    "apache_benchmark": 2.2001164262634822,
+    "onnx_inference": 2.8049014896684286,
+    "llm_inference": 1.4340429805181765
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.3491272193743675,
+    "memory_bandwidth": 1.4168063840606695,
+    "video_compression_h265": 3.309865753380399,
+    "apache_benchmark": 0.5172795858537158,
+    "onnx_inference": 0.4057451992519226,
+    "llm_inference": 0.793613112904259
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "c6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.5145129940249085,
+    "memory_bandwidth": 1.2763608985085142,
+    "video_compression_h265": 1.6040491204779288,
+    "apache_benchmark": 0.8826123325546064,
+    "onnx_inference": 1.9074963959634792,
+    "llm_inference": 1.8028720626631851
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.4243150101947701,
+    "memory_bandwidth": 0.8359278382323801,
+    "video_compression_h265": 0.6651576894207969,
+    "apache_benchmark": 1.2088496470544725,
+    "onnx_inference": 0.5593434456559718,
+    "llm_inference": 0.5918032836553466
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "c6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.70573752789576,
+    "memory_bandwidth": 1.0850192313617895,
+    "video_compression_h265": 1.3893129770992365,
+    "apache_benchmark": 1.5874435701456058,
+    "onnx_inference": 1.3039404132628543,
+    "llm_inference": 1.3219521992367942
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6950044184183297,
+    "memory_bandwidth": 1.0926028629572002,
+    "video_compression_h265": 0.8532959369779455,
+    "apache_benchmark": 0.7467951244659198,
+    "onnx_inference": 0.9091635679755056,
+    "llm_inference": 0.8967760855755124
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.5142682312288533,
+    "memory_bandwidth": 1.2799144468990684,
+    "video_compression_h265": 1.60039827414537,
+    "apache_benchmark": 0.88190424096409,
+    "onnx_inference": 1.9067755886592985,
+    "llm_inference": 1.7995380598513757
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.47927301691002794,
+    "memory_bandwidth": 0.9414855214905765,
+    "video_compression_h265": 0.7529506498284536,
+    "apache_benchmark": 1.3663852202193445,
+    "onnx_inference": 0.631967876906465,
+    "llm_inference": 0.6696279158450337
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.705809516953423,
+    "memory_bandwidth": 1.075258193256765,
+    "video_compression_h265": 1.387321606372386,
+    "apache_benchmark": 1.5901548476263445,
+    "onnx_inference": 1.2998558385391639,
+    "llm_inference": 1.3158666398875274
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7849130401631896,
+    "memory_bandwidth": 1.2452005874383416,
+    "video_compression_h265": 0.9651058036876139,
+    "apache_benchmark": 0.8420011018988709,
+    "onnx_inference": 1.0300466360915397,
+    "llm_inference": 1.0175135483377373
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 3.702080483766468,
+    "memory_bandwidth": 0.7545251642134567,
+    "video_compression_h265": 0.28343843345502817,
+    "apache_benchmark": 1.7573354461255384,
+    "onnx_inference": 2.098990869774147,
+    "llm_inference": 0.9720024101225144
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.2900852944988689,
+    "memory_bandwidth": 1.423304560705277,
+    "video_compression_h265": 3.788897272332351,
+    "apache_benchmark": 0.6111064963491286,
+    "onnx_inference": 0.5116359117405141,
+    "llm_inference": 1.1048523092206637
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.271528327694191,
+    "memory_bandwidth": 1.1495672106286263,
+    "video_compression_h265": 1.475273813474942,
+    "apache_benchmark": 0.8367819307552535,
+    "onnx_inference": 1.7342623738587217,
+    "llm_inference": 1.6890138582044585
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5280330891412459,
+    "memory_bandwidth": 1.0433858141172208,
+    "video_compression_h265": 0.8130301703918809,
+    "apache_benchmark": 1.433398685917647,
+    "onnx_inference": 0.6916151431432265,
+    "llm_inference": 0.7101434450154861
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.7182060326830324,
+    "memory_bandwidth": 1.137992891563521,
+    "video_compression_h265": 1.41121805509459,
+    "apache_benchmark": 1.639486388287504,
+    "onnx_inference": 1.3166746756367131,
+    "llm_inference": 1.3517573810002008
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7792500482613604,
+    "memory_bandwidth": 1.1765557973316019,
+    "video_compression_h265": 0.9487634664661868,
+    "apache_benchmark": 0.816665599334283,
+    "onnx_inference": 1.0168891060684726,
+    "llm_inference": 0.9904973723172997
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4892232380678136,
+    "memory_bandwidth": 1.30564803191696,
+    "video_compression_h265": 1.476269498838367,
+    "apache_benchmark": 2.0013827793517014,
+    "onnx_inference": 1.5482940893801058,
+    "llm_inference": 1.225788310905804
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8990674464819521,
+    "memory_bandwidth": 1.0254770820015062,
+    "video_compression_h265": 0.9069564432136301,
+    "apache_benchmark": 0.6689935317245616,
+    "onnx_inference": 0.8647660306106811,
+    "llm_inference": 1.0922865897634608
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 3.25912090917597,
+    "memory_bandwidth": 0.8056169261211598,
+    "video_compression_h265": 0.34295190713101165,
+    "apache_benchmark": 2.1632771976405216,
+    "onnx_inference": 2.7930372148859544,
+    "llm_inference": 1.4264481707317072
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.22909642076065748,
+    "memory_bandwidth": 0.9268088975158182,
+    "video_compression_h265": 2.1771359761915665,
+    "apache_benchmark": 0.3451489878101641,
+    "onnx_inference": 0.2673265258117665,
+    "llm_inference": 0.5234350258484564
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 3.2590921195632614,
+    "memory_bandwidth": 0.8038204964580842,
+    "video_compression_h265": 0.34361525704809287,
+    "apache_benchmark": 2.1634126897231307,
+    "onnx_inference": 2.8028811524609845,
+    "llm_inference": 1.4321445763799745
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.2578542492732242,
+    "memory_bandwidth": 1.045470668520192,
+    "video_compression_h265": 2.4456735682276363,
+    "apache_benchmark": 0.38844680711834717,
+    "onnx_inference": 0.29982389765773826,
+    "llm_inference": 0.5867918404763763
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "c6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.513988153074371,
+    "memory_bandwidth": 1.2772386999211716,
+    "video_compression_h265": 1.6029850746268657,
+    "apache_benchmark": 0.8678880342699166,
+    "onnx_inference": 1.9061224489795918,
+    "llm_inference": 1.8004853979460846
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.3133855578639703,
+    "memory_bandwidth": 0.6168366021662578,
+    "video_compression_h265": 0.49148778256591996,
+    "apache_benchmark": 0.9077755985855664,
+    "onnx_inference": 0.4133247474402203,
+    "llm_inference": 0.43757510097741764
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "c6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.7053814983553937,
+    "memory_bandwidth": 1.0857654399107686,
+    "video_compression_h265": 1.388391376451078,
+    "apache_benchmark": 1.560960830470664,
+    "onnx_inference": 1.303001200480192,
+    "llm_inference": 1.3202021822849805
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.513308136999385,
+    "memory_bandwidth": 0.8062387764579877,
+    "video_compression_h265": 0.6305039160007144,
+    "apache_benchmark": 0.5607995938822363,
+    "onnx_inference": 0.6718230186368385,
+    "llm_inference": 0.6630698021411577
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.513743441366355,
+    "memory_bandwidth": 1.2807946922206555,
+    "video_compression_h265": 1.5993366500829187,
+    "apache_benchmark": 0.8671917555120642,
+    "onnx_inference": 1.9054021608643457,
+    "llm_inference": 1.79715580872914
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.3539757919583219,
+    "memory_bandwidth": 0.6947283048893192,
+    "video_compression_h265": 0.5563583660710585,
+    "apache_benchmark": 1.0260756283508212,
+    "onnx_inference": 0.4669902993256038,
+    "llm_inference": 0.49511807552563775
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.7054534723871628,
+    "memory_bandwidth": 1.0759976887725828,
+    "video_compression_h265": 1.386401326699834,
+    "apache_benchmark": 1.5636268767022048,
+    "onnx_inference": 1.2989195678271308,
+    "llm_inference": 1.314124679075738
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5797117826525524,
+    "memory_bandwidth": 0.9188416323053166,
+    "video_compression_h265": 0.7131206914392992,
+    "apache_benchmark": 0.632293731605409,
+    "onnx_inference": 0.7611491097654534,
+    "llm_inference": 0.7523422156594068
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 3.7013077681572497,
+    "memory_bandwidth": 0.755044079557703,
+    "video_compression_h265": 0.28325041459369815,
+    "apache_benchmark": 1.728018462507014,
+    "onnx_inference": 2.0974789915966388,
+    "llm_inference": 0.9707156611039794
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.21424776324300449,
+    "memory_bandwidth": 1.050265715435021,
+    "video_compression_h265": 2.7996319494859105,
+    "apache_benchmark": 0.45890534598291594,
+    "onnx_inference": 0.378071443661042,
+    "llm_inference": 0.8169198686871754
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 2.2710542036433257,
+    "memory_bandwidth": 1.1503578112515485,
+    "video_compression_h265": 1.4742951907131012,
+    "apache_benchmark": 0.8228222042782651,
+    "onnx_inference": 1.7330132052821128,
+    "llm_inference": 1.6867779204107831
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.38998842896273417,
+    "memory_bandwidth": 0.7699211952187992,
+    "video_compression_h265": 0.6007513736375124,
+    "apache_benchmark": 1.0763988336276713,
+    "onnx_inference": 0.5110664236536476,
+    "llm_inference": 0.5250749670427165
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.717847400657843,
+    "memory_bandwidth": 1.1387755320917412,
+    "video_compression_h265": 1.4102819237147597,
+    "apache_benchmark": 1.6121354373383332,
+    "onnx_inference": 1.3157262905162066,
+    "llm_inference": 1.3499679075738127
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5755292771231834,
+    "memory_bandwidth": 0.8681881941145353,
+    "video_compression_h265": 0.701045270511823,
+    "apache_benchmark": 0.6132682464575454,
+    "onnx_inference": 0.7514264021589604,
+    "llm_inference": 0.7323666489860537
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4889124004059335,
+    "memory_bandwidth": 1.3065459751931834,
+    "video_compression_h265": 1.475290215588723,
+    "apache_benchmark": 1.9679944434560062,
+    "onnx_inference": 1.5471788715486194,
+    "llm_inference": 1.224165596919127
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6640225928933084,
+    "memory_bandwidth": 0.7567062250238572,
+    "video_compression_h265": 0.67015388718891,
+    "apache_benchmark": 0.5023751342368307,
+    "onnx_inference": 0.639015624430649,
+    "llm_inference": 0.8076288658958801
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4343650318505636,
+    "memory_bandwidth": 0.6981178215918155,
+    "video_compression_h265": 0.24057701256398326,
+    "apache_benchmark": 2.924689296976442,
+    "onnx_inference": 1.6361462728551335,
+    "llm_inference": 0.8832215598609039
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8100162431176866,
+    "memory_bandwidth": 1.66427347708981,
+    "video_compression_h265": 4.829467961116897,
+    "apache_benchmark": 0.39725894150879876,
+    "onnx_inference": 0.7101192562273109,
+    "llm_inference": 1.3154785018404127
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4343523613130476,
+    "memory_bandwidth": 0.6965611021109233,
+    "video_compression_h265": 0.24104234527687296,
+    "apache_benchmark": 2.924872478421827,
+    "onnx_inference": 1.641912798874824,
+    "llm_inference": 0.8867486338797814
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9116953009337321,
+    "memory_bandwidth": 1.8773547700687796,
+    "video_compression_h265": 5.425155925155926,
+    "apache_benchmark": 0.44709378522987747,
+    "onnx_inference": 0.7964444327301959,
+    "llm_inference": 1.474704620598936
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "c6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1064261798646151,
+    "memory_bandwidth": 1.1068078014880611,
+    "video_compression_h265": 1.124476500697999,
+    "apache_benchmark": 1.1733599594040311,
+    "onnx_inference": 1.1165963431786217,
+    "llm_inference": 1.1148161947342274
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.1080373555618055,
+    "memory_bandwidth": 1.107655309994454,
+    "video_compression_h265": 1.0902509191615337,
+    "apache_benchmark": 1.0448298739324842,
+    "onnx_inference": 1.097945149069346,
+    "llm_inference": 1.0996983576775257
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "c6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7505519602905354,
+    "memory_bandwidth": 0.9408841585785991,
+    "video_compression_h265": 0.973941368078176,
+    "apache_benchmark": 2.110374684694311,
+    "onnx_inference": 0.7632911392405063,
+    "llm_inference": 0.8174366616989566
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.8149036432496877,
+    "memory_bandwidth": 1.447765354278408,
+    "video_compression_h265": 1.3986257610839552,
+    "apache_benchmark": 0.6454680759103208,
+    "onnx_inference": 1.7846132584938559,
+    "llm_inference": 1.6664037117546697
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1063184802957302,
+    "memory_bandwidth": 1.1098892928485586,
+    "video_compression_h265": 1.1219171707771056,
+    "apache_benchmark": 1.1724186103096923,
+    "onnx_inference": 1.1161744022503515,
+    "llm_inference": 1.1127545951316442
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.2515522512516135,
+    "memory_bandwidth": 1.2475256708367146,
+    "video_compression_h265": 1.2341511661295983,
+    "apache_benchmark": 1.1809906226664562,
+    "onnx_inference": 1.240500930521092,
+    "llm_inference": 1.244313337975098
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.750583636634325,
+    "memory_bandwidth": 0.932419786833987,
+    "video_compression_h265": 0.9725453699395068,
+    "apache_benchmark": 2.1139791034378437,
+    "onnx_inference": 0.7609001406469761,
+    "llm_inference": 0.8136736214605066
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.049687021369289,
+    "memory_bandwidth": 1.6499666353985842,
+    "video_compression_h265": 1.5818917924181082,
+    "apache_benchmark": 0.7277562658777592,
+    "onnx_inference": 2.02189677235888,
+    "llm_inference": 1.890760002395151
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.6289749851913093,
+    "memory_bandwidth": 0.654293263877312,
+    "video_compression_h265": 0.1986970684039088,
+    "apache_benchmark": 2.3362318559009636,
+    "onnx_inference": 1.2286919831223628,
+    "llm_inference": 0.6010432190760059
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.7575158429025474,
+    "memory_bandwidth": 1.8859652499887947,
+    "video_compression_h265": 6.210329970575873,
+    "apache_benchmark": 0.5281900235447645,
+    "onnx_inference": 1.0042991863905324,
+    "llm_inference": 2.0530542892928216
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.9995090166712597,
+    "memory_bandwidth": 0.9968575177643185,
+    "video_compression_h265": 1.0342019543973944,
+    "apache_benchmark": 1.1124322378990383,
+    "onnx_inference": 1.0151898734177214,
+    "llm_inference": 1.0444113263785395
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.3788821363463721,
+    "memory_bandwidth": 1.3825497662856263,
+    "video_compression_h265": 1.3326266908944073,
+    "apache_benchmark": 1.2389115320929873,
+    "onnx_inference": 1.3575836050898393,
+    "llm_inference": 1.3195999443859032
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7560383030349105,
+    "memory_bandwidth": 0.9868207431709098,
+    "video_compression_h265": 0.9892973476035367,
+    "apache_benchmark": 2.1795612989414797,
+    "onnx_inference": 0.7707454289732771,
+    "llm_inference": 0.835866865375062
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.03489893605364,
+    "memory_bandwidth": 1.5590081066983497,
+    "video_compression_h265": 1.5551052898183662,
+    "apache_benchmark": 0.7058583482872007,
+    "onnx_inference": 1.9960696238068505,
+    "llm_inference": 1.8405581106163544
+   }
+  },
+  {
+   "source": "n2d-highcpu-2",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6552821887086504,
+    "memory_bandwidth": 1.132204401914765,
+    "video_compression_h265": 1.0348999534667287,
+    "apache_benchmark": 2.660672562703795,
+    "onnx_inference": 0.9063291139240506,
+    "llm_inference": 0.7579731743666168
+   },
+   "cost_ratio": {
+    "cpu_hpc": 2.3477847635281366,
+    "memory_bandwidth": 1.3588196052406425,
+    "video_compression_h265": 1.4865799667957944,
+    "apache_benchmark": 0.5782227997638847,
+    "onnx_inference": 1.6974645466265577,
+    "llm_inference": 2.029704467769746
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "c7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.4337065204313606,
+    "memory_bandwidth": 0.698441570668032,
+    "video_compression_h265": 0.23874393904410066,
+    "apache_benchmark": 2.900013989638494,
+    "onnx_inference": 1.6299565643827936,
+    "llm_inference": 0.8749307973376965
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5984405828204852,
+    "memory_bandwidth": 1.2284322722369478,
+    "video_compression_h265": 3.5937589415494484,
+    "apache_benchmark": 0.2958565609497033,
+    "onnx_inference": 0.526387134742675,
+    "llm_inference": 0.9806354608744168
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "m7g.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.433693855710839,
+    "memory_bandwidth": 0.6968841292653118,
+    "video_compression_h265": 0.2392057261602401,
+    "apache_benchmark": 2.90019562560058,
+    "onnx_inference": 1.635701275045537,
+    "llm_inference": 0.8784247628655439
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.6735611438426565,
+    "memory_bandwidth": 1.385711674035176,
+    "video_compression_h265": 4.037029083182929,
+    "apache_benchmark": 0.3329708054341354,
+    "onnx_inference": 0.59037703773013,
+    "llm_inference": 1.099332025001887
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "c6a.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.105918223899594,
+    "memory_bandwidth": 1.1073210787490027,
+    "video_compression_h265": 1.1159085661510042,
+    "apache_benchmark": 1.1634604402837374,
+    "onnx_inference": 1.1123721451590303,
+    "llm_inference": 1.1043514634056322
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.8186187949726529,
+    "memory_bandwidth": 0.817581694380617,
+    "video_compression_h265": 0.8112899849040802,
+    "apache_benchmark": 0.7781316944185892,
+    "onnx_inference": 0.8138692142974797,
+    "llm_inference": 0.819780182112597
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "c6i.large",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.750207384798536,
+    "memory_bandwidth": 0.9413204894782631,
+    "video_compression_h265": 0.9665204340798891,
+    "apache_benchmark": 2.0925696672530085,
+    "onnx_inference": 0.7604035308953341,
+    "llm_inference": 0.8097634191651389
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.3408521165563403,
+    "memory_bandwidth": 1.0686234614109527,
+    "video_compression_h265": 1.0407613996500027,
+    "apache_benchmark": 0.48070904185656926,
+    "onnx_inference": 1.322872815410129,
+    "llm_inference": 1.2422358629146373
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "m6a.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.1058105737751631,
+    "memory_bandwidth": 1.110403999137596,
+    "video_compression_h265": 1.1133687370122374,
+    "apache_benchmark": 1.162527033256352,
+    "onnx_inference": 1.1119518004763906,
+    "llm_inference": 1.1023092159492145
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.9246477030961061,
+    "memory_bandwidth": 0.9208226986706758,
+    "video_compression_h265": 0.918370682694455,
+    "apache_benchmark": 0.879536714287418,
+    "onnx_inference": 0.9195409429280397,
+    "llm_inference": 0.9275847396595651
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "m6i.large",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7502390465998391,
+    "memory_bandwidth": 0.9328521924183986,
+    "video_compression_h265": 0.9651350727314707,
+    "apache_benchmark": 2.0961436758807164,
+    "onnx_inference": 0.7580215776937088,
+    "llm_inference": 0.8060357024224006
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.5143102451213533,
+    "memory_bandwidth": 1.2178721171367062,
+    "video_compression_h265": 1.1771354151920952,
+    "apache_benchmark": 0.5419927496519871,
+    "onnx_inference": 1.498762974548557,
+    "llm_inference": 1.4094843083772555
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "Standard_D2ps_v5",
+   "admissible": false,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 1.6282271290978287,
+    "memory_bandwidth": 0.6545966895072035,
+    "video_compression_h265": 0.19718309859154926,
+    "apache_benchmark": 2.3165213043847195,
+    "onnx_inference": 1.2240437158469946,
+    "llm_inference": 0.595401252414404
+   },
+   "cost_ratio": {
+    "cpu_hpc": 0.5596532493935283,
+    "memory_bandwidth": 1.3920672349203322,
+    "video_compression_h265": 4.621301775147929,
+    "apache_benchmark": 0.3933668133444284,
+    "onnx_inference": 0.7444526627218934,
+    "llm_inference": 1.5304680664595973
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "Standard_D2as_v5",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.999050145960904,
+    "memory_bandwidth": 0.9973198060636773,
+    "video_compression_h265": 1.0263218656199493,
+    "apache_benchmark": 1.1030467597933202,
+    "onnx_inference": 1.0113493064312735,
+    "llm_inference": 1.0346074824994156
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.018719113754845,
+    "memory_bandwidth": 1.020486581237071,
+    "video_compression_h265": 0.9916494166039894,
+    "apache_benchmark": 0.9226730147692367,
+    "onnx_inference": 1.0063303280260885,
+    "llm_inference": 0.9837078278529802
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "Standard_D2s_v5 (8370C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.7556912087842502,
+    "memory_bandwidth": 0.9872783769600952,
+    "video_compression_h265": 0.9817594089124914,
+    "apache_benchmark": 2.1611725610441317,
+    "onnx_inference": 0.7678296202886367,
+    "llm_inference": 0.8280206193176926
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.5033847970574552,
+    "memory_bandwidth": 1.1507338771606996,
+    "video_compression_h265": 1.1572027364776478,
+    "apache_benchmark": 0.5256843877414996,
+    "onnx_inference": 1.4796181920269513,
+    "llm_inference": 1.3720608497556261
+   }
+  },
+  {
+   "source": "n2d-standard-2",
+   "target": "Standard_D2s_v5 (8573C)",
+   "admissible": true,
+   "same_type": false,
+   "perf_ratio": {
+    "cpu_hpc": 0.6549813511990323,
+    "memory_bandwidth": 1.1327294567377066,
+    "video_compression_h265": 1.0270145462941582,
+    "apache_benchmark": 2.6382247378089474,
+    "onnx_inference": 0.9029003783102143,
+    "llm_inference": 0.750858113012561
+   },
+   "cost_ratio": {
+    "cpu_hpc": 1.7345450713618598,
+    "memory_bandwidth": 1.002970892827488,
+    "video_compression_h265": 1.1062108892767444,
+    "apache_benchmark": 0.43062846704247904,
+    "onnx_inference": 1.25827245380318,
+    "llm_inference": 1.5130617287972319
+   }
+  }
+ ]
+}
