@@ -1,0 +1,11 @@
+{
+  "ami_x86_us-east-1": "ami-02b7b3fe2905c3a67",
+  "ami_x86_us-east-1_name": "metricbox2026-x86-us-east-1-20260721-181441",
+  "last_updated": "2026-07-21T18:31:59.383013",
+  "ami_arm64_us-east-1": "ami-07a6eee153a514190",
+  "ami_arm64_us-east-1_name": "metricbox2026-arm64-us-east-1-20260721-182338",
+  "ami_x86_eu-west-1": "ami-0e2d21e53057def81",
+  "ami_x86_eu-west-1_name": "metricbox2026-x86-eu-west-1-20260402-022944",
+  "ami_arm64_eu-west-1": "ami-07274cbeea53f0a96",
+  "ami_arm64_eu-west-1_name": "metricbox2026-arm64-eu-west-1-20260402-023926"
+}

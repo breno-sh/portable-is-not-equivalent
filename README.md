@@ -93,3 +93,24 @@ The PDFs read in the audit are not redistributed (copyright).
 ## Licence
 
 Code: MIT. Data and audit records: CC BY 4.0. See `LICENSE`.
+
+## Version for "Accepting the Target of a Cross-Cloud Migration" (AINA 2027, v3)
+
+The paper was reframed around an acceptance test for a migration target, on a
+throughput floor or a cost ceiling (US$ per unit of work). New scripts, all
+standard-library Python except the two figure scripts:
+
+- `analysis/choose_target.py` — held-out comparison of selection rules (size,
+  like-for-like, point estimate, test); env `SEL_MODES` (noninf, equiv, cost),
+  `SEL_MARGIN`, `SEL_NSEL` (budget partition), `SEL_R`, `SEL_B`.
+- `analysis/verdicts.py`, `analysis/decompose.py` — accepted/rejected/inconclusive
+  per candidate; size-rule failures split into wrong choice vs no target.
+- `analysis/inject.py` — injected-loss simulation (operating curve, Fig. 2).
+- `analysis/cross.py`, `analysis/fig_scatter.py` — cost per unit of work for
+  every pair of machines; central scatter (Fig. 1).
+- `analysis/nov_analysis.py` — November 2026 runs: stability against July,
+  July verdicts regraded, newer types, HTTP with the client off the machine.
+
+November data: `data/runs_nov.jsonl` (420 runs, AWS us-east-1, July AMI) and
+`exp_nov/http_ext.jsonl` (50 servers). The scripts that produced them are in
+`exp_nov/` (they launch EC2 instances and cost money).

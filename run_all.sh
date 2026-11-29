@@ -10,3 +10,16 @@ echo "done: results/*.json, results/*.log, audit/audit_numbers.json"
 # Figures (optional, need matplotlib):
 #   python3 analysis/fig_moves.py      results/fig_moves.pdf
 #   python3 analysis/fig_concept.py flat results/fig_concept.pdf
+
+# --- AINA 2027 v3 (cost per unit of work, acceptance test, November runs) ---
+python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m1.1.log
+SEL_MODES=cost SEL_TAG=cost python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m1.1_cost.log
+for n in 3 5 10; do SEL_NSEL=$n SEL_MODES=noninf SEL_B=1000 python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_n$n.log; done
+for m in 1.05 1.15 1.2; do SEL_MARGIN=$m SEL_MODES=noninf SEL_R=10 SEL_B=1000 python3 analysis/choose_target.py data/runs.jsonl data/experiment_config.json > results/choose_m$m.log; done
+python3 analysis/verdicts.py data/runs.jsonl data/experiment_config.json > results/verdicts.log
+python3 analysis/decompose.py data/runs.jsonl data/experiment_config.json > results/decompose.log
+python3 analysis/inject.py data/runs.jsonl data/experiment_config.json > results/inject.log
+python3 analysis/cross.py data/runs.jsonl data/experiment_config.json > results/cross.log
+python3 analysis/nov_analysis.py > results/nov_analysis.log
+# Figures (matplotlib): python3 analysis/fig_scatter.py results/fig_scatter.pdf; python3 analysis/fig_operating.py results/fig_operating.pdf
+# New cloud runs (cost money, AWS account and key needed): exp_nov/run_campaign.sh, exp_nov/run_topup.sh, exp_nov/http_ext.py
