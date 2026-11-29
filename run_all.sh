@@ -26,3 +26,4 @@ python3 analysis/nov_analysis.py > results/nov_analysis.log
 python3 analysis/inject2.py data/runs.jsonl data/experiment_config.json > results/inject2.log
 python3 analysis/verdicts_budget.py data/runs.jsonl data/experiment_config.json > results/verdicts_budget.log
 python3 analysis/wrong_list.py > results/wrong_list.log
+python3 analysis/inject3.py data/runs.jsonl data/experiment_config.json > results/inject3.log
