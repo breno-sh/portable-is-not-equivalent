@@ -1,0 +1,15 @@
+{
+ "stats": {
+  "boots": 108,
+  "fast": 107,
+  "slow_found": 1,
+  "slow_measured": 0,
+  "unknown": 0
+ },
+ "sweep": {
+  "instances": [],
+  "disks": [],
+  "addresses": []
+ },
+ "t": "2026-12-06T01:07:17.466320+00:00"
+}

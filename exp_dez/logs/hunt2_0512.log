@@ -1,0 +1,23 @@
+[05/12 20:58:27] hunt: target 30 slow n2-standard-2, 9 hunters, 3 measurers, max boots 400, out exp_dez/http_ext_n2lento_hunt.jsonl
+[05/12 20:58:38] measurer0: client aina-c-n2-standard-8-cb4737
+[05/12 20:58:40] measurer1: client aina-c-n2-standard-8-068cda
+[05/12 20:58:40] measurer2: client aina-c-n2-standard-8-ec93d2
+[05/12 20:58:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:58:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:58:45] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:58:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:58:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:58:51] hunter2: aina-h-n2s2-8f0e75 cpu MHz 2799.998 -> fast, deleted [0 slow / 4 boots]
+[05/12 20:58:51] hunter0: aina-h-n2s2-c3e099 cpu MHz 2799.998 -> fast, deleted [0 slow / 4 boots]
+[05/12 20:58:53] hunter1: aina-h-n2s2-b19b4c cpu MHz 2799.998 -> fast, deleted [0 slow / 4 boots]
+[05/12 20:58:54] hunter3: aina-h-n2s2-a7af04 cpu MHz 2800.262 -> SLOW, queued [1 slow / 4 boots]
+[05/12 20:58:59] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:00] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:02] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:09] interrupted
+[05/12 20:59:10] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 20:59:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.

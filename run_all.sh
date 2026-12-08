@@ -30,3 +30,10 @@ python3 analysis/wrong_list.py > results/wrong_list.log
 python3 analysis/inject3.py data/runs.jsonl data/experiment_config.json > results/inject3.log
 python3 analysis/verdicts2.py data/runs.jsonl data/experiment_config.json > results/verdicts2.log
 python3 analysis/costwork.py data/runs.jsonl data/experiment_config.json > results/costwork.log
+# --- December 2026: HTTP with the client off the machine ---
+for f in http_ext_multi http_ext_multi_n2lento http_ext_multi_n2rapido; do python3 analysis/dez_http.py exp_dez/$f.jsonl analysis/dez_http_$f.json > results/dez_http_$f.log; done
+python3 analysis/dez_http.py exp_dez/http_ext_n2lento_comb.jsonl analysis/dez_http_n2lento_comb.json > results/dez_http_n2lento_comb.log
+python3 analysis/dez_http.py > results/dez_http.log
+python3 analysis/dez_http_naogcp.py dez > results/dez_http_naogcp_dez.log
+python3 analysis/dez_http_naogcp.py nov > results/dez_http_naogcp_nov.log
+# New cloud runs (cost money): exp_dez/http_ext_multi.py --help

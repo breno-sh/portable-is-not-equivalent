@@ -1,0 +1,13 @@
+{
+ "t": "2026-12-06T21:08:41.462168+00:00",
+ "sweep": {
+  "aws": {
+   "instances_terminated_now": [
+    "i-0c860bebe42f3d817"
+   ],
+   "available_tagged_volumes": [
+    "vol-04d0e0b59d5a84698"
+   ]
+  }
+ }
+}

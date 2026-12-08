@@ -1,0 +1,129 @@
+{
+ "which": "dez",
+ "source_per_type": {
+  "c6i.large": "exp_dez/http_ext_aws_intel_0612.jsonl",
+  "m6i.large": "exp_dez/http_ext_aws_intel_0612.jsonl",
+  "m6a.large": "exp_dez/http_ext_multi.jsonl",
+  "Standard_D2as_v5": "exp_dez/http_ext_multi.jsonl",
+  "Standard_D2s_v5": "exp_dez/http_ext_d2s_ppg_0612.jsonl"
+ },
+ "seed": 20271210,
+ "B": 4000,
+ "minimum": 0.9091,
+ "migrations": [
+  {
+   "source": "m6i.large",
+   "target": "Standard_D2as_v5",
+   "setups": {
+    "colo": {
+     "ratio": 0.527,
+     "lo": 0.524,
+     "hi": 0.53,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1": {
+     "ratio": 0.445,
+     "lo": 0.438,
+     "hi": 0.646,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext4": {
+     "ratio": 0.46,
+     "lo": 0.453,
+     "hi": 0.671,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1_keepalive": {
+     "ratio": 0.667,
+     "lo": 0.631,
+     "hi": 0.71,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    }
+   }
+  },
+  {
+   "source": "c6i.large",
+   "target": "Standard_D2as_v5",
+   "setups": {
+    "colo": {
+     "ratio": 0.53,
+     "lo": 0.525,
+     "hi": 0.543,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1": {
+     "ratio": 0.455,
+     "lo": 0.442,
+     "hi": 0.646,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext4": {
+     "ratio": 0.481,
+     "lo": 0.455,
+     "hi": 0.672,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1_keepalive": {
+     "ratio": 0.701,
+     "lo": 0.632,
+     "hi": 0.714,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    }
+   }
+  },
+  {
+   "source": "Standard_D2s_v5",
+   "target": "m6a.large",
+   "setups": {
+    "colo": {
+     "ratio": 0.54,
+     "lo": 0.529,
+     "hi": 0.545,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1": {
+     "ratio": 1.045,
+     "lo": 0.902,
+     "hi": 1.09,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext4": {
+     "ratio": 0.865,
+     "lo": 0.757,
+     "hi": 0.966,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1_keepalive": {
+     "ratio": 0.551,
+     "lo": 0.538,
+     "hi": 0.559,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    }
+   }
+  }
+ ]
+}

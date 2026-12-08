@@ -1,0 +1,58 @@
+{
+ "type": "n2-standard-2",
+ "server": "aina-s-n2-standard-2-d169a0",
+ "runs": [
+  {
+   "threads": 1,
+   "rep": 0,
+   "eps": 1108.59
+  },
+  {
+   "threads": 2,
+   "rep": 0,
+   "eps": 1161.94
+  },
+  {
+   "threads": 1,
+   "rep": 1,
+   "eps": 1106.93
+  },
+  {
+   "threads": 2,
+   "rep": 1,
+   "eps": 1161.58
+  },
+  {
+   "threads": 1,
+   "rep": 2,
+   "eps": 1109.24
+  },
+  {
+   "threads": 2,
+   "rep": 2,
+   "eps": 1162.16
+  }
+ ],
+ "cpu": {
+  "vendor": "GenuineIntel",
+  "family": "6",
+  "model": "85",
+  "stepping": "7",
+  "model_name": "Intel(R) Xeon(R) CPU @ 2.80GHz",
+  "microcode": "0xffffffff",
+  "mhz": "2799.998",
+  "nproc": 2,
+  "kernel": "6.17.0-1021-gcp"
+ },
+ "topology": "CPU CORE SOCKET\n  0    0      0\n  1    0      0\ncpu cores\t: 1\nsiblings\t: 2",
+ "steal_before": "cpu  6141 272 2003 8286 2249 0 88 0 0 0",
+ "raw": [
+  "rker threads...\n\nThreads started!\n\nCPU speed:\n    events per second:  1108.59\n\nGeneral statistics:\n    total time:                          30.0005s\n    total number of events:              33260\n\nLatency (ms):\n         min:                                    0.89\n         avg:                                    0.90\n         max:                                    1.60\n         95th percentile:                        0.90\n         sum:                                29994.04\n\nThreads fairness:\n    events (avg/stddev):           33260.0000/0.00\n    execution time (avg/stddev):   29.9940/0.00\n\n",
+  "rker threads...\n\nThreads started!\n\nCPU speed:\n    events per second:  1161.94\n\nGeneral statistics:\n    total time:                          30.0015s\n    total number of events:              34862\n\nLatency (ms):\n         min:                                    0.91\n         avg:                                    1.72\n         max:                                    5.81\n         95th percentile:                        1.73\n         sum:                                59994.68\n\nThreads fairness:\n    events (avg/stddev):           17431.0000/6.00\n    execution time (avg/stddev):   29.9973/0.00\n\n",
+  "rker threads...\n\nThreads started!\n\nCPU speed:\n    events per second:  1106.93\n\nGeneral statistics:\n    total time:                          30.0003s\n    total number of events:              33210\n\nLatency (ms):\n         min:                                    0.89\n         avg:                                    0.90\n         max:                                    1.76\n         95th percentile:                        0.92\n         sum:                                29993.96\n\nThreads fairness:\n    events (avg/stddev):           33210.0000/0.00\n    execution time (avg/stddev):   29.9940/0.00\n\n",
+  "ker threads...\n\nThreads started!\n\nCPU speed:\n    events per second:  1161.58\n\nGeneral statistics:\n    total time:                          30.0015s\n    total number of events:              34851\n\nLatency (ms):\n         min:                                    0.91\n         avg:                                    1.72\n         max:                                    5.74\n         95th percentile:                        1.73\n         sum:                                59994.59\n\nThreads fairness:\n    events (avg/stddev):           17425.5000/72.50\n    execution time (avg/stddev):   29.9973/0.00\n\n",
+  "rker threads...\n\nThreads started!\n\nCPU speed:\n    events per second:  1109.24\n\nGeneral statistics:\n    total time:                          30.0008s\n    total number of events:              33280\n\nLatency (ms):\n         min:                                    0.89\n         avg:                                    0.90\n         max:                                    2.61\n         95th percentile:                        0.90\n         sum:                                29994.20\n\nThreads fairness:\n    events (avg/stddev):           33280.0000/0.00\n    execution time (avg/stddev):   29.9942/0.00\n\n",
+  "ker threads...\n\nThreads started!\n\nCPU speed:\n    events per second:  1162.16\n\nGeneral statistics:\n    total time:                          30.0012s\n    total number of events:              34868\n\nLatency (ms):\n         min:                                    0.92\n         avg:                                    1.72\n         max:                                    6.66\n         95th percentile:                        1.73\n         sum:                                59993.18\n\nThreads fairness:\n    events (avg/stddev):           17434.0000/13.00\n    execution time (avg/stddev):   29.9966/0.00\n\n"
+ ],
+ "steal_after": "cpu  33300 272 2139 18095 2273 0 92 0 0 0"
+}

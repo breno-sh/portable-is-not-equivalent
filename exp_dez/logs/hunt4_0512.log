@@ -1,0 +1,444 @@
+[05/12 21:30:38] hunt: target 30 slow n2-standard-2, 5 hunters, 2 measurers, max boots 400, out exp_dez/http_ext_n2lento_hunt.jsonl
+[05/12 21:30:50] measurer0: client aina-c-n2-standard-8-b28ffe
+[05/12 21:30:55] measurer1: client aina-c-n2-standard-8-57c7ef
+[05/12 21:31:01] hunter0: aina-h-n2s2-1b441b cpu MHz 2799.998 -> fast, deleted [0 slow / 5 boots]
+[05/12 21:31:03] hunter1: aina-h-n2s2-166f19 cpu MHz 2799.998 -> fast, deleted [0 slow / 5 boots]
+[05/12 21:31:05] hunter2: aina-h-n2s2-c3e9a2 cpu MHz 2799.998 -> fast, deleted [0 slow / 5 boots]
+[05/12 21:31:05] hunter3: aina-h-n2s2-697f71 cpu MHz 2799.998 -> fast, deleted [0 slow / 5 boots]
+[05/12 21:31:05] hunter4: aina-h-n2s2-cdf540 cpu MHz 2799.998 -> fast, deleted [0 slow / 5 boots]
+[05/12 21:31:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:15] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:23] hunter0: aina-h-n2s2-424d3e cpu MHz 2799.998 -> fast, deleted [0 slow / 8 boots]
+[05/12 21:31:24] hunter1: aina-h-n2s2-6d6da9 cpu MHz 2799.998 -> fast, deleted [0 slow / 8 boots]
+[05/12 21:31:25] hunter2: aina-h-n2s2-9a0060 cpu MHz 2799.998 -> fast, deleted [0 slow / 8 boots]
+[05/12 21:31:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:33] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:34] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:57] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:57] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:31:58] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:05] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:22] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:22] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:23] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:28] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:29] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:47] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:47] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:48] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:51] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:32:53] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:33:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:33:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:33:12] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:33:15] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:33:17] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:33:47] hunter1: aina-h-n2s2-2dfc9e cpu MHz 2799.998 -> fast, deleted [0 slow / 13 boots]
+[05/12 21:33:49] hunter0: aina-h-n2s2-e4bf0f cpu MHz 2799.998 -> fast, deleted [0 slow / 13 boots]
+[05/12 21:33:50] hunter2: aina-h-n2s2-c59cae cpu MHz 2799.998 -> fast, deleted [0 slow / 13 boots]
+[05/12 21:33:51] hunter4: aina-h-n2s2-579f2c cpu MHz 2799.998 -> fast, deleted [0 slow / 13 boots]
+[05/12 21:33:54] hunter3: aina-h-n2s2-1947c4 cpu MHz 2799.998 -> fast, deleted [0 slow / 13 boots]
+[05/12 21:34:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:02] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:09] hunter1: aina-h-n2s2-0cee6e cpu MHz 2799.998 -> fast, deleted [0 slow / 16 boots]
+[05/12 21:34:11] hunter0: aina-h-n2s2-a43cd7 cpu MHz 2799.998 -> fast, deleted [0 slow / 16 boots]
+[05/12 21:34:13] hunter2: aina-h-n2s2-d31445 cpu MHz 2799.998 -> fast, deleted [0 slow / 16 boots]
+[05/12 21:34:18] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:20] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:23] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:25] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:25] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:42] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:45] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:48] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:49] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:34:50] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:10] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:31] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:35] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:35] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:35:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:36:00] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:36:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:36:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:36:04] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:36:33] hunter1: aina-h-n2s2-dc2c11 cpu MHz 2799.998 -> fast, deleted [0 slow / 21 boots]
+[05/12 21:36:37] hunter0: aina-h-n2s2-2bb8d0 cpu MHz 2799.998 -> fast, deleted [0 slow / 21 boots]
+[05/12 21:36:37] hunter2: aina-h-n2s2-07a065 cpu MHz 2799.998 -> fast, deleted [0 slow / 21 boots]
+[05/12 21:36:40] hunter4: aina-h-n2s2-47dac4 cpu MHz 2799.998 -> fast, deleted [0 slow / 21 boots]
+[05/12 21:36:41] hunter3: aina-h-n2s2-0fdc58 cpu MHz 2799.998 -> fast, deleted [0 slow / 21 boots]
+[05/12 21:36:49] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:36:51] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:36:55] hunter1: aina-h-n2s2-cd357d cpu MHz 2799.998 -> fast, deleted [0 slow / 24 boots]
+[05/12 21:36:58] hunter0: aina-h-n2s2-f0a4a7 cpu MHz 2799.998 -> fast, deleted [0 slow / 24 boots]
+[05/12 21:36:59] hunter2: aina-h-n2s2-e4ccc2 cpu MHz 2799.998 -> fast, deleted [0 slow / 24 boots]
+[05/12 21:37:04] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:06] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:13] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:28] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:31] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:37] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:52] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:37:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:02] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:19] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:20] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:25] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:27] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:42] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:45] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:49] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:38:51] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:00] hunter1: aina-h-n2s2-e22123 cpu MHz 2799.998 -> fast, deleted [0 slow / 25 boots]
+[05/12 21:39:17] hunter0: aina-h-n2s2-b5efa8 cpu MHz 2799.998 -> fast, deleted [0 slow / 30 boots]
+[05/12 21:39:21] hunter2: aina-h-n2s2-a64cda cpu MHz 2799.998 -> fast, deleted [0 slow / 30 boots]
+[05/12 21:39:22] hunter1: aina-h-n2s2-2e8caf cpu MHz 2799.998 -> fast, deleted [0 slow / 30 boots]
+[05/12 21:39:24] hunter3: aina-h-n2s2-6b3a40 cpu MHz 2799.998 -> fast, deleted [0 slow / 30 boots]
+[05/12 21:39:26] hunter4: aina-h-n2s2-ef8548 cpu MHz 2799.998 -> fast, deleted [0 slow / 30 boots]
+[05/12 21:39:31] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:33] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:34] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:37] hunter0: aina-h-n2s2-de70d1 cpu MHz 2799.998 -> fast, deleted [0 slow / 32 boots]
+[05/12 21:39:41] hunter2: aina-h-n2s2-120443 cpu MHz 2799.998 -> fast, deleted [0 slow / 32 boots]
+[05/12 21:39:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:50] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:58] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:39:59] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:10] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:15] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:20] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:22] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:24] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:34] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:44] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:40:47] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:10] hunter0: aina-h-n2s2-f97a62 cpu MHz 2799.998 -> fast, deleted [0 slow / 33 boots]
+[05/12 21:41:10] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:19] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:26] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:30] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:35] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:41:46] hunter4: aina-h-n2s2-768d07 cpu MHz 2799.998 -> fast, deleted [0 slow / 34 boots]
+[05/12 21:41:55] hunter0: aina-h-n2s2-72548c cpu MHz 2799.998 -> fast, deleted [0 slow / 36 boots]
+[05/12 21:42:02] hunter2: aina-h-n2s2-68cf22 cpu MHz 2799.998 -> fast, deleted [0 slow / 39 boots]
+[05/12 21:42:05] hunter1: aina-h-n2s2-489821 cpu MHz 2799.998 -> fast, deleted [0 slow / 39 boots]
+[05/12 21:42:07] hunter4: aina-h-n2s2-a67761 cpu MHz 2799.998 -> fast, deleted [0 slow / 39 boots]
+[05/12 21:42:09] hunter3: aina-h-n2s2-01af72 cpu MHz 2799.998 -> fast, deleted [0 slow / 40 boots]
+[05/12 21:42:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:17] hunter0: aina-h-n2s2-10e43e cpu MHz 2799.998 -> fast, deleted [0 slow / 40 boots]
+[05/12 21:42:18] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:25] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:34] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:37] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:39] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:49] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:42:59] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:00] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:04] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:15] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:24] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:28] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:39] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:40] hunter2: aina-h-n2s2-0f1934 cpu MHz 2799.998 -> fast, deleted [0 slow / 41 boots]
+[05/12 21:43:48] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:48] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:52] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:43:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:44:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:44:19] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:44:24] hunter1: aina-h-n2s2-f218b7 cpu MHz 2799.998 -> fast, deleted [0 slow / 44 boots]
+[05/12 21:44:25] hunter2: aina-h-n2s2-bdf197 cpu MHz 2799.998 -> fast, deleted [0 slow / 44 boots]
+[05/12 21:44:28] hunter4: aina-h-n2s2-5c1fe8 cpu MHz 2799.998 -> fast, deleted [0 slow / 44 boots]
+[05/12 21:44:39] hunter0: aina-h-n2s2-da1ae4 cpu MHz 2799.998 -> fast, deleted [0 slow / 47 boots]
+[05/12 21:44:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:44:44] hunter1: aina-h-n2s2-3a0243 cpu MHz 2799.998 -> fast, deleted [0 slow / 48 boots]
+[05/12 21:44:45] hunter2: aina-h-n2s2-3be542 cpu MHz 2799.998 -> fast, deleted [0 slow / 48 boots]
+[05/12 21:44:47] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:44:48] hunter4: aina-h-n2s2-8d9439 cpu MHz 2799.998 -> fast, deleted [0 slow / 48 boots]
+[05/12 21:44:52] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:44:54] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:44:57] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:17] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:21] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:30] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:34] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:39] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:45:54] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:10] hunter0: aina-h-n2s2-465409 cpu MHz 2799.998 -> fast, deleted [0 slow / 49 boots]
+[05/12 21:46:17] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:19] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:27] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:27] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:51] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:46:52] hunter3: aina-h-n2s2-6c2c5a cpu MHz 2799.998 -> fast, deleted [0 slow / 51 boots]
+[05/12 21:46:55] hunter0: aina-h-n2s2-5c3940 cpu MHz 2799.998 -> fast, deleted [0 slow / 51 boots]
+[05/12 21:47:07] hunter1: aina-h-n2s2-258c39 cpu MHz 2799.998 -> fast, deleted [0 slow / 55 boots]
+[05/12 21:47:07] hunter4: aina-h-n2s2-6957c0 cpu MHz 2799.998 -> fast, deleted [0 slow / 55 boots]
+[05/12 21:47:13] hunter3: aina-h-n2s2-0e46a5 cpu MHz 2799.998 -> fast, deleted [0 slow / 55 boots]
+[05/12 21:47:15] hunter0: aina-h-n2s2-3ef26b cpu MHz 2799.998 -> fast, deleted [0 slow / 55 boots]
+[05/12 21:47:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:21] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:24] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:26] hunter2: aina-h-n2s2-d3fd2a cpu MHz 2799.998 -> fast, deleted [0 slow / 56 boots]
+[05/12 21:47:35] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:39] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:45] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:47] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:47:58] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:02] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:10] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:22] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:27] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:33] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:34] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:38] hunter4: aina-h-n2s2-7c7cd7 cpu MHz 2799.998 -> fast, deleted [0 slow / 57 boots]
+[05/12 21:48:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:50] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:48:57] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:49:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:49:21] hunter2: aina-h-n2s2-f49a47 cpu MHz 2799.998 -> fast, deleted [0 slow / 59 boots]
+[05/12 21:49:22] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:49:24] hunter4: aina-h-n2s2-39b749 cpu MHz 2799.998 -> fast, deleted [0 slow / 60 boots]
+[05/12 21:49:31] hunter3: aina-h-n2s2-6e5171 cpu MHz 2799.998 -> fast, deleted [0 slow / 60 boots]
+[05/12 21:49:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:49:41] hunter2: aina-h-n2s2-5cee86 cpu MHz 2799.998 -> fast, deleted [0 slow / 63 boots]
+[05/12 21:49:43] hunter4: aina-h-n2s2-6200be cpu MHz 2799.998 -> fast, deleted [0 slow / 63 boots]
+[05/12 21:49:48] hunter1: aina-h-n2s2-e6f758 cpu MHz 2799.998 -> fast, deleted [0 slow / 63 boots]
+[05/12 21:49:48] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:49:52] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:49:57] hunter0: aina-h-n2s2-55d0d8 cpu MHz 2799.998 -> fast, deleted [0 slow / 64 boots]
+[05/12 21:49:58] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:06] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:12] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:21] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:25] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:29] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:35] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:39] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:45] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:49] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:50:59] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:03] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:05] hunter0: aina-h-n2s2-347ec0 cpu MHz 2799.998 -> fast, deleted [0 slow / 65 boots]
+[05/12 21:51:09] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:12] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:13] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:23] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:26] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:33] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:36] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:48] hunter3: aina-h-n2s2-f26d4a cpu MHz 2799.998 -> fast, deleted [0 slow / 66 boots]
+[05/12 21:51:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:51:58] hunter2: aina-h-n2s2-9fd38e cpu MHz 2799.998 -> fast, deleted [0 slow / 68 boots]
+[05/12 21:52:00] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:01] hunter4: aina-h-n2s2-2ddab9 cpu MHz 2799.998 -> fast, deleted [0 slow / 69 boots]
+[05/12 21:52:07] hunter3: aina-h-n2s2-ad6ee6 cpu MHz 2799.998 -> fast, deleted [0 slow / 69 boots]
+[05/12 21:52:19] hunter2: aina-h-n2s2-069866 cpu MHz 2799.998 -> fast, deleted [0 slow / 71 boots]
+[05/12 21:52:20] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:20] hunter4: aina-h-n2s2-2c66d7 cpu MHz 2799.998 -> fast, deleted [0 slow / 72 boots]
+[05/12 21:52:24] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:28] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:28] hunter3: aina-h-n2s2-9254e4 cpu MHz 2799.998 -> fast, deleted [0 slow / 72 boots]
+[05/12 21:52:29] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:36] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:47] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:51] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:53] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:52:59] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:10] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:15] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:17] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:31] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:33] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:34] hunter3: aina-h-n2s2-685d51 cpu MHz 2799.998 -> fast, deleted [0 slow / 73 boots]
+[05/12 21:53:39] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:41] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:42] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:55] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:53:57] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:54:02] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:54:06] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:54:18] hunter4: aina-h-n2s2-979c47 cpu MHz 2799.998 -> fast, deleted [0 slow / 74 boots]
+[05/12 21:54:26] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:54:30] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:54:31] hunter1: aina-h-n2s2-5df769 cpu MHz 2799.998 -> fast, deleted [0 slow / 77 boots]
+[05/12 21:54:37] hunter0: aina-h-n2s2-24287c cpu MHz 2799.998 -> fast, deleted [0 slow / 77 boots]
+[05/12 21:54:38] hunter2: aina-h-n2s2-340ffa cpu MHz 2799.998 -> fast, deleted [0 slow / 77 boots]
+[05/12 21:54:50] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:54:50] hunter1: aina-h-n2s2-80af57 cpu MHz 2799.998 -> fast, deleted [0 slow / 80 boots]
+[05/12 21:54:53] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:54:57] hunter0: aina-h-n2s2-b0828f cpu MHz 2799.998 -> fast, deleted [0 slow / 80 boots]
+[05/12 21:54:59] hunter2: aina-h-n2s2-36971d cpu MHz 2799.998 -> fast, deleted [0 slow / 80 boots]
+[05/12 21:54:59] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:06] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:17] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:23] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:29] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:30] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:37] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:55:53] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:00] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:04] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:04] hunter0: aina-h-n2s2-f3c7f2 cpu MHz 2799.998 -> fast, deleted [0 slow / 81 boots]
+[05/12 21:56:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:13] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:16] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:23] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:26] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:45] hunter1: aina-h-n2s2-9d9b13 cpu MHz 2799.998 -> fast, deleted [0 slow / 83 boots]
+[05/12 21:56:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:56:48] hunter0: aina-h-n2s2-7a62f8 cpu MHz 2799.998 -> fast, deleted [0 slow / 83 boots]
+[05/12 21:56:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:00] hunter3: aina-h-n2s2-eabe1c cpu MHz 2799.998 -> fast, deleted [0 slow / 85 boots]
+[05/12 21:57:04] hunter1: aina-h-n2s2-08473d cpu MHz 2799.998 -> fast, deleted [0 slow / 85 boots]
+[05/12 21:57:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:09] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:11] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:16] hunter2: aina-h-n2s2-344a5c cpu MHz 2799.998 -> fast, deleted [0 slow / 86 boots]
+[05/12 21:57:31] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:32] hunter0: aina-h-n2s2-b06b89 cpu MHz 2799.998 -> fast, deleted [0 slow / 88 boots]
+[05/12 21:57:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:35] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:37] hunter2: aina-h-n2s2-a14c4f cpu MHz 2799.998 -> fast, deleted [0 slow / 88 boots]
+[05/12 21:57:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:46] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:55] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:55] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:57:58] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:04] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:10] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:18] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:21] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:27] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:28] hunter4: aina-h-n2s2-e028cf cpu MHz 2799.998 -> fast, deleted [0 slow / 89 boots]
+[05/12 21:58:34] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:41] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:45] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:58:50] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:09] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:15] hunter2: aina-h-n2s2-7cfd35 cpu MHz 2799.998 -> fast, deleted [0 slow / 91 boots]
+[05/12 21:59:23] hunter3: aina-h-n2s2-79a1dd cpu MHz 2799.998 -> fast, deleted [0 slow / 92 boots]
+[05/12 21:59:24] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:26] hunter0: aina-h-n2s2-a51b3d cpu MHz 2799.998 -> fast, deleted [0 slow / 92 boots]
+[05/12 21:59:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:35] hunter2: aina-h-n2s2-e2b18c cpu MHz 2799.998 -> fast, deleted [0 slow / 93 boots]
+[05/12 21:59:44] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:48] hunter0: aina-h-n2s2-359449 cpu MHz 2799.998 -> fast, deleted [0 slow / 94 boots]
+[05/12 21:59:55] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:55] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 21:59:58] hunter4: aina-h-n2s2-861790 cpu MHz 2799.998 -> fast, deleted [0 slow / 96 boots]
+[05/12 22:00:06] hunter1: aina-h-n2s2-ed8b60 cpu MHz 2799.998 -> fast, deleted [0 slow / 96 boots]
+[05/12 22:00:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:07] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:18] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:20] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:30] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:40] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:00:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:05] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:06] hunter4: aina-h-n2s2-5acdfd cpu MHz 2799.998 -> fast, deleted [0 slow / 97 boots]
+[05/12 22:01:06] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:20] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:24] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:30] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:38] hunter3: aina-h-n2s2-5d7cf2 cpu MHz 2799.998 -> fast, deleted [0 slow / 98 boots]
+[05/12 22:01:39] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:54] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:01:55] hunter2: aina-h-n2s2-555319 cpu MHz 2799.998 -> fast, deleted [0 slow / 101 boots]
+[05/12 22:02:00] hunter1: aina-h-n2s2-12a3bb cpu MHz 2799.998 -> fast, deleted [0 slow / 101 boots]
+[05/12 22:02:00] hunter3: aina-h-n2s2-1e4df4 cpu MHz 2799.998 -> fast, deleted [0 slow / 101 boots]
+[05/12 22:02:04] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:09] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:09] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:15] hunter4: aina-h-n2s2-1af83a cpu MHz 2799.998 -> fast, deleted [0 slow / 102 boots]
+[05/12 22:02:27] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:28] hunter0: aina-h-n2s2-64c432 cpu MHz 2799.998 -> fast, deleted [0 slow / 104 boots]
+[05/12 22:02:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:32] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:35] hunter4: aina-h-n2s2-0636b9 cpu MHz 2799.998 -> fast, deleted [0 slow / 104 boots]
+[05/12 22:02:38] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:44] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:51] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:55] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:02:56] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:02] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:20] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:25] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:31] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:32] hunter1: aina-h-n2s2-8852ab cpu MHz 2800.288 -> SLOW, queued [1 slow / 105 boots]
+[05/12 22:03:37] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:43] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:48] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:03:50] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:04:01] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:04:06] hunter4: aina-h-n2s2-863d62 cpu MHz 2799.998 -> fast, deleted [1 slow / 106 boots]
+[05/12 22:04:08] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:04:11] interrupted
+[05/12 22:04:14] create failed: Try your request in another zone, or view documentation on how to increase quotas: https://cloud.google.com/compute/quotas.
+[05/12 22:04:22] hunter0: aina-h-n2s2-a654a3 cpu MHz 2799.998 -> fast, deleted [1 slow / 108 boots]
+[05/12 22:04:27] hunter4: aina-h-n2s2-48e8dc cpu MHz 2799.998 -> fast, deleted [1 slow / 108 boots]
+[05/12 22:06:09] measurer1: aina-h-n2s2-8852ab failed: SSH session not active
+[05/12 22:07:17] STATS {"boots": 108, "fast": 107, "slow_found": 1, "slow_measured": 0, "unknown": 0}
+[05/12 22:07:17] SWEEP(hunt label) {"instances": [], "disks": [], "addresses": []}

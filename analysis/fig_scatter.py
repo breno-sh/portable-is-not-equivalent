@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 PT = len(sys.argv) > 2 and sys.argv[2] == "pt"
 SEED, B, M = 20271210, 4000, 1.1
-WL = [("cpu_hpc", "CPU (sieve)", "CPU (crivo)"), ("apache_benchmark", "HTTP serving", "Servidor HTTP")]
+WL = [("cpu_hpc", "CPU (primes)", "CPU (primos)"), ("apache_benchmark", "HTTP serving", "Servidor HTTP")]
 ALL = ["cpu_hpc", "memory_bandwidth", "video_compression_h265", "apache_benchmark", "onnx_inference", "llm_inference"]
 runs = [json.loads(l) for l in open(f"{ROOT}/data/runs.jsonl") if l.strip()]
 cfg = json.load(open(f"{ROOT}/data/experiment_config.json"))
@@ -49,24 +49,40 @@ for b in pts:
                   "cost_range": [min(p[1] for p in P), max(p[1] for p in P)]}
 json.dump({"summary": summary, "points": pts}, open(f"{HERE}/scatter.json", "w"), indent=1)
 print(json.dumps(summary, indent=1))
-col = {"accepted": "#1b7837", "rejected": "#c51b7d", "inconclusive": "#999999"}
+col = {"accepted": "#009E73", "rejected": "#D55E00", "inconclusive": "#4d4d4d"}
+mk = {"accepted": "o", "rejected": "^", "inconclusive": "D"}
 lab = {"accepted": ("accepted", "aceito"), "rejected": ("rejected", "rejeitado"), "inconclusive": ("inconclusive", "inconclusivo")}
-fig, axs = plt.subplots(1, 2, figsize=(4.8, 2.35), sharey=True)
+INK, MUTED, GRID = "#262626", "#6b6b6b", "#e9e9e9"
+plt.rcParams.update({"font.family": "Helvetica Neue", "pdf.fonttype": 42, "font.size": 7.5, "axes.titlesize": 8,
+                     "axes.labelsize": 7.5, "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+                     "axes.spines.top": False, "axes.spines.right": False, "axes.spines.left": False,
+                     "axes.edgecolor": "#9a9a9a", "axes.linewidth": .6, "xtick.color": MUTED, "ytick.color": MUTED,
+                     "axes.labelcolor": INK, "text.color": INK, "ytick.major.size": 0, "xtick.major.size": 2.5,
+                     "xtick.major.width": .6, "axes.titleweight": "medium", "axes.titlelocation": "left"})
+fig, axs = plt.subplots(1, 2, figsize=(3.46, 1.69), sharey=True)
+allx = [p[0] for q in pts.values() for p in q]; ally = [p[1] for q in pts.values() for p in q]
+xl = (min(allx) - 4, max(allx) + 4); yl = (min(ally) - 10, max(ally) + 30)
 for ax, (b, en, pt) in zip(axs, WL):
-    ax.axhspan(0, 240, xmin=0, xmax=0, color="none")
-    allx = [p[0] for q in pts.values() for p in q]; ally = [p[1] for q in pts.values() for p in q]
-    xl = (min(allx) - 4, max(allx) + 4); ax.set_xlim(*xl); ax.set_ylim(min(ally) - 10, max(ally) + 15)
-    ax.fill_between([xl[0], 0], 0, max(ally) + 15, color="#fbe3ee", zorder=0)
-    ax.axhline(0, color="k", lw=.6); ax.axvline(0, color="k", lw=.6)
-    ax.axhline(10, color="k", lw=.5, ls=":")
+    ax.set_xlim(*xl); ax.set_ylim(*yl)
+    ax.fill_between([xl[0], 0], 0, yl[1], color="#D55E00", alpha=.07, zorder=0, lw=0)
+    ax.grid(axis="y", color=GRID, lw=.6, zorder=0)
+    ax.axhline(0, color="#9a9a9a", lw=.6, zorder=1); ax.axvline(0, color="#9a9a9a", lw=.6, zorder=1)
+    ax.axhline(10, color="#555555", lw=.7, ls=(0, (3, 2)), zorder=1)
     for v in ("accepted", "inconclusive", "rejected"):
         X = [p[0] for p in pts[b] if p[2] == v]; Y = [p[1] for p in pts[b] if p[2] == v]
-        ax.scatter(X, Y, s=9, c=col[v], label=lab[v][1 if PT else 0], zorder=3, edgecolors="white", linewidths=.3)
-    ax.set_title(pt if PT else en, fontsize=7)
-    ax.tick_params(labelsize=6)
-    ax.set_xlabel("variação do preço de tabela (%)" if PT else "change in list price (%)", fontsize=6.5)
-axs[0].set_ylabel("variação do US\\$ por unidade de trabalho (%)" if PT else "change in US\\$ per unit of work (%)", fontsize=6.5)
-axs[0].text(xl[0] + 1, max(ally) + 8, "mais barato na tabela,\nmais caro por trabalho" if PT else "cheaper by list price,\ndearer per unit of work", fontsize=5.2, va="top", color="#8e0152")
-axs[1].legend(fontsize=5.5, loc="upper right", frameon=False, handletextpad=.2)
-fig.tight_layout(pad=.3, w_pad=.6)
+        if v == "inconclusive":
+            ax.scatter(X, Y, s=16, facecolors="white", edgecolors=col[v], marker=mk[v], linewidths=.9,
+                       label=lab[v][1 if PT else 0], zorder=4)
+        else:
+            ax.scatter(X, Y, s=15, c=col[v], marker=mk[v], label=lab[v][1 if PT else 0], zorder=3,
+                       alpha=.9, edgecolors="white", linewidths=.35)
+    ax.set_title(pt if PT else en, pad=4)
+    ax.set_xlabel("variação do preço de tabela (%)" if PT else "change in list price (%)")
+axs[0].set_ylabel("variação do US\\$ por trabalho (%)" if PT else "change in US\\$ per\nunit of work (%)")
+axs[0].text(xl[0] + 1, yl[1] - 5, "preço de tabela menor,\ncusto por trabalho maior" if PT else "lower list price,\nhigher cost per unit of work",
+            fontsize=6.3, va="top", color="#9c4100", zorder=4, linespacing=1.15,
+            bbox=dict(fc="white", ec="none", alpha=.85, pad=.25))
+axs[1].legend(loc="upper right", frameon=False, handletextpad=.15, borderaxespad=.1, labelspacing=.3)
+axs[1].text(axs[1].get_xlim()[1] - 1, 14, "10%", fontsize=6.3, ha="right", va="bottom", color="#555555")
+fig.tight_layout(pad=.3, w_pad=.8)
 fig.savefig(sys.argv[1]); print("wrote", sys.argv[1])

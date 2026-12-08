@@ -1,0 +1,101 @@
+{
+ "type": "n2-highcpu-2",
+ "vms": [
+  {
+   "vm": "aina-s-n2-highcpu-2-7c6d4b",
+   "cpu": {
+    "vendor": "GenuineIntel",
+    "family": "6",
+    "model": "85",
+    "stepping": "7",
+    "model_name": "Intel(R) Xeon(R) CPU @ 2.80GHz",
+    "microcode": "0xffffffff",
+    "mhz": "2799.998",
+    "nproc": 2,
+    "kernel": "6.17.0-1021-gcp"
+   },
+   "quick_1t": 1105.97,
+   "mode": "fast",
+   "chunk": {
+    "p01_us": 12.968,
+    "p50_us": 13.098,
+    "p99_us": 18.333,
+    "p999_us": 28.133,
+    "max_us": 1303.702,
+    "over_1ms": 1,
+    "total_s": 2.663140061
+   }
+  },
+  {
+   "vm": "aina-s-n2-highcpu-2-2a2c69",
+   "cpu": {
+    "vendor": "GenuineIntel",
+    "family": "6",
+    "model": "85",
+    "stepping": "7",
+    "model_name": "Intel(R) Xeon(R) CPU @ 2.80GHz",
+    "microcode": "0xffffffff",
+    "mhz": "2800.276",
+    "nproc": 2,
+    "kernel": "6.17.0-1021-gcp"
+   },
+   "quick_1t": 445.94,
+   "mode": "slow",
+   "chunk": {
+    "p01_us": 18.099,
+    "p50_us": 18.485,
+    "p99_us": 26.926,
+    "p999_us": 48.02,
+    "max_us": 418.511,
+    "over_1ms": 0,
+    "total_s": 3.773704109
+   },
+   "rounds": [
+    {
+     "1t": 446.53,
+     "2t": 700.36,
+     "steal_pct": 0.0
+    },
+    {
+     "1t": 445.65,
+     "2t": 700.65,
+     "steal_pct": 0.0
+    },
+    {
+     "1t": 447.04,
+     "2t": 699.69,
+     "steal_pct": 0.0
+    },
+    {
+     "1t": 445.54,
+     "2t": 699.93,
+     "steal_pct": 0.0
+    },
+    {
+     "1t": 443.38,
+     "2t": 697.4,
+     "steal_pct": 0.0
+    }
+   ],
+   "memory_mib_s": 7515.58,
+   "chunk_after": {
+    "p01_us": 17.702,
+    "p50_us": 18.144,
+    "p99_us": 26.063,
+    "p999_us": 49.78,
+    "max_us": 415.326,
+    "over_1ms": 0,
+    "total_s": 3.706318017
+   }
+  }
+ ],
+ "sweep_probe_label": {
+  "instances": [],
+  "disks": [
+   "aina-c-n2-standard-8-e9dc2c",
+   "aina-s-n2-standard-2-41bc9c",
+   "aina-s-n2-standard-2-5d8fb6"
+  ],
+  "addresses": []
+ }
+}

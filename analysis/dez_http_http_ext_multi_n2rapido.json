@@ -1,0 +1,161 @@
+{
+ "source": "exp_dez/http_ext_multi_n2rapido.jsonl",
+ "seed": 20271210,
+ "B": 4000,
+ "minimum": 0.9091,
+ "n_on_july_cpu": {
+  "m6a.large": 10,
+  "c6a.large": 10,
+  "n2-standard-2": 9,
+  "Standard_D2as_v5": 10
+ },
+ "n_off_july_cpu": {},
+ "cpus_seen": {
+  "m6a.large": [
+   "('AMD EPYC 7R13 Processor', True)"
+  ],
+  "c6a.large": [
+   "('AMD EPYC 7R13 Processor', True)"
+  ],
+  "n2-standard-2": [
+   "('Intel(R) Xeon(R) CPU @ 2.80GHz', True)"
+  ],
+  "Standard_D2as_v5": [
+   "('AMD EPYC 7763 64-Core Processor', True)"
+  ]
+ },
+ "failed_or_zero_setups": {},
+ "sanity_colo_vs_july": {
+  "Standard_D2as_v5": {
+   "ratio": 1.004,
+   "lo": 1.0,
+   "hi": 1.01,
+   "median_now": 12067.0,
+   "median_july": 12024.2
+  },
+  "c6a.large": {
+   "ratio": 0.985,
+   "lo": 0.981,
+   "hi": 1.0,
+   "median_now": 12591.0,
+   "median_july": 12781.4
+  },
+  "m6a.large": {
+   "ratio": 0.983,
+   "lo": 0.98,
+   "hi": 0.993,
+   "median_now": 12526.1,
+   "median_july": 12737.2
+  },
+  "n2-standard-2": {
+   "ratio": 1.369,
+   "lo": 1.34,
+   "hi": 1.396,
+   "median_now": 20274.8,
+   "median_july": 14805.0
+  }
+ },
+ "migrations": [
+  {
+   "source": "n2-standard-2",
+   "target": "m6a.large",
+   "july_colo_ratio": 0.86,
+   "setups": {
+    "colo": {
+     "ratio": 0.618,
+     "lo": 0.612,
+     "hi": 0.632,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1": {
+     "ratio": 0.688,
+     "lo": 0.57,
+     "hi": 0.711,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext4": {
+     "ratio": 0.62,
+     "lo": 0.55,
+     "hi": 0.675,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1_keepalive": {
+     "ratio": 0.567,
+     "lo": 0.561,
+     "hi": 0.589,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    }
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "c6a.large",
+   "july_colo_ratio": 0.883,
+   "setups": {
+    "colo": null,
+    "ext1": null,
+    "ext4": null,
+    "ext1_keepalive": null
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "Standard_D2as_v5",
+   "july_colo_ratio": 0.812,
+   "setups": {
+    "colo": {
+     "ratio": 0.595,
+     "lo": 0.59,
+     "hi": 0.608,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1": {
+     "ratio": 0.578,
+     "lo": 0.561,
+     "hi": 0.598,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext4": {
+     "ratio": 0.597,
+     "lo": 0.585,
+     "hi": 0.622,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1_keepalive": {
+     "ratio": 0.591,
+     "lo": 0.581,
+     "hi": 0.615,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    }
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "Standard_D2as_v5",
+   "july_colo_ratio": 0.83,
+   "setups": {
+    "colo": null,
+    "ext1": null,
+    "ext4": null,
+    "ext1_keepalive": null
+   }
+  }
+ ],
+ "accepted_ext4": 0
+}

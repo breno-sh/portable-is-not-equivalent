@@ -1,0 +1,228 @@
+{
+ "source": "exp_dez/http_ext_n2lento_comb.jsonl",
+ "seed": 20271210,
+ "B": 4000,
+ "minimum": 0.9091,
+ "n_on_july_cpu": {
+  "m6a.large": 10,
+  "c6a.large": 10,
+  "n2-highcpu-2": 10,
+  "Standard_D2as_v5": 10,
+  "n2-standard-2": 9
+ },
+ "n_off_july_cpu": {},
+ "cpus_seen": {
+  "m6a.large": [
+   "('AMD EPYC 7R13 Processor', True)"
+  ],
+  "c6a.large": [
+   "('AMD EPYC 7R13 Processor', True)"
+  ],
+  "n2-highcpu-2": [
+   "('Intel(R) Xeon(R) CPU @ 2.80GHz', True)"
+  ],
+  "Standard_D2as_v5": [
+   "('AMD EPYC 7763 64-Core Processor', True)"
+  ],
+  "n2-standard-2": [
+   "('Intel(R) Xeon(R) CPU @ 2.80GHz', True)"
+  ]
+ },
+ "failed_or_zero_setups": {},
+ "sanity_colo_vs_july": {
+  "Standard_D2as_v5": {
+   "ratio": 1.004,
+   "lo": 1.0,
+   "hi": 1.01,
+   "median_now": 12067.0,
+   "median_july": 12024.2
+  },
+  "c6a.large": {
+   "ratio": 0.985,
+   "lo": 0.981,
+   "hi": 1.0,
+   "median_now": 12591.0,
+   "median_july": 12781.4
+  },
+  "m6a.large": {
+   "ratio": 0.983,
+   "lo": 0.98,
+   "hi": 0.993,
+   "median_now": 12526.1,
+   "median_july": 12737.2
+  },
+  "n2-highcpu-2": {
+   "ratio": 0.872,
+   "lo": 0.834,
+   "hi": 0.906,
+   "median_now": 12626.2,
+   "median_july": 14482.2
+  },
+  "n2-standard-2": {
+   "ratio": 0.912,
+   "lo": 0.885,
+   "hi": 0.949,
+   "median_now": 13504.5,
+   "median_july": 14805.0
+  }
+ },
+ "migrations": [
+  {
+   "source": "n2-standard-2",
+   "target": "m6a.large",
+   "july_colo_ratio": 0.86,
+   "setups": {
+    "colo": {
+     "ratio": 0.928,
+     "lo": 0.897,
+     "hi": 0.957,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1": {
+     "ratio": 0.964,
+     "lo": 0.848,
+     "hi": 0.974,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext4": {
+     "ratio": 0.877,
+     "lo": 0.783,
+     "hi": 0.948,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1_keepalive": {
+     "ratio": 0.843,
+     "lo": 0.835,
+     "hi": 0.853,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    }
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "c6a.large",
+   "july_colo_ratio": 0.883,
+   "setups": {
+    "colo": {
+     "ratio": 0.997,
+     "lo": 0.969,
+     "hi": 1.049,
+     "verdict": "accepted",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1": {
+     "ratio": 1.014,
+     "lo": 0.911,
+     "hi": 1.041,
+     "verdict": "accepted",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext4": {
+     "ratio": 0.94,
+     "lo": 0.871,
+     "hi": 0.969,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1_keepalive": {
+     "ratio": 0.879,
+     "lo": 0.853,
+     "hi": 0.925,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 10
+    }
+   }
+  },
+  {
+   "source": "n2-standard-2",
+   "target": "Standard_D2as_v5",
+   "july_colo_ratio": 0.812,
+   "setups": {
+    "colo": {
+     "ratio": 0.894,
+     "lo": 0.865,
+     "hi": 0.921,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1": {
+     "ratio": 0.809,
+     "lo": 0.792,
+     "hi": 0.817,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext4": {
+     "ratio": 0.843,
+     "lo": 0.827,
+     "hi": 0.853,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    },
+    "ext1_keepalive": {
+     "ratio": 0.878,
+     "lo": 0.864,
+     "hi": 0.89,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 9
+    }
+   }
+  },
+  {
+   "source": "n2-highcpu-2",
+   "target": "Standard_D2as_v5",
+   "july_colo_ratio": 0.83,
+   "setups": {
+    "colo": {
+     "ratio": 0.956,
+     "lo": 0.929,
+     "hi": 1.004,
+     "verdict": "accepted",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1": {
+     "ratio": 0.858,
+     "lo": 0.813,
+     "hi": 0.878,
+     "verdict": "rejected",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext4": {
+     "ratio": 0.891,
+     "lo": 0.834,
+     "hi": 0.911,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 10
+    },
+    "ext1_keepalive": {
+     "ratio": 0.922,
+     "lo": 0.892,
+     "hi": 0.974,
+     "verdict": "inconclusive",
+     "n_target": 10,
+     "n_source": 10
+    }
+   }
+  }
+ ],
+ "accepted_ext4": 0
+}

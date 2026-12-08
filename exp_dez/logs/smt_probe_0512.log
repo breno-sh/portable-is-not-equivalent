@@ -1,0 +1,9 @@
+[05/12 17:59:43] server aina-s-n2-standard-2-d169a0
+[05/12 18:01:57] threads=1 rep=0: 1108.59
+[05/12 18:02:28] threads=2 rep=0: 1161.94
+[05/12 18:02:59] threads=1 rep=1: 1106.93
+[05/12 18:03:30] threads=2 rep=1: 1161.58
+[05/12 18:04:01] threads=1 rep=2: 1109.24
+[05/12 18:04:32] threads=2 rep=2: 1162.16
+[05/12 18:05:35] SWEEP {"instances": [], "disks": [], "addresses": []}
+[05/12 18:05:35] 1 thread median 1108.6 | 2 threads median 1161.9 | 2/1 = 1.05 | July 2-thread 695, April 1157

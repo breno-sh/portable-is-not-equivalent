@@ -24,6 +24,11 @@ was written from. Bootstrap seeds are fixed, so a fresh run reproduces them.
 | `data/experiment_config.json` | Catalogue (family, architecture, vCPU, RAM) and on-demand Linux prices frozen on 2026-07-23. |
 | `data/prices_verified.json` | How each price was obtained and on what date. |
 | `exp_nov/` | Scripts that produced the November data. They launch EC2 instances and cost money. |
+| `exp_dez/*.jsonl` | December 2026 HTTP runs with ApacheBench on a separate client: GCP n2 sources and the size rule's wrong choices (`http_ext_multi*.jsonl`, `http_ext_n2lento*.jsonl`), AWS Intel sources (`http_ext_aws_intel_0612.jsonl`) and Azure `D2s_v5` with and without a proximity placement group (`http_ext_d2s_ppg_0612.jsonl`, `http_ext_d2s_0612.jsonl`). One line per server: processor and boot clock (`cpu_info.mhz`), co-located and off-machine rates. |
+| `exp_dez/raw_*/` | Raw per-server ApacheBench output behind each line. |
+| `exp_dez/slow_probe.json`, `exp_dez/smt_probe.json` | Single-thread probes of the two GCP n2 host classes. |
+| `exp_dez/logs/` | Campaign and screening logs: every n2 boot, its boot clock and host class (the "5 of 40" and "1 in 108" counts in §5.4). Local paths and account identifiers removed. |
+| `exp_dez/*.py` | Scripts that produced the December data. They create VMs on GCP, AWS and Azure and cost money; project, account and subscription come from the command line. |
 
 ## Where each number in the paper comes from
 
@@ -37,6 +42,9 @@ was written from. Bootstrap seeds are fixed, so a fresh run reproduces them.
 | §5.3, Fig. 2: injected-loss simulation (median 16% vs test 0.3% at a 10% loss) | `inject.py`, `inject2.py` → `inject.json`, `inject2.json` |
 | §5.3: median with a guard band calibrated at the margin | `inject3.py` → `inject3.json` |
 | §5.4: November runs, July verdicts regraded, newer types, HTTP off the machine | `nov_analysis.py` → `nov_analysis.json` |
+| §5.4, Table 3: December HTTP, GCP n2 sources in each host class, size-rule wrong choices, co-located and off-machine | `dez_http.py` → `dez_http*.json` (one per `exp_dez/*.jsonl`) |
+| §5.4: the other wrong choices (AWS Intel and Azure `D2s_v5` sources) on the same machine and off it | `dez_http_naogcp.py dez` → `dez_http_naogcp_dez.json` |
+| §5.4: host classes (≈695 vs ≈1160 CPU events/s; boot clock 2799.998 MHz vs 2800.2–2800.3 MHz; 5 of 40 and 1 in 108 slower-class boots) | `exp_dez/*.jsonl` (`cpu_info.mhz`), `exp_dez/slow_probe.json`, `exp_dez/logs/` |
 
 `choose_target.py` takes its settings from the environment: `SEL_MODES`
 (noninf, equiv, cost), `SEL_MARGIN`, `SEL_NSEL` (runs per type for the budget
@@ -54,6 +62,12 @@ partition), `SEL_R` (draws), `SEL_B` (bootstrap resamples), `SEL_ANYISA`.
   test. Each candidate ends accepted, rejected or inconclusive.
 * **Cost per unit of work**: κ = (p_target/p_source)/φ.
 * **Burstable types** (AWS `t3`, GCP `e2`) are left out of every analysis.
+* **Bootstrap**: percentile, seed 20271210, each group of runs resampled
+  independently. Resamples: 4,000 per verdict (`verdicts*.py`, `decompose.py`,
+  `nov_analysis.py`, `dez_http*.py`, `fig_scatter.py`); 2,000 per interval in the
+  held-out draws of `choose_target.py` (`SEL_B`, 1,000 in the budget and
+  either-ISA runs, see `run_all.sh`); 1,000 in the simulations (`inject*.py`,
+  `verdicts_budget.py`). The 10,000 below belongs to the earlier version.
 * PostgreSQL OLTP and random-read I/O are disk-bound and are excluded from
   cross-provider statements.
 
